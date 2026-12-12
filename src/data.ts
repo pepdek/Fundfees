@@ -10,7 +10,7 @@ export type Entry = {
   typicalRange: string
   feeBase: string
   fiveYearImpactOn100k: string
-  cardFigure: { value: string; basis: string }
+  cardFigure: { value: string; basis: string; direction?: 'toYou' }
   plainEnglishSummary: string
   howItWorks: string
   redFlagsInLpa: string[]

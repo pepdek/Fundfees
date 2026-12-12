@@ -129,6 +129,7 @@
       "feeBase": "Contributions, capital at risk, or an IRR/equity-multiple hurdle",
       "fiveYearImpactOn100k": "Modeled $100,000 at 8% simple for five years: $40,000 pref. At 8% annual compounding: $100,000 × (1.08^5 − 1) = $46,932.81. The difference is $6,932.81 before carry.",
       "cardFigure": {
+        "direction": "toYou",
         "value": "$6,932.81",
         "basis": "Extra pref from 8% compounding, 5 years"
       },
@@ -384,6 +385,7 @@
       "feeBase": "Management fee or eligible portfolio-company fee income",
       "fiveYearImpactOn100k": "Modeled case: $2,000 annual management fee with a 100% eligible offset reduces five-year fee cash by $10,000 if $2,000 of eligible fee income is generated each year. A 60% offset would reduce it by $6,000.",
       "cardFigure": {
+        "direction": "toYou",
         "value": "$10,000",
         "basis": "Saved: 100% offset on $2K a year, 5 years"
       },
@@ -416,6 +418,7 @@
       "feeBase": "Contractual fee, expense, governance, or co-investment term",
       "fiveYearImpactOn100k": "No universal dollar impact. If a negotiated side letter reduces a 2% fee on $100,000 by 25% for five years, modeled savings are $2,500; the actual term must be verified in the signed side letter.",
       "cardFigure": {
+        "direction": "toYou",
         "value": "$2,500",
         "basis": "Saved: 25% off a 2% fee, 5 years"
       },

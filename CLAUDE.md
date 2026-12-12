@@ -129,7 +129,7 @@ The canonical dataset currently contains:
 
 ## Design guidance for future edits
 
-Follow `UNVIBE.md`. It replaces the earlier warm, windowed look. Fonts: Besley and Alegreya Sans, self-hosted in `public/fonts`. Colour tokens are at the top of `src/styles.css`. The one highlight idea is the blue-pencil circle (`Mark`). Keep the dataset, source date and assumptions visible near claims.
+Follow `UNVIBE.md`, with the owner's brief on top of it: match the sister site everytaxbreak.com. Barlow with Barlow Condensed figures (self-hosted in `public/fonts`), cool grey page, black ink, one vermilion accent, a clickable dollar scale, a deal-stage rail, key-style filters and ledger rows with an accent edge on hover (the owner asked for this, so it overrides rule 4 there). Colour tokens are at the top of `src/styles.css`. The explorer is `src/Explorer.tsx`. A record with `cardFigure.direction: "toYou"` is money to the investor and is drawn hollow. Keep the dataset, source date and assumptions visible near claims.
 
 ## Handoff caveats
 

@@ -1,11 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { MouseEvent, ReactNode } from 'react'
 import {
-  coreEntries,
   dataset,
   entries,
-  feeBases,
-  lifecycleStages,
   money,
   percent,
   slugify,
@@ -17,8 +14,8 @@ import {
 } from './data'
 import { calculateScenario } from './calculatorLogic'
 import { KitCta, KitPage } from './KitCta'
-
-type Filters = { search: string; topic: string; base: string; stage: string; special: string }
+import { EntryRow, Explorer } from './Explorer'
+import { readSheet, useSaved, writeSheet } from './saved'
 
 function usePath() {
   const [path, setPath] = useState(window.location.pathname)
@@ -47,12 +44,13 @@ function Link({ href, children, className = '', onClick, current }: { href: stri
 const navItems = [['/all', 'All fees'], ['/a-to-z', 'A to Z'], ['/decode', 'Calculator'], ['/agent', 'For your agent'], ['/my-deal', 'My deal sheet'], ['/kit', 'Deal Check Kit']]
 
 function Shell({ children, path }: { children: ReactNode; path: string }) {
+  const { count } = useSaved()
   return <>
     <header className="masthead">
       <div className="masthead-inner">
         <Link href="/" className="wordmark"><img src="/favicon.svg" alt="" width="32" height="32" /><span>Compare<b>Fund</b>Fees</span></Link>
         <nav className="top-nav" aria-label="Primary">
-          {navItems.map(([href, label]) => <Link key={href} href={href} current={path === href}>{label}</Link>)}
+          {navItems.map(([href, label]) => <Link key={href} href={href} current={path === href}>{label}{href === '/my-deal' && count > 0 && <b className="count">{count}</b>}</Link>)}
         </nav>
       </div>
     </header>
@@ -88,72 +86,15 @@ function CopyButton({ text, label, className }: { text: string; label: string; c
   return <button type="button" className={className} onClick={copy} aria-live="polite">{state || label}</button>
 }
 
-function EntryCard({ entry }: { entry: Entry }) {
-  return <article className={`entry-card ${entry.isSpecialCase ? 'special' : ''}`}>
-    <div>
-      <h3><Link href={`${entry.isSpecialCase ? '/special-cases' : '/fees'}/${entry.slug}`}>{entry.title}</Link></h3>
-      <p>{entry.plainEnglishSummary}</p>
-      <p className="card-meta">{entry.isSpecialCase ? 'A structural trap in ' : 'Filed under '}{entry.topic}. Charged on: {entry.feeBase}.</p>
-    </div>
-    <div className="card-impact"><span>{entry.cardFigure.value === 'Varies' ? 'No single figure' : 'Modeled'}</span><strong>{entry.cardFigure.value}</strong><small>{entry.cardFigure.basis}</small></div>
-  </article>
-}
-
-function FilterBar({ filters, setFilters, showSpecial = true }: { filters: Filters; setFilters: (filters: Filters) => void; showSpecial?: boolean }) {
-  const update = (key: keyof Filters, value: string) => setFilters({ ...filters, [key]: value })
-  return <div className="filter-bar">
-    <label className="search-field"><span>Search</span><input type="search" value={filters.search} onChange={(e) => update('search', e.target.value)} placeholder="catch-up, NAV, clawback" /></label>
-    <select aria-label="Topic" value={filters.topic} onChange={(e) => update('topic', e.target.value)}><option value="">All topics</option>{topics.map((topic) => <option key={topic}>{topic}</option>)}</select>
-    <select aria-label="Fee base" value={filters.base} onChange={(e) => update('base', e.target.value)}><option value="">Any fee base</option>{feeBases.map((base) => <option key={base}>{base}</option>)}</select>
-    <select aria-label="Lifecycle stage" value={filters.stage} onChange={(e) => update('stage', e.target.value)}><option value="">Any lifecycle stage</option>{lifecycleStages.map((stage) => <option key={stage}>{stage}</option>)}</select>
-    {showSpecial && <button type="button" aria-pressed={filters.special === 'special'} className={`filter-toggle ${filters.special === 'special' ? 'selected' : ''}`} onClick={() => update('special', filters.special === 'special' ? '' : 'special')}>Special cases only</button>}
-  </div>
-}
-
-function filteredEntries(filters: Filters) {
-  const query = filters.search.toLowerCase().trim()
-  return entries.filter((entry) => {
-    const haystack = [entry.title, entry.topic, entry.feeBase, entry.lifecycleStage, entry.plainEnglishSummary, entry.howItWorks].join(' ').toLowerCase()
-    return (!query || haystack.includes(query)) && (!filters.topic || entry.topic === filters.topic) && (!filters.base || entry.feeBase === filters.base) && (!filters.stage || entry.lifecycleStage === filters.stage) && (!filters.special || entry.isSpecialCase)
-  })
-}
-
 function Home() {
-  const [filters, setFilters] = useState<Filters>({ search: '', topic: '', base: '', stage: '', special: '' })
-  const shown = filteredEntries(filters)
-  const example = { checkSize: 100000, managementFee: 2, preferred: 8, catchUp: 100, carry: 20, hold: 5, multiple: 1.8 }
   return <>
-    <section className="hero">
-      <div>
-        <h1>Read the deal. See <Mark>the drag.</Mark></h1>
-        <p className="hero-deck">A sourced field guide to private fund fees, carried interest, waterfalls and LP terms, worked through in dollars.</p>
-        <div className="hero-actions"><Link href="/decode" className="button button-primary">Run the math on your check</Link><Link href="/how-we-list" className="text-link">How we verify terms</Link></div>
-      </div>
-      <figure className="worked">
-        <h2>The same 2% fee, two bases</h2>
-        <table><tbody>
-          <tr><th scope="row">On $100,000 of committed capital</th><td>{money(calculateScenario({ ...example, feeBase: 'Committed capital' }).feeDrag)}</td></tr>
-          <tr><th scope="row">On gross asset value at 60% loan-to-value</th><td>{money(calculateScenario({ ...example, feeBase: 'GAV' }).feeDrag)}</td></tr>
-        </tbody></table>
-        <figcaption>Modeled over five years, before offsets, taxes or side letters. An illustration, not a quote from any fund.</figcaption>
-      </figure>
-    </section>
-    <section className="method">
-      <h2>Every clause gets a path from disclosure to decision</h2>
-      <div className="method-steps">
-        <div><h3>Find the base</h3><p>Committed capital, invested capital, NAV, gross asset value or profit. The base changes the bill more than the rate does.</p></div>
-        <div><h3>Run the waterfall</h3><p>Return of capital, preferred return, catch-up, carry. The order decides who gets paid first.</p></div>
-        <div><h3>Close the gap</h3><p>Check it yourself, hand it to <Link href="/agent" className="inline-link">your AI agent</Link>, or pay an independent specialist to model or redline it.</p></div>
-      </div>
-    </section>
-    <section className="directory-section">
-      <div className="section-heading"><h2>Start with the clause</h2><Link href="/all" className="text-link">Open the full directory</Link></div>
-      <FilterBar filters={filters} setFilters={setFilters} />
-      <p className="results-line" role="status">{shown.length} records match. <Verified /></p>
-      {shown.length === 0 && <p className="empty">Nothing matches. Try a shorter word or set the filters back to All.</p>}
-      <div className="entry-list">{shown.slice(0, 8).map((entry) => <EntryCard key={entry.slug} entry={entry} />)}</div>
-      {shown.length > 8 && <div className="center-action"><Link href="/all" className="button button-outline">See all the records</Link></div>}
-    </section>
+    <div className="page-wrap home">
+      <section className="hero">
+        <h1>Read the deal.<br />See <Mark>the drag.</Mark></h1>
+        <p>{entries.length} fees, waterfall terms and traps in private fund documents, each with the base it's charged on, a dollar figure where one exists and the sources behind it. <Link href="/decode" className="lede-link">Run the math on your check</Link></p>
+      </section>
+      <Explorer Link={Link} withScale />
+    </div>
     <KitCta Link={Link} variant="banner" />
   </>
 }
@@ -163,10 +104,7 @@ function Mark({ children }: { children: ReactNode }) {
 }
 
 function DirectoryPage({ alphabet = false }: { alphabet?: boolean }) {
-  const [filters, setFilters] = useState<Filters>({ search: '', topic: '', base: '', stage: '', special: '' })
-  const shown = filteredEntries(filters)
-  const sorted = alphabet ? [...shown].sort((a, b) => a.title.localeCompare(b.title)) : shown
-  return <div className="page-wrap"><PageIntro title={alphabet ? 'Find the clause by name' : 'All fees, waterfalls and traps'} action={<Link href="/decode" className="button button-primary">Run the math</Link>}>These are the records behind the calculator, the Markdown copies and the agent files. Search by the phrase in your LPA or by the base the fee is charged on.</PageIntro><FilterBar filters={filters} setFilters={setFilters} /><p className="results-line" role="status">{sorted.length} records, {alphabet ? 'in alphabetical order' : 'grouped by topic'}. <Verified /></p>{sorted.length === 0 && <p className="empty">Nothing matches. Try a shorter word or set the filters back to All.</p>}<div className="entry-list">{sorted.map((entry) => <EntryCard key={entry.slug} entry={entry} />)}</div></div>
+  return <div className="page-wrap"><PageIntro title={alphabet ? 'Find the clause by name' : 'All fees, waterfalls and traps'} action={<Link href="/decode" className="button button-primary">Run the math</Link>}>Search by the phrase in your LPA, or filter by what the fee is charged on.</PageIntro><Explorer key={alphabet ? 'az' : 'all'} Link={Link} alphabet={alphabet} /></div>
 }
 
 function Benchmarks() {
@@ -191,10 +129,9 @@ function AgentPage() {
 }
 
 function DealSheet() {
-  const storageKey = 'comparefundfees-deal-sheet'
-  const [checked, setChecked] = useState<Record<string, boolean>>(() => JSON.parse(localStorage.getItem(storageKey) || '{}').checked || {})
-  const [notes, setNotes] = useState(() => JSON.parse(localStorage.getItem(storageKey) || '{}').notes || '')
-  useEffect(() => { localStorage.setItem(storageKey, JSON.stringify({ checked, notes })) }, [checked, notes])
+  const [checked, setChecked] = useState<Record<string, boolean>>(() => readSheet().checked)
+  const [notes, setNotes] = useState(() => readSheet().notes)
+  useEffect(() => { writeSheet({ checked, notes }) }, [checked, notes])
   const completed = Object.values(checked).filter(Boolean).length
   const toggle = (slug: string) => setChecked((current) => ({ ...current, [slug]: !current[slug] }))
   const [confirming, setConfirming] = useState(false)
@@ -233,7 +170,7 @@ function EntryPage({ entry }: { entry: Entry }) {
 function TopicPage({ slug }: { slug: string }) {
   const topic = topics.find((candidate) => slugify(candidate) === slug) || (slug === 'special-cases' ? 'Special cases' : titleCase(slug))
   const grouped = slug === 'special-cases' ? specialEntries : entries.filter((entry) => entry.topic === topic)
-  return <div className="page-wrap"><PageIntro back title={topic}>Start with the mechanics, then open the individual clauses. Every record carries the base, modeled five-year impact, source notes and next step.</PageIntro><p className="results-line">{grouped.length} {grouped.length === 1 ? 'record' : 'records'} in this topic.</p><div className="entry-list">{grouped.map((entry) => <EntryCard key={entry.slug} entry={entry} />)}</div></div>
+  return <div className="page-wrap"><PageIntro back title={topic}>Start with the mechanics, then open the individual clauses. Every record carries the base, modeled five-year impact, source notes and next step.</PageIntro><p className="results-line">{grouped.length} {grouped.length === 1 ? 'record' : 'records'} in this topic.</p><div className="plate sheet">{grouped.map((entry) => <EntryRow key={entry.slug} entry={entry} Link={Link} />)}</div></div>
 }
 
 function TriggerPage({ trigger }: { trigger: LifecycleTrigger }) {
