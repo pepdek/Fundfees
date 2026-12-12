@@ -1,0 +1,114 @@
+import fs from 'node:fs'
+import path from 'node:path'
+
+const root = process.cwd()
+const data = JSON.parse(fs.readFileSync(path.join(root, 'data/fees.json'), 'utf8'))
+const out = path.join(root, 'public')
+const verified = data.verificationDate
+fs.mkdirSync(path.join(out, 'fees'), { recursive: true })
+fs.mkdirSync(path.join(out, 'special-cases'), { recursive: true })
+fs.mkdirSync(path.join(out, 'topics'), { recursive: true })
+fs.mkdirSync(path.join(out, 'data'), { recursive: true })
+fs.copyFileSync(path.join(root, 'data/research-sources.md'), path.join(out, 'data/research-sources.md'))
+
+const esc = (value) => String(value ?? '').replaceAll('|', '\\|')
+const label = (value) => String(value).replaceAll('-', ' ')
+const sourceList = (entry) => entry.sourceNotes.map((source) => `- ${source}`).join('\n')
+const execution = (entry) => Object.entries(entry.executionSteps).map(([label, text]) => `- **${label}:** ${text}`).join('\n')
+const entryMd = (entry, routePrefix) => `# ${entry.title}
+
+> CompareFundFees educational playbook. Last verified: ${entry.lastVerified}. Not legal, tax, or investment advice.
+
+**Topic:** ${entry.topic}  
+**Lifecycle stage:** ${entry.lifecycleStage}  
+**Fee base:** ${entry.feeBase}  
+**Typical range or documented example:** ${entry.typicalRange}
+
+## Plain-English summary
+
+${entry.plainEnglishSummary}
+
+## How it works
+
+${entry.howItWorks}
+
+## Five-year impact on a $100,000 check
+
+${entry.fiveYearImpactOn100k}
+
+## Red flags in the LPA or PPM
+
+${entry.redFlagsInLpa.map((flag) => `- ${flag}`).join('\n')}
+
+## Who executes the next step
+
+${execution(entry)}
+
+## Source notes
+
+${sourceList(entry)}
+
+[Back to ${entry.isSpecialCase ? 'special cases' : 'all fees'}](${entry.isSpecialCase ? '/special-cases' : '/all'})
+`
+
+const indexRows = data.entries.map((entry) => `| [${esc(entry.title)}](${entry.isSpecialCase ? `/special-cases/${entry.slug}` : `/fees/${entry.slug}`}) | ${esc(entry.topic)} | ${esc(entry.feeBase)} | ${entry.isSpecialCase ? 'Special case' : 'Core clause'} | ${entry.lastVerified} |`).join('\n')
+const feesMd = `# CompareFundFees fee and clause index
+
+Educational buyer-side reference for private fund fees, carried interest, waterfalls, and LP terms. Last verified: ${verified}. Modeled math uses a $100,000 check over five years unless a record says otherwise. This is not legal, tax, or investment advice.
+
+## Directory
+
+| Entry | Topic | Fee base | Type | Last verified |
+|---|---|---|---|---|
+${indexRows}
+
+## Lifecycle triggers
+
+${data.lifecycleTriggers.map((trigger) => `- [${trigger.title}](/when/${trigger.slug})`).join('\n')}
+`
+fs.writeFileSync(path.join(out, 'fees.md'), feesMd)
+fs.writeFileSync(path.join(out, 'fees.json'), JSON.stringify(data, null, 2))
+
+for (const entry of data.entries) {
+  const prefix = entry.isSpecialCase ? 'special-cases' : 'fees'
+  fs.writeFileSync(path.join(out, prefix, `${entry.slug}.md`), entryMd(entry, prefix))
+}
+const topicEntries = [...new Set(data.entries.map((entry) => entry.topic))]
+for (const topic of topicEntries) {
+  const slug = topic.toLowerCase().replaceAll('&', 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+  const grouped = data.entries.filter((entry) => entry.topic === topic)
+  const rows = grouped.map((entry) => `- [${entry.title}](${entry.isSpecialCase ? `/special-cases/${entry.slug}` : `/fees/${entry.slug}`}) — ${entry.typicalRange}`).join('\n')
+  fs.writeFileSync(path.join(out, 'topics', `${slug}.md`), `# ${topic}\n\nLast verified: ${verified}. Educational reference only.\n\n${rows}\n`)
+}
+
+const llms = `# Compare Fund Fees
+
+> Every private fund fee, promote, and waterfall clause decoded in plain English with source-backed math on a $100,000 investment over five years. Information, not legal, tax, or investment advice.
+
+Last verified: ${verified}.
+
+## Canonical data
+- [All fee and clause data](/fees.json)
+- [All fee and clause data as Markdown](/fees.md)
+- [Research sources and assumptions](/data/research-sources.md)
+- [PPM/LPA audit route](/agent)
+- [Interactive calculator](/decode)
+
+## Human routes
+- [All fees](/all)
+- [A to Z](/a-to-z)
+- [Benchmarks](/benchmarks)
+- [How we list](/how-we-list)
+- [My deal sheet](/my-deal)
+
+## Core topics
+${data.entries.filter((entry) => !entry.isSpecialCase).map((entry) => `- [${entry.title}](/fees/${entry.slug}.md): ${entry.typicalRange}`).join('\n')}
+
+## Special cases
+${data.entries.filter((entry) => entry.isSpecialCase).map((entry) => `- [${entry.title}](/special-cases/${entry.slug}.md): ${entry.typicalRange}`).join('\n')}
+
+## Lifecycle triggers
+${data.lifecycleTriggers.map((trigger) => `- [${trigger.title}](/when/${trigger.slug})`).join('\n')}
+`
+fs.writeFileSync(path.join(out, 'llms.txt'), llms)
+console.log(`Generated ${data.entries.length} entries, ${data.lifecycleTriggers.length} lifecycle triggers, and Markdown twins.`)

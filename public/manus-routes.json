@@ -1,0 +1,16 @@
+{
+  "routes": [
+    {"path":"/","title":"CompareFundFees.com"},
+    {"path":"/all","title":"All fees"},
+    {"path":"/a-to-z","title":"A to Z"},
+    {"path":"/decode","title":"Decode a PPM"},
+    {"path":"/agent","title":"For your agent"},
+    {"path":"/my-deal","title":"My deal sheet"},
+    {"path":"/benchmarks","title":"Benchmarks"},
+    {"path":"/how-we-list","title":"How we list"},
+    {"path":"/fees/:slug","title":"Fee playbook"},
+    {"path":"/special-cases/:slug","title":"Special case"},
+    {"path":"/topics/:slug","title":"Topic"},
+    {"path":"/when/:slug","title":"Lifecycle trigger"}
+  ]
+}

@@ -1,0 +1,64 @@
+# Compare Fund Fees
+
+> Every private fund fee, promote, and waterfall clause decoded in plain English with source-backed math on a $100,000 investment over five years. Information, not legal, tax, or investment advice.
+
+Last verified: 2026-12-11.
+
+## Canonical data
+- [All fee and clause data](/fees.json)
+- [All fee and clause data as Markdown](/fees.md)
+- [Research sources and assumptions](/data/research-sources.md)
+- [PPM/LPA audit route](/agent)
+- [Interactive calculator](/decode)
+
+## Human routes
+- [All fees](/all)
+- [A to Z](/a-to-z)
+- [Benchmarks](/benchmarks)
+- [How we list](/how-we-list)
+- [My deal sheet](/my-deal)
+
+## Core topics
+- [Upfront and acquisition fees](/fees/upfront-acquisition-fees.md): Documented examples include 1% of fixed-asset purchase price in Cardone and 3% of investment cost in Elevate.Money; no universal median was verified.
+- [Annual management fees](/fees/annual-management-fees.md): KKR reports 1%–2% of committed capital during private-equity investment periods and generally 0.75% of invested capital afterward; cited fund filings show 1.25% of NAV.
+- [Carried interest and promotes](/fees/carried-interest-promotes.md): Public disclosures show approximately 20% underlying-fund carry, 10%–30% underlying-fund carry, 12.5% incentive allocations, and KKR real-asset profit sharing of 10%–20%; these are not one market median.
+- [Preferred returns and hurdles](/fees/preferred-return.md): KKR reports 8%–10% hurdles for real-asset funds; ILPA model language uses an annual rate compounded annually and calculated daily.
+- [GP catch-up mechanics](/fees/gp-catch-up.md): Public filings and model terms show 100% catch-up examples; ILPA model language also illustrates an 80% GP / 20% LP catch-up tier.
+- [Clawbacks and givebacks](/fees/clawbacks-givebacks.md): ILPA recommends significant escrow reserves, such as 30% of carry distributions or more, for non-whole-fund structures; sample terms vary.
+- [Transaction and financing fees](/fees/transaction-financing-fees.md): KKR discloses monitoring and transaction fees and says 80%–100% of allocable amounts are typically shared with fund investors; a universal financing-fee rate was not verified.
+- [Property and construction fees](/fees/property-operating-fees.md): The reviewed primary sources document affiliate-compensation and operating-partner disclosure concerns but do not establish a universal property-management or construction-fee range.
+- [Disposition and exit fees](/fees/disposition-exit-fees.md): Cardone disclosed a 1% disposition fee on sale price; no market-wide median was verified.
+- [Fund expenses and pass-throughs](/fees/fund-expenses-pass-throughs.md): SEC examination materials identify failures involving salaries, compliance, regulatory filings, office expenses, broken-deal costs, diligence, caps, and non-pro-rata allocations; no universal dollar range was verified.
+- [Fee bases and leverage multipliers](/fees/fee-bases-leverage.md): KKR documents several bases; SEC filings show total investment value and purchase-cost bases. No universal GAV definition exists.
+- [Fee offsets and rebates](/fees/fee-offsets-rebates.md): ILPA says offsets are commonly 60%–100% and prefers 100%; KKR reports 80%–100% sharing for allocable monitoring and transaction fees.
+- [Side letters and MFN rights](/fees/side-letters-mfn.md): The reviewed sources establish the importance of documenting offsets, waivers, and rebates but do not establish a universal side-letter discount.
+- [Special cases](/fees/special-cases-index.md): No universal range. Each case below identifies documented evidence or explicitly labels the impact as a model.
+
+## Special cases
+- [Gross asset value leverage trap](/special-cases/gav-leverage-trap.md): Documented GAV/total-investment-value bases exist; no universal 1.5% GAV benchmark was verified.
+- [American waterfall without escrow](/special-cases/american-waterfall-no-escrow.md): ILPA recommends significant reserves, such as 30% of carry distributions or more, for non-whole-fund structures; this is a benchmark position, not a universal term.
+- [100% GP catch-up cliff](/special-cases/100-percent-catch-up.md): Public filings and model terms show 100% catch-up examples; no universal catch-up percentage was verified.
+- [Non-cumulative preferred return](/special-cases/non-cumulative-pref.md): An SEC-filed example uses cumulative non-compounding preferred return; ILPA model language uses compounding. Both formulations exist.
+- [Double-layer fund-of-funds or co-GP SPV fees](/special-cases/double-layer-spv-fees.md): CPG Vintage Access expressly describes two layers and a possible third if an underlying investment is itself a fund-of-funds; CPG also disclosed 1%–1.75% underlying fees and about 20% carry.
+- [Unrealized NAV performance fees in evergreen funds](/special-cases/unrealized-nav-carry.md): Carlyle discloses incentive allocation on total return with a hurdle and high-water mark; no universal evergreen percentage was verified.
+- [Net-of-tax clawback haircut](/special-cases/net-of-tax-clawback.md): The SEC 2023 fact sheet addresses disclosure of pre-tax and post-tax clawback amounts; ILPA model terms include specified-tax treatment.
+- [Management fees on committed capital during slow deployment](/special-cases/committed-capital-drag.md): KKR reports 1%–2% of committed capital during the investment period and generally 0.75% of invested capital after it.
+- [Vertical integration and captive affiliate markups](/special-cases/captive-affiliate-fees.md): SEC staff observed inadequate disclosure of operating-partner roles and compensation and unsupported claims that affiliate terms were no less favorable.
+- [Non-traded REIT or Reg A upfront load stack](/special-cases/non-traded-reit-loads.md): SEC investor-bulletin benchmark quoted in a filed offering says non-traded REITs typically charge 10%–15% upfront costs; FS Credit REIT disclosed up to 3% selling commission plus 0.5% dealer-manager fee.
+- [Zombie fund extension fee harvesting](/special-cases/zombie-fund-extensions.md): No universal extension fee or rate was verified in the reviewed sources.
+- [Zero-pref platform fractional offerings](/special-cases/zero-pref-fractional-deals.md): Belpointe provides a no-load, no-acquisition/disposition-fee example but is not evidence that platform deals generally lack a pref.
+- [Refinance proceeds treated as profit](/special-cases/refi-proceeds-waterfall.md): ILPA says carry on recapitalizations should wait until the full amount of invested capital is realized on each recapitalized investment.
+- [Recycled capital fee compounding](/special-cases/recycled-capital-fees.md): ILPA model language addresses step-down and investment-cost definitions; no universal recycling-fee percentage was verified.
+- [Continuation fund or GP-led secondary rollover fees](/special-cases/continuation-fund-rollover.md): Skadden reports continuation fees are often about 1% based on invested capital and flags the sponsor-on-both-sides conflict; terms vary by transaction.
+- [Uncapped organizational and offering pass-throughs](/special-cases/uncapped-oo-expenses.md): Elevate.Money capped certain O&O reimbursement at 3% of gross offering proceeds; Concreit expected $300,000 and capped third-party O&O at $1.5 million.
+- [Monitoring and transaction fees without full offset](/special-cases/unoffset-monitoring-fees.md): KKR reports 80%–100% sharing of allocable monitoring and transaction fees; ILPA prefers 100% offsets; SEC staff has observed failures to apply offsets and monitoring-fee acceleration.
+- [In-house K-1 and fund-accounting bill-backs](/special-cases/in-house-admin-billbacks.md): The reviewed SEC filings document administrator reimbursements and fee offsets but did not verify a universal K-1 bill-back amount.
+
+## Lifecycle triggers
+- [Before signing the LPA or subscription](/when/before-signing)
+- [At initial capital call](/when/first-capital-call)
+- [During the investment period](/when/investment-period)
+- [Post-investment step-down](/when/step-down)
+- [At refinance or recapitalization](/when/refinance)
+- [During fund extension years](/when/extensions)
+- [At final exit and liquidation](/when/liquidation)

@@ -1,0 +1,1057 @@
+{
+  "datasetName": "CompareFundFees canonical fee and waterfall dataset",
+  "version": "0.1.0-review",
+  "license": "CC BY 4.0",
+  "purpose": "Educational benchmarking, fee and waterfall math, and LPA/PPM checklists. Not legal, tax, or investment advice.",
+  "verificationDate": "2026-12-11",
+  "baseline": {
+    "checkSize": 100000,
+    "years": 5,
+    "currency": "USD",
+    "defaultAssumptions": [
+      "No taxes, subscription-line borrowing, recycling, broken-deal expenses, interim distributions, or fee offsets unless an entry says otherwise.",
+      "Modeled impacts are illustrations, not market data or predictions.",
+      "Actual results require the governing LPA, PPM, subscription agreement, side letters, valuation policy, and financing documents."
+    ]
+  },
+  "coverage": {
+    "topics": 14,
+    "specialCases": 18,
+    "lifecycleTriggers": 7,
+    "feeAndClauseEntries": 32
+  },
+  "entries": [
+    {
+      "slug": "upfront-acquisition-fees",
+      "title": "Upfront and acquisition fees",
+      "topic": "Upfront & acquisition fees",
+      "lifecycleStage": "Before signing / investment period",
+      "isSpecialCase": false,
+      "typicalRange": "Documented examples include 1% of fixed-asset purchase price in Cardone and 3% of investment cost in Elevate.Money; no universal median was verified.",
+      "feeBase": "Purchase price, investment cost, or gross offering proceeds",
+      "fiveYearImpactOn100k": "Modeled acquisition-cost example: assume $100,000 LP equity plus $150,000 debt, so purchase price is $250,000. At 3% once, the charge is 3% \u00d7 $250,000 = $7,500 over five years. Do not multiply by five unless the documents charge it again.",
+      "plainEnglishSummary": "One-time fees can be charged when the fund buys an asset or forms the vehicle, often on purchase price rather than LP equity.",
+      "howItWorks": "A purchase-price fee is calculated as rate \u00d7 acquisition cost. The base may include assumed debt or other costs, so the definition matters.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Cardone Equity Fund IX Form 1-A](https://www.sec.gov/Archives/edgar/data/1801195/000147793220001372/cardone_1a.htm), 2020; issuer-specific terms.",
+        "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "annual-management-fees",
+      "title": "Annual management fees",
+      "topic": "Annual management fees",
+      "lifecycleStage": "Investment period / step-down",
+      "isSpecialCase": false,
+      "typicalRange": "KKR reports 1%\u20132% of committed capital during private-equity investment periods and generally 0.75% of invested capital afterward; cited fund filings show 1.25% of NAV.",
+      "feeBase": "Committed capital, invested capital, NAV, or GAV",
+      "fiveYearImpactOn100k": "Modeled committed-capital case: 2% \u00d7 $100,000 \u00d7 5 years = $10,000 cash fees. Modeled invested-capital case: 1.5% \u00d7 $80,000 \u00d7 5 = $6,000. Actual timing and step-downs require period-by-period inputs.",
+      "plainEnglishSummary": "The annual fee is the operating charge. The dollar result depends more on its base and step-down than on the headline percentage alone.",
+      "howItWorks": "Common documented bases include commitments during the investment period, invested capital after a step-down, NAV, and GAV/total investment value.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
+        "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
+        "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms.",
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "carried-interest-promotes",
+      "title": "Carried interest and promotes",
+      "topic": "Carried interest & promotes",
+      "lifecycleStage": "Distribution / exit",
+      "isSpecialCase": false,
+      "typicalRange": "Public disclosures show approximately 20% underlying-fund carry, 10%\u201330% underlying-fund carry, 12.5% incentive allocations, and KKR real-asset profit sharing of 10%\u201320%; these are not one market median.",
+      "feeBase": "Eligible net profits, total return, or residual proceeds",
+      "fiveYearImpactOn100k": "Modeled no-hurdle case: $180,000 proceeds \u2212 $100,000 capital = $80,000 profit; at 20% carry, GP receives $16,000 and LP receives $164,000 total. This is an illustration, not a quote.",
+      "plainEnglishSummary": "Carry is a share of eligible profit after the waterfall\u2019s required return-of-capital and hurdle tiers.",
+      "howItWorks": "The LPA defines eligible profit, the carry percentage, the waterfall order, and whether fees and expenses are returned before carry.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[CPG Capital Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/1560916/000089968113000029/cpgcpef-posami_010813.htm), 2013; underlying-fund/feeder disclosure.",
+        "[Dawson Private Markets Evergreen Fund N-2](https://www.sec.gov/Archives/edgar/data/2100319/000121390025122708/ea0269756-02_n2.htm), 2025; underlying-fund range.",
+        "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
+        "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "preferred-return",
+      "title": "Preferred returns and hurdles",
+      "topic": "Preferred returns & hurdles",
+      "lifecycleStage": "Distribution / exit",
+      "isSpecialCase": false,
+      "typicalRange": "KKR reports 8%\u201310% hurdles for real-asset funds; ILPA model language uses an annual rate compounded annually and calculated daily.",
+      "feeBase": "Contributions, capital at risk, or an IRR/equity-multiple hurdle",
+      "fiveYearImpactOn100k": "Modeled $100,000 at 8% simple for five years: $40,000 pref. At 8% annual compounding: $100,000 \u00d7 (1.08^5 \u2212 1) = $46,932.81. The difference is $6,932.81 before carry.",
+      "plainEnglishSummary": "A preferred return gives LPs a priority return before the GP receives an increased share, but rate, accrual, compounding, and cumulative status all change the result.",
+      "howItWorks": "The documents may calculate the pref from capital called or capital at risk, with simple or compounding accrual and with or without carry-forward of unpaid amounts.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
+        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "gp-catch-up",
+      "title": "GP catch-up mechanics",
+      "topic": "GP catch-up mechanics",
+      "lifecycleStage": "After preferred return / distribution",
+      "isSpecialCase": false,
+      "typicalRange": "Public filings and model terms show 100% catch-up examples; ILPA model language also illustrates an 80% GP / 20% LP catch-up tier.",
+      "feeBase": "Post-hurdle distributions until the carry target is reached",
+      "fiveYearImpactOn100k": "With $40,000 of simple pref and 20% carry, a full catch-up solves X = 20% \u00d7 ($40,000 + X), so X = $10,000. On $180,000 proceeds, total GP carry becomes $16,000 after the residual split.",
+      "plainEnglishSummary": "A catch-up tier routes post-hurdle dollars to the GP until the GP reaches the negotiated share of cumulative profits.",
+      "howItWorks": "A 100% catch-up can make the hurdle a soft threshold once returns are high enough; an 80/20 catch-up allocates the tier differently.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
+        "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
+        "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms.",
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "clawbacks-givebacks",
+      "title": "Clawbacks and givebacks",
+      "topic": "Clawbacks & givebacks",
+      "lifecycleStage": "Extension / liquidation",
+      "isSpecialCase": false,
+      "typicalRange": "ILPA recommends significant escrow reserves, such as 30% of carry distributions or more, for non-whole-fund structures; sample terms vary.",
+      "feeBase": "Previously distributed carry or LP distributions",
+      "fiveYearImpactOn100k": "No universal dollar amount. A simplified deal-by-deal illustration can pay $20,000 of carry on an early $100,000 deal profit while a later $20,000 loss creates a clawback need; actual netting and taxes are document-specific.",
+      "plainEnglishSummary": "A clawback can require the GP to return excess carry after later losses; an LP giveback can require LPs to return distributions for fund liabilities.",
+      "howItWorks": "The protection depends on timing, escrow, tax language, liability caps, and whether the fund is whole-of-fund or deal-by-deal.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.",
+        "[SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "transaction-financing-fees",
+      "title": "Transaction and financing fees",
+      "topic": "Transaction & financing fees",
+      "lifecycleStage": "Investment period / refinance",
+      "isSpecialCase": false,
+      "typicalRange": "KKR discloses monitoring and transaction fees and says 80%\u2013100% of allocable amounts are typically shared with fund investors; a universal financing-fee rate was not verified.",
+      "feeBase": "Transaction value, debt amount, portfolio-company revenue, or fixed cost",
+      "fiveYearImpactOn100k": "No universal dollar impact. If a deal charges a modeled 1% fee on a $250,000 purchase price, the one-time amount is $2,500; the documents must confirm whether debt placement, refinance, and break-up fees are separate.",
+      "plainEnglishSummary": "Debt placement, financing, monitoring, transaction, break-up, and refinance charges can sit outside the annual management fee.",
+      "howItWorks": "The LPA should identify who receives the fee, the base, whether it is charged to the fund or portfolio company, and whether it is offset.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
+        "[Partners Group co-investment application](https://www.sec.gov/Archives/edgar/data/1438089/000139834414004079/fp0011254_40appa.htm), 2014; co-investment allocation terms."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "property-operating-fees",
+      "title": "Property and construction fees",
+      "topic": "Property & construction fees",
+      "lifecycleStage": "Investment period / operations",
+      "isSpecialCase": false,
+      "typicalRange": "The reviewed primary sources document affiliate-compensation and operating-partner disclosure concerns but do not establish a universal property-management or construction-fee range.",
+      "feeBase": "EGI, project cost, rent, or fixed fee",
+      "fiveYearImpactOn100k": "No universal dollar impact. If a document states 1% of $100,000 of annual EGI, the modeled charge is $1,000 per year or $5,000 over five years before vacancy, caps, or offsets.",
+      "plainEnglishSummary": "Property management, construction management, leasing, and affiliate operating fees can add a second layer of economics in real estate.",
+      "howItWorks": "These charges may be based on effective gross income, project cost, rent, or a fixed schedule and may be paid to a sponsor affiliate.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
+        "[SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "disposition-exit-fees",
+      "title": "Disposition and exit fees",
+      "topic": "Disposition & exit fees",
+      "lifecycleStage": "Refinance / liquidation",
+      "isSpecialCase": false,
+      "typicalRange": "Cardone disclosed a 1% disposition fee on sale price; no market-wide median was verified.",
+      "feeBase": "Sale price, liquidation proceeds, or transaction value",
+      "fiveYearImpactOn100k": "Modeled sale-price case: if the $100,000 equity sits in a $250,000 asset and a 1% disposition fee applies once, the charge is $2,500. It is not a five-year annual fee.",
+      "plainEnglishSummary": "A sale or liquidation fee can be charged on gross sale proceeds even when the LP\u2019s equity gain is smaller.",
+      "howItWorks": "Check whether the fee is charged on sale price, net proceeds, refinancing proceeds, or continuation-vehicle consideration, and whether it is offset against carry or management fees.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Cardone Equity Fund IX Form 1-A](https://www.sec.gov/Archives/edgar/data/1801195/000147793220001372/cardone_1a.htm), 2020; issuer-specific terms.",
+        "[Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "fund-expenses-pass-throughs",
+      "title": "Fund expenses and pass-throughs",
+      "topic": "Fund expenses & pass-throughs",
+      "lifecycleStage": "Initial call / investment period",
+      "isSpecialCase": false,
+      "typicalRange": "SEC examination materials identify failures involving salaries, compliance, regulatory filings, office expenses, broken-deal costs, diligence, caps, and non-pro-rata allocations; no universal dollar range was verified.",
+      "feeBase": "Actual expense, commitment, NAV, or allocated portfolio cost",
+      "fiveYearImpactOn100k": "No universal dollar impact. If an uncapped expense pass-through totals $2,000 per year on the $100,000 investment, the five-year cash amount is $10,000; the dataset must label this as a model and not a benchmark.",
+      "plainEnglishSummary": "Legal, audit, tax, administrator, compliance, insurance, broken-deal, diligence, and other expenses may be charged to the fund if the documents permit them.",
+      "howItWorks": "The key questions are whether the expense is fund-level or GP overhead, whether there is a cap, whether allocation is pro rata, and whether an affiliate receives the payment.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
+        "[SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark.",
+        "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance.",
+        "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "fee-bases-leverage",
+      "title": "Fee bases and leverage multipliers",
+      "topic": "Fee bases & leverage multipliers",
+      "lifecycleStage": "Before signing / investment period",
+      "isSpecialCase": false,
+      "typicalRange": "KKR documents several bases; SEC filings show total investment value and purchase-cost bases. No universal GAV definition exists.",
+      "feeBase": "Equity, committed capital, invested capital, NAV, GAV, or purchase price",
+      "fiveYearImpactOn100k": "Modeled 60% LTV: $100,000 equity implies $250,000 GAV. A 1% GAV fee is $2,500 per year, versus a 1.5% equity fee of $1,500 per year. Over five flat years, those are $12,500 and $7,500 respectively.",
+      "plainEnglishSummary": "The same percentage can produce different dollars depending on whether it applies to equity, invested capital, GAV, NAV, or purchase price.",
+      "howItWorks": "At 60% LTV, $100,000 equity supports a $250,000 gross asset value under the simple relationship GAV = equity \u00f7 (1 \u2212 LTV).",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
+        "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms.",
+        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "fee-offsets-rebates",
+      "title": "Fee offsets and rebates",
+      "topic": "Fee offsets & rebates",
+      "lifecycleStage": "Investment period / ongoing",
+      "isSpecialCase": false,
+      "typicalRange": "ILPA says offsets are commonly 60%\u2013100% and prefers 100%; KKR reports 80%\u2013100% sharing for allocable monitoring and transaction fees.",
+      "feeBase": "Management fee or eligible portfolio-company fee income",
+      "fiveYearImpactOn100k": "Modeled case: $2,000 annual management fee with a 100% eligible offset reduces five-year fee cash by $10,000 if $2,000 of eligible fee income is generated each year. A 60% offset would reduce it by $6,000.",
+      "plainEnglishSummary": "An offset credits eligible portfolio-company or transaction fees against the management fee; the percentage and eligible categories matter.",
+      "howItWorks": "The LPA should state the offset percentage, timing, affiliate coverage, expense deductions, tax treatment, and whether unused credits roll forward.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
+        "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
+        "[SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "side-letters-mfn",
+      "title": "Side letters and MFN rights",
+      "topic": "Side letters & MFN rights",
+      "lifecycleStage": "Before signing",
+      "isSpecialCase": false,
+      "typicalRange": "The reviewed sources establish the importance of documenting offsets, waivers, and rebates but do not establish a universal side-letter discount.",
+      "feeBase": "Contractual fee, expense, governance, or co-investment term",
+      "fiveYearImpactOn100k": "No universal dollar impact. If a negotiated side letter reduces a 2% fee on $100,000 by 25% for five years, modeled savings are $2,500; the actual term must be verified in the signed side letter.",
+      "plainEnglishSummary": "Side letters can change fee rates, expense caps, reporting, co-investment rights, or MFN elections for specific LPs.",
+      "howItWorks": "An MFN clause may let an LP elect better terms from other side letters, subject to thresholds and excluded provisions.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance.",
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "special-cases-index",
+      "title": "Special cases",
+      "topic": "Special cases",
+      "lifecycleStage": "Before signing through liquidation",
+      "isSpecialCase": false,
+      "typicalRange": "No universal range. Each case below identifies documented evidence or explicitly labels the impact as a model.",
+      "feeBase": "Varies by clause and vehicle",
+      "fiveYearImpactOn100k": "Impact is case-specific. Do not sum these records automatically because a single deal may contain overlapping mechanisms.",
+      "plainEnglishSummary": "Special cases are structural combinations that can make ordinary headline terms misleading.",
+      "howItWorks": "Use the 18 records below as issue-spotting checklists, then model the complete fee and waterfall stack from the governing documents.",
+      "redFlagsInLpa": [
+        "The fee base is not defined with a numerical example and a valuation date.",
+        "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
+        "The waterfall does not state the order for capital, preferred return, catch-up, carry, clawback, and taxes."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (review)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
+        "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "gav-leverage-trap",
+      "title": "Gross asset value leverage trap",
+      "topic": "Fee bases & leverage multipliers",
+      "lifecycleStage": "Investment period",
+      "isSpecialCase": true,
+      "typicalRange": "Documented GAV/total-investment-value bases exist; no universal 1.5% GAV benchmark was verified.",
+      "feeBase": "GAV or total investment value",
+      "fiveYearImpactOn100k": "Modeled 65% LTV: $100,000 equity implies $285,714 GAV. At 1.5% annually for five years, fee cash is about $21,429, versus $7,500 at 1.5% on equity.",
+      "plainEnglishSummary": "A fee on gross asset value can be several times the same percentage on LP equity when debt is high.",
+      "howItWorks": "Define GAV, debt, reserves, and whether the fee base changes with valuation or refinancing.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (fee-basis)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms.",
+        "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
+        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "american-waterfall-no-escrow",
+      "title": "American waterfall without escrow",
+      "topic": "Clawbacks & givebacks",
+      "lifecycleStage": "Distribution / liquidation",
+      "isSpecialCase": true,
+      "typicalRange": "ILPA recommends significant reserves, such as 30% of carry distributions or more, for non-whole-fund structures; this is a benchmark position, not a universal term.",
+      "feeBase": "Early realized profits and later portfolio losses",
+      "fiveYearImpactOn100k": "Modeled two-deal case: $20,000 early carry can be paid on a $100,000 deal profit even though a later $20,000 loss leaves a clawback need.",
+      "plainEnglishSummary": "Deal-by-deal carry can be paid on early winners before later losses are known.",
+      "howItWorks": "Compare whole-fund versus deal-by-deal ordering, escrow percentage, clawback funding, write-down rules, and GP undertaking.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (waterfall)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.",
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "100-percent-catch-up",
+      "title": "100% GP catch-up cliff",
+      "topic": "GP catch-up mechanics",
+      "lifecycleStage": "After preferred return",
+      "isSpecialCase": true,
+      "typicalRange": "Public filings and model terms show 100% catch-up examples; no universal catch-up percentage was verified.",
+      "feeBase": "Post-hurdle distributions",
+      "fiveYearImpactOn100k": "With a $40,000 simple pref and 20% carry, full catch-up is $10,000 using X = 20% \u00d7 ($40,000 + X).",
+      "plainEnglishSummary": "After LPs receive the hurdle, 100% of the next dollars can go to the GP until the negotiated carry share is reached.",
+      "howItWorks": "Solve the catch-up tier from the LPA formula and test proceeds just below and above the hurdle.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (waterfall)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
+        "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
+        "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms.",
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "non-cumulative-pref",
+      "title": "Non-cumulative preferred return",
+      "topic": "Preferred returns & hurdles",
+      "lifecycleStage": "Distribution / operations",
+      "isSpecialCase": true,
+      "typicalRange": "An SEC-filed example uses cumulative non-compounding preferred return; ILPA model language uses compounding. Both formulations exist.",
+      "feeBase": "Contributions or capital at risk",
+      "fiveYearImpactOn100k": "Modeled $100,000 at 8%: a missed 6% portion in one year is $6,000 of foregone preference if the contract does not carry it forward. This is a sensitivity, not a universal result.",
+      "plainEnglishSummary": "An unpaid preferred return may disappear for a period instead of carrying forward if the LPA says it is non-cumulative.",
+      "howItWorks": "Look for cumulative/non-cumulative, simple/compound, accrual date, and whether unpaid amounts survive a missed distribution.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (waterfall)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
+        "[CPG Capital Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/1560916/000089968113000029/cpgcpef-posami_010813.htm), 2013; underlying-fund/feeder disclosure."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "double-layer-spv-fees",
+      "title": "Double-layer fund-of-funds or co-GP SPV fees",
+      "topic": "Special cases",
+      "lifecycleStage": "Investment period / ongoing",
+      "isSpecialCase": true,
+      "typicalRange": "CPG Vintage Access expressly describes two layers and a possible third if an underlying investment is itself a fund-of-funds; CPG also disclosed 1%\u20131.75% underlying fees and about 20% carry.",
+      "feeBase": "Each vehicle\u2019s NAV, commitment, or profits",
+      "fiveYearImpactOn100k": "Modeled stack: 1% upper-layer fee plus 1.5% underlying fee on $100,000 for five years equals $12,500 before carry and expenses. This is a transparent example, not a benchmark.",
+      "plainEnglishSummary": "A feeder, fund-of-funds, or co-GP layer can add its own management fee, incentive allocation, expenses, and placement fees above the underlying fund.",
+      "howItWorks": "Map every layer and identify whether the upper vehicle receives an offset or a separate performance fee.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (layer)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[CPG Vintage Access Fund III memorandum](https://www.sec.gov/Archives/edgar/data/1780338/000114420419044374/tv529249_posami.htm), 2019; issuer-specific layered-fee disclosure.",
+        "[CPG Capital Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/1560916/000089968113000029/cpgcpef-posami_010813.htm), 2013; underlying-fund/feeder disclosure.",
+        "[Partners Group co-investment application](https://www.sec.gov/Archives/edgar/data/1438089/000139834414004079/fp0011254_40appa.htm), 2014; co-investment allocation terms."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "unrealized-nav-carry",
+      "title": "Unrealized NAV performance fees in evergreen funds",
+      "topic": "Carried interest & promotes",
+      "lifecycleStage": "Ongoing valuation / redemption",
+      "isSpecialCase": true,
+      "typicalRange": "Carlyle discloses incentive allocation on total return with a hurdle and high-water mark; no universal evergreen percentage was verified.",
+      "feeBase": "NAV total return or unrealized appreciation",
+      "fiveYearImpactOn100k": "No universal dollar impact. A modeled 12.5% allocation on a $20,000 unrealized gain is $2,500, subject to the filing\u2019s hurdle, high-water mark, and reversal rules.",
+      "plainEnglishSummary": "An evergreen vehicle may accrue performance allocation on paper gains before an asset is sold.",
+      "howItWorks": "Check valuation policy, high-water mark, crystallization date, redemption treatment, and whether gains can reverse before carry is paid.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (valuation)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
+        "[Dawson Private Markets Evergreen Fund N-2](https://www.sec.gov/Archives/edgar/data/2100319/000121390025122708/ea0269756-02_n2.htm), 2025; underlying-fund range.",
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "net-of-tax-clawback",
+      "title": "Net-of-tax clawback haircut",
+      "topic": "Clawbacks & givebacks",
+      "lifecycleStage": "Liquidation / clawback",
+      "isSpecialCase": true,
+      "typicalRange": "The SEC 2023 fact sheet addresses disclosure of pre-tax and post-tax clawback amounts; ILPA model terms include specified-tax treatment.",
+      "feeBase": "Excess carry less defined taxes",
+      "fiveYearImpactOn100k": "Modeled $10,000 excess carry with a 40% tax haircut produces a $6,000 cash clawback. The rate is an assumption, not a tax benchmark.",
+      "plainEnglishSummary": "A contractual tax carve-out can reduce the cash a GP must return, leaving LPs short of the pre-tax overpayment.",
+      "howItWorks": "Compare pre-tax and post-tax clawback amounts and the tax assumptions; check current regulatory disclosure requirements and the contract.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (tax)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark.",
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "committed-capital-drag",
+      "title": "Management fees on committed capital during slow deployment",
+      "topic": "Annual management fees",
+      "lifecycleStage": "Investment period",
+      "isSpecialCase": true,
+      "typicalRange": "KKR reports 1%\u20132% of committed capital during the investment period and generally 0.75% of invested capital after it.",
+      "feeBase": "Committed capital",
+      "fiveYearImpactOn100k": "Modeled $100,000 commitment with only $20,000 invested: a 2% fee is $2,000 per year, equal to 10% of deployed cash; over five years it is $10,000 if the base never changes.",
+      "plainEnglishSummary": "A commitment-based fee continues on uncalled capital while deployment is slow.",
+      "howItWorks": "Check start date, investment-period end, step-down, recycling, and whether the base becomes invested capital.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (deployment)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "captive-affiliate-fees",
+      "title": "Vertical integration and captive affiliate markups",
+      "topic": "Property & construction fees",
+      "lifecycleStage": "Investment period / operations",
+      "isSpecialCase": true,
+      "typicalRange": "SEC staff observed inadequate disclosure of operating-partner roles and compensation and unsupported claims that affiliate terms were no less favorable.",
+      "feeBase": "EGI, construction cost, debt, transaction value, or fixed fee",
+      "fiveYearImpactOn100k": "No verified universal markup. Modeled stack of 1% property management plus 1% construction/other fees must be calculated on the actual bases and not added as a generic percentage of equity.",
+      "plainEnglishSummary": "A sponsor can collect separate fees through owned property, construction, lending, or operating affiliates.",
+      "howItWorks": "Identify each affiliate, service, pricing basis, conflict disclosure, and whether the fee is offset or capped against third-party pricing.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (affiliate)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
+        "[SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark.",
+        "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "non-traded-reit-loads",
+      "title": "Non-traded REIT or Reg A upfront load stack",
+      "topic": "Fund expenses & pass-throughs",
+      "lifecycleStage": "Initial capital call",
+      "isSpecialCase": true,
+      "typicalRange": "SEC investor-bulletin benchmark quoted in a filed offering says non-traded REITs typically charge 10%\u201315% upfront costs; FS Credit REIT disclosed up to 3% selling commission plus 0.5% dealer-manager fee.",
+      "feeBase": "Transaction price, NAV, or gross offering proceeds",
+      "fiveYearImpactOn100k": "Modeled 10% upfront load on $100,000 is $10,000 before investment. A disclosed 3.5% FS Credit REIT maximum would be $3,500, before ongoing servicing.",
+      "plainEnglishSummary": "Selling commissions, dealer-manager fees, servicing fees, and O&O costs can reduce invested capital before the first asset is acquired.",
+      "howItWorks": "Separate transaction-price loads from ongoing NAV servicing fees and record any cap or no-load alternative.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (load)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Concreit Reg A offering circular](https://www.sec.gov/Archives/edgar/data/1781324/000173112221000300/e2481_partiiandiii.htm), 2021; quotes SEC bulletin.",
+        "[FS Credit Real Estate Income Trust prospectus](https://www.sec.gov/Archives/edgar/data/1690536/000119312518253066/d609464d424b3.htm), 2018; issuer-specific terms.",
+        "[Belpointe REIT offering circular](https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm), 2019; issuer-specific terms."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "zombie-fund-extensions",
+      "title": "Zombie fund extension fee harvesting",
+      "topic": "Fund expenses & pass-throughs",
+      "lifecycleStage": "Extension years",
+      "isSpecialCase": true,
+      "typicalRange": "No universal extension fee or rate was verified in the reviewed sources.",
+      "feeBase": "NAV, invested capital, unreturned cost, or commitment",
+      "fiveYearImpactOn100k": "No universal dollar impact. A modeled 0.75% fee on $100,000 for two extra years is $1,500; actual base and extension rights control.",
+      "plainEnglishSummary": "An extension can preserve annual fees after the original investment period even when assets are stagnant or underwater.",
+      "howItWorks": "Check extension consent, fee base, step-down continuation, disposal plan, carry status, and LP advisory-committee rights.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (extension)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
+        "[Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "zero-pref-fractional-deals",
+      "title": "Zero-pref platform fractional offerings",
+      "topic": "Preferred returns & hurdles",
+      "lifecycleStage": "Before signing / initial call",
+      "isSpecialCase": true,
+      "typicalRange": "Belpointe provides a no-load, no-acquisition/disposition-fee example but is not evidence that platform deals generally lack a pref.",
+      "feeBase": "Investment amount, NAV, AUM, or transaction price",
+      "fiveYearImpactOn100k": "No universal dollar impact. A modeled 1% sourcing fee plus 1% annual AUM fee on $100,000 is $6,000 over five years before any promote.",
+      "plainEnglishSummary": "A fractional or platform deal may charge sourcing and annual AUM fees without giving investors a preferred return before sponsor economics.",
+      "howItWorks": "Confirm whether there is a preferred return, how sponsor fees affect eligible profit, and whether platform fees are separate from property-level charges.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (platform)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Belpointe REIT offering circular](https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm), 2019; issuer-specific terms.",
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "refi-proceeds-waterfall",
+      "title": "Refinance proceeds treated as profit",
+      "topic": "Preferred returns & hurdles",
+      "lifecycleStage": "At refinance or recapitalization",
+      "isSpecialCase": true,
+      "typicalRange": "ILPA says carry on recapitalizations should wait until the full amount of invested capital is realized on each recapitalized investment.",
+      "feeBase": "Refinance or recapitalization proceeds",
+      "fiveYearImpactOn100k": "No universal dollar impact. If $30,000 of refinance proceeds are distributed on a $100,000 investment, the waterfall must determine whether that is return of capital, pref, or profit before any carry is modeled.",
+      "plainEnglishSummary": "Debt proceeds may be distributed before the LP has recovered invested capital, creating a dispute about whether carry is due.",
+      "howItWorks": "Read deemed-distribution, return-of-capital, pref, recycling, and carry-on-recapitalization clauses together.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (refinance)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "recycled-capital-fees",
+      "title": "Recycled capital fee compounding",
+      "topic": "Fee bases & leverage multipliers",
+      "lifecycleStage": "Investment period / recycling",
+      "isSpecialCase": true,
+      "typicalRange": "ILPA model language addresses step-down and investment-cost definitions; no universal recycling-fee percentage was verified.",
+      "feeBase": "Recycled commitment, acquisition cost, or invested capital",
+      "fiveYearImpactOn100k": "Modeled example: a 1% acquisition fee charged twice on $100,000 of recycled cost is $2,000 total rather than $1,000.",
+      "plainEnglishSummary": "Reinvestment of early proceeds can let a sponsor charge a second acquisition fee or restart a fee base on the same LP dollar.",
+      "howItWorks": "Check recycling cap, fee base after realization, reinvestment period, and whether returned capital remains in commitments for management-fee purposes.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (recycling)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
+        "[Cardone Equity Fund IX Form 1-A](https://www.sec.gov/Archives/edgar/data/1801195/000147793220001372/cardone_1a.htm), 2020; issuer-specific terms."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "continuation-fund-rollover",
+      "title": "Continuation fund or GP-led secondary rollover fees",
+      "topic": "Side letters & MFN rights",
+      "lifecycleStage": "Extension / continuation transaction",
+      "isSpecialCase": true,
+      "typicalRange": "Skadden reports continuation fees are often about 1% based on invested capital and flags the sponsor-on-both-sides conflict; terms vary by transaction.",
+      "feeBase": "Invested capital, purchase price, or new vehicle NAV",
+      "fiveYearImpactOn100k": "Modeled 1% fee on $100,000 rolled invested capital is $1,000 per year in the new vehicle; carry crystallization must be modeled separately.",
+      "plainEnglishSummary": "A sponsor can sell an asset from one fund to a vehicle it also controls, crystallizing carry and resetting fees for rolling LPs.",
+      "howItWorks": "Check conflicts, valuation/fairness process, rollover election, selling-fund carry, new-fund fee basis, and advisory-committee approval.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (continuation)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice.",
+        "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "uncapped-oo-expenses",
+      "title": "Uncapped organizational and offering pass-throughs",
+      "topic": "Fund expenses & pass-throughs",
+      "lifecycleStage": "Initial capital call",
+      "isSpecialCase": true,
+      "typicalRange": "Elevate.Money capped certain O&O reimbursement at 3% of gross offering proceeds; Concreit expected $300,000 and capped third-party O&O at $1.5 million.",
+      "feeBase": "Gross offering proceeds, commitments, or actual cost",
+      "fiveYearImpactOn100k": "Modeled 1% of a $100,000 commitment is $1,000 upfront. An uncapped $250,000 fund-level cost allocated pro rata cannot be translated to this check without the fund\u2019s total commitments.",
+      "plainEnglishSummary": "Formation, legal, marketing, software, and offering costs can be shifted to investors without a hard cap.",
+      "howItWorks": "Find the cap, included categories, affiliate reimbursement rule, approval process, and whether unused cap rolls forward.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (cap)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms.",
+        "[Concreit Reg A offering circular](https://www.sec.gov/Archives/edgar/data/1781324/000173112221000300/e2481_partiiandiii.htm), 2021; quotes SEC bulletin.",
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "unoffset-monitoring-fees",
+      "title": "Monitoring and transaction fees without full offset",
+      "topic": "Fee offsets & rebates",
+      "lifecycleStage": "Investment period / exit",
+      "isSpecialCase": true,
+      "typicalRange": "KKR reports 80%\u2013100% sharing of allocable monitoring and transaction fees; ILPA prefers 100% offsets; SEC staff has observed failures to apply offsets and monitoring-fee acceleration.",
+      "feeBase": "Portfolio-company fee income or management fee",
+      "fiveYearImpactOn100k": "Modeled $2,000 annual portfolio-company fee allocated to the fund: 100% offset saves $10,000 over five years; 50% offset saves $5,000.",
+      "plainEnglishSummary": "Portfolio-company fees can become a second sponsor revenue stream when the LPA does not fully offset them against management fees.",
+      "howItWorks": "Trace each fee, recipient, eligible fund allocation, offset percentage, expense deductions, acceleration clause, and timing.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (offset)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
+        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
+        "[SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark."
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "in-house-admin-billbacks",
+      "title": "In-house K-1 and fund-accounting bill-backs",
+      "topic": "Fund expenses & pass-throughs",
+      "lifecycleStage": "Initial call / ongoing",
+      "isSpecialCase": true,
+      "typicalRange": "The reviewed SEC filings document administrator reimbursements and fee offsets but did not verify a universal K-1 bill-back amount.",
+      "feeBase": "Per-investor charge, fund expense, or NAV",
+      "fiveYearImpactOn100k": "No universal dollar impact. A modeled $3,000 annual per-LP bill-back is $15,000 over five years, but that amount is an assumption and not a verified benchmark.",
+      "plainEnglishSummary": "A fund may separately bill administration or tax work that investors assumed the management fee covered.",
+      "howItWorks": "Look for administrator agreement, related-party status, per-investor charges, cap, allocation method, and management-fee offset.",
+      "redFlagsInLpa": [
+        "The fee base is defined by a cross-reference, schedule, affiliate agreement, or valuation policy rather than in the headline fee section.",
+        "The document uses terms such as generally, substantially all, reasonable expenses, or at the discretion of the manager without a cap or example.",
+        "The clause does not state timing, offsets, step-downs, escrow, clawback, or treatment of unrealized and refinance proceeds."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (admin)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
+        "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance.",
+        "[SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark."
+      ],
+      "lastVerified": "2026-12-11"
+    }
+  ],
+  "lifecycleTriggers": [
+    {
+      "slug": "before-signing",
+      "title": "Before signing the LPA or subscription",
+      "when": "Before signing the LPA / Subscription",
+      "checklist": [
+        "Map every fee base and recipient.",
+        "Ask for the MFN process, side-letter elections, fee caps, offsets, and waterfall model.",
+        "Run low, base, and high cases before wiring."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (pre-signing)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "first-capital-call",
+      "title": "At initial capital call",
+      "when": "At initial capital call (Day 1)",
+      "checklist": [
+        "Confirm O&O loads, expense caps, fee start date, and commitment amount.",
+        "Reconcile the capital-call notice to the subscription agreement.",
+        "Record any upfront deduction separately from invested capital."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (capital-call)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "investment-period",
+      "title": "During the investment period",
+      "when": "During the investment period (Years 1-3)",
+      "checklist": [
+        "Track acquisition, financing, monitoring, affiliate, and broken-deal fees.",
+        "Test offsets and the commitment-versus-invested-capital base.",
+        "Reconcile each capital event to the LPA definitions."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (investment-period)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "step-down",
+      "title": "Post-investment step-down",
+      "when": "Post-investment step-down (Year 4+)",
+      "checklist": [
+        "Confirm the rate and base actually step down.",
+        "Check realized, written-off, and permanently impaired investments are removed if the contract says so.",
+        "Model extension-year fees separately."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (step-down)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "refinance",
+      "title": "At refinance or recapitalization",
+      "when": "At refinance or recapitalization",
+      "checklist": [
+        "Classify proceeds as debt proceeds, return of capital, preferred return, or profit under the LPA.",
+        "Check whether carry can be paid before invested capital is realized.",
+        "Recalculate the fee base after the transaction."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (refinance)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "extensions",
+      "title": "During fund extension years",
+      "when": "During fund extension years (Years 7-10+)",
+      "checklist": [
+        "Confirm consent rights and extension fees.",
+        "Check whether management fees continue on commitment, NAV, or unreturned cost.",
+        "Review valuation, disposal plan, and carry/clawback status."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (extensions)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "slug": "liquidation",
+      "title": "At final exit and liquidation",
+      "when": "At final exit & liquidation",
+      "checklist": [
+        "Reconcile disposition fees, final waterfall tiers, carry, and clawback.",
+        "Confirm escrow release and GP undertaking.",
+        "Review final capital account and tax allocations with a specialist."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (liquidation)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "lastVerified": "2026-12-11"
+    }
+  ],
+  "sourceIndex": {
+    "kkr": "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
+    "cardone": "[Cardone Equity Fund IX Form 1-A](https://www.sec.gov/Archives/edgar/data/1801195/000147793220001372/cardone_1a.htm), 2020; issuer-specific terms.",
+    "principal": "[Principal Private Credit Fund N-2](https://www.sec.gov/Archives/edgar/data/2016900/000201690024000008/n-2principalprivatecreditf.htm), 2024; issuer-specific terms.",
+    "cpg": "[CPG Capital Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/1560916/000089968113000029/cpgcpef-posami_010813.htm), 2013; underlying-fund/feeder disclosure.",
+    "dawson": "[Dawson Private Markets Evergreen Fund N-2](https://www.sec.gov/Archives/edgar/data/2100319/000121390025122708/ea0269756-02_n2.htm), 2025; underlying-fund range.",
+    "partners": "[Partners Group co-investment application](https://www.sec.gov/Archives/edgar/data/1438089/000139834414004079/fp0011254_40appa.htm), 2014; co-investment allocation terms.",
+    "cpgvintage": "[CPG Vintage Access Fund III memorandum](https://www.sec.gov/Archives/edgar/data/1780338/000114420419044374/tv529249_posami.htm), 2019; issuer-specific layered-fee disclosure.",
+    "fsreit": "[FS Credit Real Estate Income Trust prospectus](https://www.sec.gov/Archives/edgar/data/1690536/000119312518253066/d609464d424b3.htm), 2018; issuer-specific terms.",
+    "belpointe": "[Belpointe REIT offering circular](https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm), 2019; issuer-specific terms.",
+    "carlyle": "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
+    "brookfield": "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms.",
+    "elevate": "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms.",
+    "concreit": "[Concreit Reg A offering circular](https://www.sec.gov/Archives/edgar/data/1781324/000173112221000300/e2481_partiiandiii.htm), 2021; quotes SEC bulletin.",
+    "ilpa": "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
+    "ilpa_model": "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
+    "ilpa_reporting": "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance.",
+    "risk_alert": "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
+    "sec_rules": "[SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark.",
+    "calpers": "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.",
+    "skadden": "[Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice.",
+    "dera": "[SEC DERA Form PF study](https://www.sec.gov/files/dera_wp_pf-perf-fee-alloc-2501.pdf), 2025; aggregate industry statistic."
+  }
+}
