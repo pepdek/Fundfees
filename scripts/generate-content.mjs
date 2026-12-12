@@ -105,6 +105,7 @@ Last verified: ${verified}.
 - [Benchmarks](/benchmarks)
 - [How we list](/how-we-list)
 - [My deal sheet](/my-deal)
+- [Deal Check Kit (paid)](/kit.md)
 
 ## Core topics
 ${data.entries.filter((entry) => !entry.isSpecialCase).map((entry) => `- [${entry.title}](/fees/${entry.slug}.md): ${entry.typicalRange}`).join('\n')}
@@ -116,4 +117,13 @@ ${data.entries.filter((entry) => entry.isSpecialCase).map((entry) => `- [${entry
 ${data.lifecycleTriggers.map((trigger) => `- [${trigger.title}](/when/${trigger.slug})`).join('\n')}
 `
 fs.writeFileSync(path.join(out, 'llms.txt'), llms)
+const kit = JSON.parse(fs.readFileSync(path.join(root, 'data/kit.json'), 'utf8'))
+fs.writeFileSync(path.join(out, 'kit.md'), `# ${kit.name}
+
+> ${kit.price}, one time. ${kit.checkoutUrl ? `[Buy](${kit.checkoutUrl})` : 'Not on sale yet.'} The same download for every buyer. Information, not legal, tax, or investment advice.
+
+${kit.includes.map(([title, text]) => `- **${title}:** ${text}`).join('\n')}
+
+No document uploads, personal reviews or calls. Built on US-style fund terms. The full dataset stays free: [fees.md](/fees.md).
+`)
 console.log(`Generated ${data.entries.length} entries, ${data.lifecycleTriggers.length} lifecycle triggers, and Markdown twins.`)

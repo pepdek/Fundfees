@@ -17,6 +17,7 @@ Last verified: 2026-12-11.
 - [Benchmarks](/benchmarks)
 - [How we list](/how-we-list)
 - [My deal sheet](/my-deal)
+- [Deal Check Kit (paid)](/kit.md)
 
 ## Core topics
 - [Upfront and acquisition fees](/fees/upfront-acquisition-fees.md): Documented examples include 1% of fixed-asset purchase price in Cardone and 3% of investment cost in Elevate.Money; no universal median was verified.

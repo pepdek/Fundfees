@@ -411,3 +411,25 @@ h1, h2, h3, .agent-panel pre, .hero-deck { overflow-wrap: anywhere; }
 .agent-grid > * { min-width: 0; }
 @media (max-width: 720px) { .agent-grid { grid-template-columns: minmax(0,1fr); } }
 @media (max-width: 360px) { .page-intro h1 { font-size: 44px; } }
+
+/* Deal Check Kit calls to action */
+.kit-cta { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.kit-cta strong { display: block; font: 700 22px/1.15 Georgia, serif; margin: 8px 0 6px; }
+.kit-cta p { margin: 0; font-size: 13px; line-height: 1.5; color: var(--muted); max-width: 560px; }
+.kit-cta .button { flex: none; }
+.kit-cta-banner { max-width: 1300px; margin: 0 auto 70px; padding: 38px 40px; border-radius: 22px; background: #111613; color: #eef4ef; }
+.kit-cta-banner strong { font-size: 34px; }
+.kit-cta-banner p { color: #b9c4bc; }
+.kit-cta-strip { border: 1px solid var(--line); border-radius: 16px; padding: 20px 23px; margin-bottom: 24px; }
+.kit-cta-panel, .kit-cta-aside { flex-direction: column; align-items: flex-start; gap: 16px; border: 1px solid var(--terracotta); border-radius: 16px; padding: 22px; margin: 18px 0; color: var(--ink); background: #fbf6ef; }
+.kit-layout { display: grid; grid-template-columns: minmax(0,2fr) minmax(0,1fr); gap: 50px; align-items: start; }
+.kit-list > div { display: grid; grid-template-columns: 40px 1fr; border-top: 1px solid var(--line); padding: 22px 0; }
+.kit-list b { color: var(--terracotta); font-size: 12px; }
+.kit-list h2 { margin: 0 0 8px; font: 700 25px/1.15 Georgia, serif; }
+.kit-list p, .kit-buy p { color: var(--muted); font-size: 13px; line-height: 1.55; margin: 0; }
+.kit-buy { display: flex; flex-direction: column; gap: 16px; }
+.kit-price { font: 700 56px/1 Georgia, serif; }
+@media (max-width: 1340px) { .kit-cta-banner { margin-left: 24px; margin-right: 24px; } }
+@media (max-width: 720px) { .kit-cta-banner, .kit-cta-strip { flex-direction: column; align-items: flex-start; } .kit-cta-banner { margin: 0 18px 50px; padding: 28px 22px; } .kit-cta-banner strong { font-size: 28px; } .kit-layout { grid-template-columns: minmax(0,1fr); gap: 30px; } }
+.kit-buy .button-outline { color: var(--ink); border-color: var(--ink); }
+.kit-cta .button span, .kit-buy .button-primary span { color: #fff; }
