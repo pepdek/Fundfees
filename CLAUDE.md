@@ -129,15 +129,7 @@ The canonical dataset currently contains:
 
 ## Design guidance for future edits
 
-Preserve the contrast between quiet light sections and focused dark windows. If adding a new interactive module, prefer a rounded dark panel with a clear header/chrome and a small number of high-signal controls. Keep the dataset, source date, and assumptions visible near claims. Avoid generic SaaS gradients, sponsor-style badges, stock photography, and decorative metrics unsupported by the data.
-
-Use the existing visual vocabulary:
-
-- `--paper`, `--paper-deep`, `--ink`, `--muted`, `--line`.
-- `--terracotta` for action/warning.
-- `--sage` for verification.
-- `.hero-window` / `.reference-canvas-panel` for dark focused windows.
-- `.status-dot`, `.window-chrome`, `.canvas-step`, and `.receipt-orb` for small interface signals.
+Follow `UNVIBE.md`. It replaces the earlier warm, windowed look. Fonts: Besley and Alegreya Sans, self-hosted in `public/fonts`. Colour tokens are at the top of `src/styles.css`. The one highlight idea is the blue-pencil circle (`Mark`). Keep the dataset, source date and assumptions visible near claims.
 
 ## Handoff caveats
 
