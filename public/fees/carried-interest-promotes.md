@@ -15,7 +15,9 @@ Carry is a share of eligible profit after the waterfall’s required return-of-c
 
 The LPA defines eligible profit, the carry percentage, the waterfall order, and whether fees and expenses are returned before carry.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $16,000 (20% carry on $80K profit, no hurdle)
 
 Modeled no-hurdle case: $180,000 proceeds − $100,000 capital = $80,000 profit; at 20% carry, GP receives $16,000 and LP receives $164,000 total. This is an illustration, not a quote.
 

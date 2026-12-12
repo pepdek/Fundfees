@@ -15,7 +15,9 @@ Reinvestment of early proceeds can let a sponsor charge a second acquisition fee
 
 Check recycling cap, fee base after realization, reinvestment period, and whether returned capital remains in commitments for management-fee purposes.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $2,000 (1% acquisition fee charged twice)
 
 Modeled example: a 1% acquisition fee charged twice on $100,000 of recycled cost is $2,000 total rather than $1,000.
 
@@ -36,4 +38,4 @@ Modeled example: a 1% acquisition fee charged twice on $100,000 of recycled cost
 - [ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.
 - [Cardone Equity Fund IX Form 1-A](https://www.sec.gov/Archives/edgar/data/1801195/000147793220001372/cardone_1a.htm), 2020; issuer-specific terms.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

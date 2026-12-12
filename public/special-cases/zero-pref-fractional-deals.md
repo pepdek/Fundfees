@@ -15,7 +15,9 @@ A fractional or platform deal may charge sourcing and annual AUM fees without gi
 
 Confirm whether there is a preferred return, how sponsor fees affect eligible profit, and whether platform fees are separate from property-level charges.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $6,000 (1% once plus 1% a year, 5 years)
 
 No universal dollar impact. A modeled 1% sourcing fee plus 1% annual AUM fee on $100,000 is $6,000 over five years before any promote.
 
@@ -36,4 +38,4 @@ No universal dollar impact. A modeled 1% sourcing fee plus 1% annual AUM fee on 
 - [Belpointe REIT offering circular](https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm), 2019; issuer-specific terms.
 - [SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

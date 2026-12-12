@@ -15,7 +15,9 @@ Debt placement, financing, monitoring, transaction, break-up, and refinance char
 
 The LPA should identify who receives the fee, the base, whether it is charged to the fund or portfolio company, and whether it is offset.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $2,500 (1% once on a $250K purchase price)
 
 No universal dollar impact. If a deal charges a modeled 1% fee on a $250,000 purchase price, the one-time amount is $2,500; the documents must confirm whether debt placement, refinance, and break-up fees are separate.
 

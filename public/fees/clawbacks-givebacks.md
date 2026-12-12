@@ -15,7 +15,9 @@ A clawback can require the GP to return excess carry after later losses; an LP g
 
 The protection depends on timing, escrow, tax language, liability caps, and whether the fund is whole-of-fund or deal-by-deal.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** Varies (Depends on netting, escrow and taxes)
 
 No universal dollar amount. A simplified deal-by-deal illustration can pay $20,000 of carry on an early $100,000 deal profit while a later $20,000 loss creates a clawback need; actual netting and taxes are document-specific.
 
@@ -36,6 +38,5 @@ No universal dollar amount. A simplified deal-by-deal illustration can pay $20,0
 - [ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.
 - [ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.
 - [CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.
-- [SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark.
 
 [Back to all fees](/all)

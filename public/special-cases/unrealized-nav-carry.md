@@ -15,7 +15,9 @@ An evergreen vehicle may accrue performance allocation on paper gains before an 
 
 Check valuation policy, high-water mark, crystallization date, redemption treatment, and whether gains can reverse before carry is paid.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $2,500 (12.5% of a $20K unrealized gain)
 
 No universal dollar impact. A modeled 12.5% allocation on a $20,000 unrealized gain is $2,500, subject to the filing’s hurdle, high-water mark, and reversal rules.
 
@@ -37,4 +39,4 @@ No universal dollar impact. A modeled 12.5% allocation on a $20,000 unrealized g
 - [Dawson Private Markets Evergreen Fund N-2](https://www.sec.gov/Archives/edgar/data/2100319/000121390025122708/ea0269756-02_n2.htm), 2025; underlying-fund range.
 - [SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

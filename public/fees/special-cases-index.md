@@ -15,7 +15,9 @@ Special cases are structural combinations that can make ordinary headline terms 
 
 Use the 18 records below as issue-spotting checklists, then model the complete fee and waterfall stack from the governing documents.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** Varies (Depends on which clauses stack)
 
 Impact is case-specific. Do not sum these records automatically because a single deal may contain overlapping mechanisms.
 

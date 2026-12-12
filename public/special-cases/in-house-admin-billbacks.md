@@ -15,7 +15,9 @@ A fund may separately bill administration or tax work that investors assumed the
 
 Look for administrator agreement, related-party status, per-investor charges, cap, allocation method, and management-fee offset.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $15,000 (Assumed $3K a year per LP, 5 years)
 
 No universal dollar impact. A modeled $3,000 annual per-LP bill-back is $15,000 over five years, but that amount is an assumption and not a verified benchmark.
 
@@ -35,6 +37,5 @@ No universal dollar impact. A modeled $3,000 annual per-LP bill-back is $15,000 
 
 - [SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.
 - [ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance.
-- [SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

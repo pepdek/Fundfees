@@ -15,7 +15,9 @@ Selling commissions, dealer-manager fees, servicing fees, and O&O costs can redu
 
 Separate transaction-price loads from ongoing NAV servicing fees and record any cap or no-load alternative.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $10,000 (10% upfront load, once)
 
 Modeled 10% upfront load on $100,000 is $10,000 before investment. A disclosed 3.5% FS Credit REIT maximum would be $3,500, before ongoing servicing.
 
@@ -37,4 +39,4 @@ Modeled 10% upfront load on $100,000 is $10,000 before investment. A disclosed 3
 - [FS Credit Real Estate Income Trust prospectus](https://www.sec.gov/Archives/edgar/data/1690536/000119312518253066/d609464d424b3.htm), 2018; issuer-specific terms.
 - [Belpointe REIT offering circular](https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm), 2019; issuer-specific terms.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

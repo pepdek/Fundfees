@@ -15,7 +15,9 @@ A fee on gross asset value can be several times the same percentage on LP equity
 
 Define GAV, debt, reserves, and whether the fee base changes with valuation or refinancing.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $21,429 (1.5% on $285,714 gross assets, 5 years)
 
 Modeled 65% LTV: $100,000 equity implies $285,714 GAV. At 1.5% annually for five years, fee cash is about $21,429, versus $7,500 at 1.5% on equity.
 
@@ -37,4 +39,4 @@ Modeled 65% LTV: $100,000 equity implies $285,714 GAV. At 1.5% annually for five
 - [KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.
 - [ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

@@ -15,7 +15,9 @@ Portfolio-company fees can become a second sponsor revenue stream when the LPA d
 
 Trace each fee, recipient, eligible fund allocation, offset percentage, expense deductions, acceleration clause, and timing.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $5,000 (Lost with a 50% offset instead of 100%, 5 years)
 
 Modeled $2,000 annual portfolio-company fee allocated to the fund: 100% offset saves $10,000 over five years; 50% offset saves $5,000.
 
@@ -36,6 +38,5 @@ Modeled $2,000 annual portfolio-company fee allocated to the fund: 100% offset s
 - [KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.
 - [ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.
 - [SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.
-- [SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

@@ -15,7 +15,9 @@ A sponsor can sell an asset from one fund to a vehicle it also controls, crystal
 
 Check conflicts, valuation/fairness process, rollover election, selling-fund carry, new-fund fee basis, and advisory-committee approval.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $1,000/yr (1% a year on $100K rolled over)
 
 Modeled 1% fee on $100,000 rolled invested capital is $1,000 per year in the new vehicle; carry crystallization must be modeled separately.
 
@@ -36,4 +38,4 @@ Modeled 1% fee on $100,000 rolled invested capital is $1,000 per year in the new
 - [Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice.
 - [ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

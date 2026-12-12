@@ -15,7 +15,9 @@ Side letters can change fee rates, expense caps, reporting, co-investment rights
 
 An MFN clause may let an LP elect better terms from other side letters, subject to thresholds and excluded provisions.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $2,500 (Saved: 25% off a 2% fee, 5 years)
 
 No universal dollar impact. If a negotiated side letter reduces a 2% fee on $100,000 by 25% for five years, modeled savings are $2,500; the actual term must be verified in the signed side letter.
 

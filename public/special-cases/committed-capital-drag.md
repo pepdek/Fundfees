@@ -15,7 +15,9 @@ A commitment-based fee continues on uncalled capital while deployment is slow.
 
 Check start date, investment-period end, step-down, recycling, and whether the base becomes invested capital.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $10,000 (2% a year with only $20K invested, 5 years)
 
 Modeled $100,000 commitment with only $20,000 invested: a 2% fee is $2,000 per year, equal to 10% of deployed cash; over five years it is $10,000 if the base never changes.
 
@@ -36,4 +38,4 @@ Modeled $100,000 commitment with only $20,000 invested: a 2% fee is $2,000 per y
 - [KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.
 - [ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

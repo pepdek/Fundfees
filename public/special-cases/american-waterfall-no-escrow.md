@@ -15,7 +15,9 @@ Deal-by-deal carry can be paid on early winners before later losses are known.
 
 Compare whole-fund versus deal-by-deal ordering, escrow percentage, clawback funding, write-down rules, and GP undertaking.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** Varies (Depends on later losses and escrow)
 
 Modeled two-deal case: $20,000 early carry can be paid on a $100,000 deal profit even though a later $20,000 loss leaves a clawback need.
 
@@ -37,4 +39,4 @@ Modeled two-deal case: $20,000 early carry can be paid on a $100,000 deal profit
 - [CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.
 - [ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

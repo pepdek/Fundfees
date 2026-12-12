@@ -15,7 +15,9 @@ The same percentage can produce different dollars depending on whether it applie
 
 At 60% LTV, $100,000 equity supports a $250,000 gross asset value under the simple relationship GAV = equity ÷ (1 − LTV).
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $12,500 (1% on $250K gross assets, 5 years)
 
 Modeled 60% LTV: $100,000 equity implies $250,000 GAV. A 1% GAV fee is $2,500 per year, versus a 1.5% equity fee of $1,500 per year. Over five flat years, those are $12,500 and $7,500 respectively.
 

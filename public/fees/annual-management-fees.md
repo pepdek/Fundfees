@@ -15,7 +15,9 @@ The annual fee is the operating charge. The dollar result depends more on its ba
 
 Common documented bases include commitments during the investment period, invested capital after a step-down, NAV, and GAV/total investment value.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $10,000 (2% a year on $100K committed, 5 years)
 
 Modeled committed-capital case: 2% × $100,000 × 5 years = $10,000 cash fees. Modeled invested-capital case: 1.5% × $80,000 × 5 = $6,000. Actual timing and step-downs require period-by-period inputs.
 

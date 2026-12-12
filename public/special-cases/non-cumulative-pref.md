@@ -15,7 +15,9 @@ An unpaid preferred return may disappear for a period instead of carrying forwar
 
 Look for cumulative/non-cumulative, simple/compound, accrual date, and whether unpaid amounts survive a missed distribution.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $6,000 (Pref lost from a 6% shortfall in one year)
 
 Modeled $100,000 at 8%: a missed 6% portion in one year is $6,000 of foregone preference if the contract does not carry it forward. This is a sensitivity, not a universal result.
 
@@ -37,4 +39,4 @@ Modeled $100,000 at 8%: a missed 6% portion in one year is $6,000 of foregone pr
 - [ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.
 - [CPG Capital Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/1560916/000089968113000029/cpgcpef-posami_010813.htm), 2013; underlying-fund/feeder disclosure.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

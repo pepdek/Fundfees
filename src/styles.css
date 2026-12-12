@@ -399,3 +399,15 @@ body { background: var(--paper); }
   .canvas-step { grid-template-columns: 33px 1fr 20px; padding: 19px 0; }
   .canvas-step.is-active { margin: 0 -7px; padding-left: 10px; padding-right: 10px; }
 }
+
+.card-impact small { color: var(--muted); font-size: 11px; line-height: 1.35; }
+/* Let filter controls shrink: long option labels were widening the page on phones. */
+.filter-bar > * { min-width: 0; max-width: 100%; }
+.filter-bar select, .search-field input { width: 100%; min-width: 0; }
+@media (max-width: 1050px) { .filter-bar { grid-template-columns: minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr); } }
+@media (max-width: 720px) { .filter-bar { grid-template-columns: repeat(2, minmax(0,1fr)); } .hero-window { margin-top: 36px; } }
+/* Narrow phones: long words and URLs must wrap instead of widening the page. */
+h1, h2, h3, .agent-panel pre, .hero-deck { overflow-wrap: anywhere; }
+.agent-grid > * { min-width: 0; }
+@media (max-width: 720px) { .agent-grid { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 360px) { .page-intro h1 { font-size: 44px; } }

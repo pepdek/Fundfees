@@ -15,7 +15,9 @@ A sale or liquidation fee can be charged on gross sale proceeds even when the LP
 
 Check whether the fee is charged on sale price, net proceeds, refinancing proceeds, or continuation-vehicle consideration, and whether it is offset against carry or management fees.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $2,500 (1% once on a $250K sale)
 
 Modeled sale-price case: if the $100,000 equity sits in a $250,000 asset and a 1% disposition fee applies once, the charge is $2,500. It is not a five-year annual fee.
 

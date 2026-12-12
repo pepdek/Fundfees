@@ -15,7 +15,9 @@ A sponsor can collect separate fees through owned property, construction, lendin
 
 Identify each affiliate, service, pricing basis, conflict disclosure, and whether the fee is offset or capped against third-party pricing.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** Varies (Each affiliate fee has its own base)
 
 No verified universal markup. Modeled stack of 1% property management plus 1% construction/other fees must be calculated on the actual bases and not added as a generic percentage of equity.
 
@@ -34,7 +36,6 @@ No verified universal markup. Modeled stack of 1% property management plus 1% co
 ## Source notes
 
 - [SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.
-- [SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark.
 - [Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

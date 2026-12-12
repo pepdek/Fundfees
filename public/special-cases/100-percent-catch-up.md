@@ -15,7 +15,9 @@ After LPs receive the hurdle, 100% of the next dollars can go to the GP until th
 
 Solve the catch-up tier from the LPA formula and test proceeds just below and above the hurdle.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $10,000 (Catch-up tier on $40K pref, 20% carry)
 
 With a $40,000 simple pref and 20% carry, full catch-up is $10,000 using X = 20% × ($40,000 + X).
 
@@ -38,4 +40,4 @@ With a $40,000 simple pref and 20% carry, full catch-up is $10,000 using X = 20%
 - [Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms.
 - [CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

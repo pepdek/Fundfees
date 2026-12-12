@@ -12,7 +12,7 @@ SEC-filed examples document 1% acquisition, asset-management, and disposition fe
 
 ILPA Principles and model terms document waterfall mechanics rather than market medians. They cover whole-of-fund ordering, preferred-return accrual, catch-up, escrow, clawback, giveback, recapitalization, and fee offsets. ILPA reports management-fee offsets commonly at 60% to 100% and prefers 100% offsets for portfolio-company fees. [8] [9]
 
-SEC examination materials identify recurring execution failures involving undisclosed or misallocated expenses, affiliate compensation, valuation-driven overcharges, contractual caps, monitoring-fee acceleration, and fee offsets. The SEC's private-fund adviser reforms fact sheet addresses non-pro-rata allocations and disclosure of pre-tax and post-tax clawbacks. [10] [11]
+SEC examination materials identify recurring execution failures involving undisclosed or misallocated expenses, affiliate compensation, valuation-driven overcharges, contractual caps, monitoring-fee acceleration, and fee offsets. The SEC’s 2023 private fund adviser rules were vacated by the Fifth Circuit on June 5, 2024, so this dataset does not use them as a benchmark.
 
 ## Key caveats and assumptions
 
@@ -48,12 +48,11 @@ GAV, NAV, invested capital, acquisition cost, unreturned capital, total investme
 [8]: https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf "ILPA Principles 3.0 — 2019; benchmark/model position"
 [9]: https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf "ILPA Model LPA Term Sheet, Whole-of-Fund Version — 2020; model language"
 [10]: https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf "SEC Private Fund Risk Alert — 2020; examination observations"
-[11]: https://www.sec.gov/files/ia-6383-fact-sheet.pdf "SEC Private Fund Adviser Reforms fact sheet — 2023; regulatory disclosure benchmark"
-[12]: https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf "ILPA Reporting Template Guidance — 2025; reporting guidance"
-[13]: https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf "CalPERS Private Equity Cash Flow Distribution Examples — 2015; illustrative mechanics"
-[14]: https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know "Skadden Continuation Funds guide — 2024; observed deal practice"
-[15]: https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm "Elevate.Money REIT I offering — 2021; issuer-specific terms"
-[16]: https://www.sec.gov/Archives/edgar/data/1781324/000173112221000300/e2481_partiiandiii.htm "Concreit Reg A offering circular — 2021; quotes SEC bulletin"
-[17]: https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm "Belpointe REIT offering circular — 2019; issuer-specific terms"
-[18]: https://www.sec.gov/Archives/edgar/data/1438089/000139834414004079/fp0011254_40appa.htm "Partners Group co-investment application — 2014; co-investment allocation terms"
-[19]: https://www.sec.gov/files/dera_wp_pf-perf-fee-alloc-2501.pdf "SEC DERA Form PF study — 2025; aggregate industry statistic"
+[11]: https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf "ILPA Reporting Template Guidance — 2025; reporting guidance"
+[12]: https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf "CalPERS Private Equity Cash Flow Distribution Examples — 2015; illustrative mechanics"
+[13]: https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know "Skadden Continuation Funds guide — 2024; observed deal practice"
+[14]: https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm "Elevate.Money REIT I offering — 2021; issuer-specific terms"
+[15]: https://www.sec.gov/Archives/edgar/data/1781324/000173112221000300/e2481_partiiandiii.htm "Concreit Reg A offering circular — 2021; quotes SEC bulletin"
+[16]: https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm "Belpointe REIT offering circular — 2019; issuer-specific terms"
+[17]: https://www.sec.gov/Archives/edgar/data/1438089/000139834414004079/fp0011254_40appa.htm "Partners Group co-investment application — 2014; co-investment allocation terms"
+[18]: https://www.sec.gov/files/dera_wp_pf-perf-fee-alloc-2501.pdf "SEC DERA Form PF study — 2025; aggregate industry statistic"

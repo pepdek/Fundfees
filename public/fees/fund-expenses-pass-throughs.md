@@ -15,9 +15,11 @@ Legal, audit, tax, administrator, compliance, insurance, broken-deal, diligence,
 
 The key questions are whether the expense is fund-level or GP overhead, whether there is a cap, whether allocation is pro rata, and whether an affiliate receives the payment.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
 
-No universal dollar impact. If an uncapped expense pass-through totals $2,000 per year on the $100,000 investment, the five-year cash amount is $10,000; the dataset must label this as a model and not a benchmark.
+**Card figure:** $10,000 ($2K a year in pass-throughs, 5 years)
+
+No universal dollar impact. If an uncapped expense pass-through totals $2,000 per year on the $100,000 investment, the five-year cash amount is $10,000. This is a model, not a benchmark.
 
 ## Red flags in the LPA or PPM
 
@@ -34,7 +36,6 @@ No universal dollar impact. If an uncapped expense pass-through totals $2,000 pe
 ## Source notes
 
 - [SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.
-- [SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark.
 - [ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance.
 - [Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms.
 

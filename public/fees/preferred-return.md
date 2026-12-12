@@ -15,7 +15,9 @@ A preferred return gives LPs a priority return before the GP receives an increas
 
 The documents may calculate the pref from capital called or capital at risk, with simple or compounding accrual and with or without carry-forward of unpaid amounts.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $6,932.81 (Extra pref from 8% compounding, 5 years)
 
 Modeled $100,000 at 8% simple for five years: $40,000 pref. At 8% annual compounding: $100,000 × (1.08^5 − 1) = $46,932.81. The difference is $6,932.81 before carry.
 

@@ -15,7 +15,9 @@ An offset credits eligible portfolio-company or transaction fees against the man
 
 The LPA should state the offset percentage, timing, affiliate coverage, expense deductions, tax treatment, and whether unused credits roll forward.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $10,000 (Saved: 100% offset on $2K a year, 5 years)
 
 Modeled case: $2,000 annual management fee with a 100% eligible offset reduces five-year fee cash by $10,000 if $2,000 of eligible fee income is generated each year. A 60% offset would reduce it by $6,000.
 
@@ -36,6 +38,5 @@ Modeled case: $2,000 annual management fee with a 100% eligible offset reduces f
 - [ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.
 - [KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.
 - [SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.
-- [SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark.
 
 [Back to all fees](/all)

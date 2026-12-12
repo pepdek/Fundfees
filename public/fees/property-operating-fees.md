@@ -15,7 +15,9 @@ Property management, construction management, leasing, and affiliate operating f
 
 These charges may be based on effective gross income, project cost, rent, or a fixed schedule and may be paid to a sponsor affiliate.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** Varies (Charged on property income or cost)
 
 No universal dollar impact. If a document states 1% of $100,000 of annual EGI, the modeled charge is $1,000 per year or $5,000 over five years before vacancy, caps, or offsets.
 
@@ -34,6 +36,5 @@ No universal dollar impact. If a document states 1% of $100,000 of annual EGI, t
 ## Source notes
 
 - [SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.
-- [SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark.
 
 [Back to all fees](/all)

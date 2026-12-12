@@ -15,7 +15,9 @@ A feeder, fund-of-funds, or co-GP layer can add its own management fee, incentiv
 
 Map every layer and identify whether the upper vehicle receives an offset or a separate performance fee.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $12,500 (1% plus 1.5% a year, 5 years, before carry)
 
 Modeled stack: 1% upper-layer fee plus 1.5% underlying fee on $100,000 for five years equals $12,500 before carry and expenses. This is a transparent example, not a benchmark.
 
@@ -37,4 +39,4 @@ Modeled stack: 1% upper-layer fee plus 1.5% underlying fee on $100,000 for five 
 - [CPG Capital Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/1560916/000089968113000029/cpgcpef-posami_010813.htm), 2013; underlying-fund/feeder disclosure.
 - [Partners Group co-investment application](https://www.sec.gov/Archives/edgar/data/1438089/000139834414004079/fp0011254_40appa.htm), 2014; co-investment allocation terms.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

@@ -15,7 +15,9 @@ A catch-up tier routes post-hurdle dollars to the GP until the GP reaches the ne
 
 A 100% catch-up can make the hurdle a soft threshold once returns are high enough; an 80/20 catch-up allocates the tier differently.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $10,000 (Full catch-up on $40K pref, 20% carry)
 
 With $40,000 of simple pref and 20% carry, a full catch-up solves X = 20% × ($40,000 + X), so X = $10,000. On $180,000 proceeds, total GP carry becomes $16,000 after the residual split.
 

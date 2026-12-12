@@ -86,16 +86,9 @@ function EntryCard({ entry, compact = false }: { entry: Entry; compact?: boolean
     <div className="card-top"><span className="pill">{entry.isSpecialCase ? 'Special case' : entry.topic}</span><span className="card-arrow">↗</span></div>
     <h3><Link href={`${entry.isSpecialCase ? '/special-cases' : '/fees'}/${entry.slug}`}>{entry.title}</Link></h3>
     <p>{entry.plainEnglishSummary}</p>
-    <div className="card-impact"><span>$100K / 5 years</span><strong>{impactShort(entry.fiveYearImpactOn100k)}</strong></div>
+    <div className="card-impact"><span>{entry.cardFigure.value === 'Varies' ? 'No single figure' : 'Modeled illustration'}</span><strong>{entry.cardFigure.value}</strong><small>{entry.cardFigure.basis}</small></div>
     <div className="card-meta"><span>{entry.feeBase}</span><Verified date={entry.lastVerified} /></div>
   </article>
-}
-
-function impactShort(text: string) {
-  const matches = [...text.matchAll(/\b(?:charge|carry|drag|savings|fee cash|five-year total|annual fee|cash amount|cash is about|saves)\b[^$]{0,70}(\$[\d,]+(?:\.\d+)?)/gi)]
-  if (matches.length) return matches[matches.length - 1][1]
-  const amounts = text.match(/\$[\d,]+(?:\.\d+)?/g)
-  return amounts?.[amounts.length - 1] || text.split('. ')[0].replace('Modeled ', '')
 }
 
 function FilterBar({ filters, setFilters, showSpecial = true }: { filters: Filters; setFilters: (filters: Filters) => void; showSpecial?: boolean }) {
@@ -198,7 +191,7 @@ function Calculator() {
 }
 
 function EntryPage({ entry }: { entry: Entry }) {
-  return <div className="page-wrap detail-page"><PageIntro eyebrow={entry.isSpecialCase ? 'Special case playbook' : entry.topic} title={entry.title} action={<Link href="/decode" className="button button-primary">Run the $100K math <span>↗</span></Link>}>{entry.plainEnglishSummary}</PageIntro><div className="detail-grid"><article className="detail-main"><div className="detail-impact"><span>$100K / 5 years</span><strong>{entry.fiveYearImpactOn100k}</strong></div><div className="detail-section"><h2>How it works</h2><p>{entry.howItWorks}</p></div><div className="detail-section"><h2>Red flags in the LPA or PPM</h2><ul>{entry.redFlagsInLpa.map((flag) => <li key={flag}>{flag}</li>)}</ul></div><div className="detail-section"><h2>Source notes</h2><div className="source-list">{entry.sourceNotes.map((source) => <div key={source} dangerouslySetInnerHTML={{ __html: source.replace(/\[([^\]]+)\]\(([^)]+)\)/, '<a href="$2" target="_blank" rel="noreferrer">$1 ↗</a>') }} />)}</div></div></article><aside className="detail-aside"><div className="aside-card"><Eyebrow>At a glance</Eyebrow><dl><div><dt>Typical range / example</dt><dd>{entry.typicalRange}</dd></div><div><dt>Fee base</dt><dd>{entry.feeBase}</dd></div><div><dt>Lifecycle</dt><dd>{entry.lifecycleStage}</dd></div></dl><Verified date={entry.lastVerified} /></div><div className="aside-card execution-card"><Eyebrow>Who does what?</Eyebrow>{Object.entries(entry.executionSteps).map(([label, text]) => <div className="execution-step" key={label}><strong>{label.replace('Done by: ', '')}</strong><p>{text}</p></div>)}</div></aside></div></div>
+  return <div className="page-wrap detail-page"><PageIntro eyebrow={entry.isSpecialCase ? 'Special case playbook' : entry.topic} title={entry.title} action={<Link href="/decode" className="button button-primary">Run the $100K math <span>↗</span></Link>}>{entry.plainEnglishSummary}</PageIntro><div className="detail-grid"><article className="detail-main"><div className="detail-impact"><span>Modeled on a $100K check</span><strong>{entry.fiveYearImpactOn100k}</strong></div><div className="detail-section"><h2>How it works</h2><p>{entry.howItWorks}</p></div><div className="detail-section"><h2>Red flags in the LPA or PPM</h2><ul>{entry.redFlagsInLpa.map((flag) => <li key={flag}>{flag}</li>)}</ul></div><div className="detail-section"><h2>Source notes</h2><div className="source-list">{entry.sourceNotes.map((source) => <div key={source} dangerouslySetInnerHTML={{ __html: source.replace(/\[([^\]]+)\]\(([^)]+)\)/, '<a href="$2" target="_blank" rel="noreferrer">$1 ↗</a>') }} />)}</div></div></article><aside className="detail-aside"><div className="aside-card"><Eyebrow>At a glance</Eyebrow><dl><div><dt>Typical range / example</dt><dd>{entry.typicalRange}</dd></div><div><dt>Fee base</dt><dd>{entry.feeBase}</dd></div><div><dt>Lifecycle</dt><dd>{entry.lifecycleStage}</dd></div></dl><Verified date={entry.lastVerified} /></div><div className="aside-card execution-card"><Eyebrow>Who does what?</Eyebrow>{Object.entries(entry.executionSteps).map(([label, text]) => <div className="execution-step" key={label}><strong>{label.replace('Done by: ', '')}</strong><p>{text}</p></div>)}</div></aside></div></div>
 }
 
 function TopicPage({ slug }: { slug: string }) {
@@ -223,6 +216,7 @@ export default function App() {
     if (path === '/decode') return <Calculator />
     if (path === '/agent') return <AgentPage />
     if (path === '/my-deal') return <DealSheet />
+    if (path === '/special-cases') return <TopicPage slug="special-cases" />
     if (path === '/benchmarks') return <Benchmarks />
     if (path === '/how-we-list') return <TrustPage />
     const [kind, slug] = path.split('/').filter(Boolean)

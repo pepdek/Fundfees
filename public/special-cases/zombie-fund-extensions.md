@@ -15,7 +15,9 @@ An extension can preserve annual fees after the original investment period even 
 
 Check extension consent, fee base, step-down continuation, disposal plan, carry status, and LP advisory-committee rights.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $1,500 (0.75% a year for 2 extension years)
 
 No universal dollar impact. A modeled 0.75% fee on $100,000 for two extra years is $1,500; actual base and extension rights control.
 
@@ -37,4 +39,4 @@ No universal dollar impact. A modeled 0.75% fee on $100,000 for two extra years 
 - [ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.
 - [Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

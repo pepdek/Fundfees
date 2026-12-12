@@ -15,7 +15,9 @@ Formation, legal, marketing, software, and offering costs can be shifted to inve
 
 Find the cap, included categories, affiliate reimbursement rule, approval process, and whether unused cap rolls forward.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** Varies (Needs the fund’s total commitments)
 
 Modeled 1% of a $100,000 commitment is $1,000 upfront. An uncapped $250,000 fund-level cost allocated pro rata cannot be translated to this check without the fund’s total commitments.
 
@@ -37,4 +39,4 @@ Modeled 1% of a $100,000 commitment is $1,000 upfront. An uncapped $250,000 fund
 - [Concreit Reg A offering circular](https://www.sec.gov/Archives/edgar/data/1781324/000173112221000300/e2481_partiiandiii.htm), 2021; quotes SEC bulletin.
 - [SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

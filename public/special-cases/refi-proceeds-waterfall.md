@@ -15,7 +15,9 @@ Debt proceeds may be distributed before the LP has recovered invested capital, c
 
 Read deemed-distribution, return-of-capital, pref, recycling, and carry-on-recapitalization clauses together.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** Varies (Depends on how the waterfall treats proceeds)
 
 No universal dollar impact. If $30,000 of refinance proceeds are distributed on a $100,000 investment, the waterfall must determine whether that is return of capital, pref, or profit before any carry is modeled.
 
@@ -36,4 +38,4 @@ No universal dollar impact. If $30,000 of refinance proceeds are distributed on 
 - [ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.
 - [CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)

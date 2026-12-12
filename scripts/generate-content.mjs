@@ -5,6 +5,9 @@ const root = process.cwd()
 const data = JSON.parse(fs.readFileSync(path.join(root, 'data/fees.json'), 'utf8'))
 const out = path.join(root, 'public')
 const verified = data.verificationDate
+for (const entry of data.entries) {
+  if (!/^(Varies|\$[\d,]+(\.\d{2})?(\/yr)?)$/.test(entry.cardFigure?.value ?? '') || !entry.cardFigure?.basis) throw new Error(`Bad or missing cardFigure: ${entry.slug}`)
+}
 fs.mkdirSync(path.join(out, 'fees'), { recursive: true })
 fs.mkdirSync(path.join(out, 'special-cases'), { recursive: true })
 fs.mkdirSync(path.join(out, 'topics'), { recursive: true })
@@ -32,7 +35,9 @@ ${entry.plainEnglishSummary}
 
 ${entry.howItWorks}
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** ${entry.cardFigure.value} (${entry.cardFigure.basis})
 
 ${entry.fiveYearImpactOn100k}
 
@@ -48,7 +53,7 @@ ${execution(entry)}
 
 ${sourceList(entry)}
 
-[Back to ${entry.isSpecialCase ? 'special cases' : 'all fees'}](${entry.isSpecialCase ? '/special-cases' : '/all'})
+[Back to ${entry.isSpecialCase ? 'special cases' : 'all fees'}](${entry.isSpecialCase ? '/topics/special-cases' : '/all'})
 `
 
 const indexRows = data.entries.map((entry) => `| [${esc(entry.title)}](${entry.isSpecialCase ? `/special-cases/${entry.slug}` : `/fees/${entry.slug}`}) | ${esc(entry.topic)} | ${esc(entry.feeBase)} | ${entry.isSpecialCase ? 'Special case' : 'Core clause'} | ${entry.lastVerified} |`).join('\n')

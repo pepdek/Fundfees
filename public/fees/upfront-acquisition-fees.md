@@ -15,7 +15,9 @@ One-time fees can be charged when the fund buys an asset or forms the vehicle, o
 
 A purchase-price fee is calculated as rate × acquisition cost. The base may include assumed debt or other costs, so the definition matters.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $7,500 (3% once on a $250K purchase price)
 
 Modeled acquisition-cost example: assume $100,000 LP equity plus $150,000 debt, so purchase price is $250,000. At 3% once, the charge is 3% × $250,000 = $7,500 over five years. Do not multiply by five unless the documents charge it again.
 

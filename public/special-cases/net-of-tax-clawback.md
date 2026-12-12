@@ -5,7 +5,7 @@
 **Topic:** Clawbacks & givebacks  
 **Lifecycle stage:** Liquidation / clawback  
 **Fee base:** Excess carry less defined taxes  
-**Typical range or documented example:** The SEC 2023 fact sheet addresses disclosure of pre-tax and post-tax clawback amounts; ILPA model terms include specified-tax treatment.
+**Typical range or documented example:** ILPA model LPA language sets the clawback net of tax: the GP returns no more than the carry it received less taxes paid or owed on it. Actual definitions vary.
 
 ## Plain-English summary
 
@@ -13,9 +13,11 @@ A contractual tax carve-out can reduce the cash a GP must return, leaving LPs sh
 
 ## How it works
 
-Compare pre-tax and post-tax clawback amounts and the tax assumptions; check current regulatory disclosure requirements and the contract.
+Compare pre-tax and post-tax clawback amounts, the assumed tax rate, and how the contract defines taxes paid or owed.
 
-## Five-year impact on a $100,000 check
+## Modeled impact on a $100,000 check
+
+**Card figure:** $4,000 (Not returned: 40% haircut on $10K excess carry)
 
 Modeled $10,000 excess carry with a 40% tax haircut produces a $6,000 cash clawback. The rate is an assumption, not a tax benchmark.
 
@@ -33,7 +35,6 @@ Modeled $10,000 excess carry with a 40% tax haircut produces a $6,000 cash clawb
 
 ## Source notes
 
-- [SEC Private Fund Adviser Reforms fact sheet](https://www.sec.gov/files/ia-6383-fact-sheet.pdf), 2023; regulatory disclosure benchmark.
 - [ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.
 
-[Back to special cases](/special-cases)
+[Back to special cases](/topics/special-cases)
