@@ -113,7 +113,7 @@ Agent endpoints:
 
 The canonical dataset currently contains:
 
-- 60 total records (branch `fee-grid`): 37 charges, 10 terms, 12 traps, 1 index page. `kind` and `rangeStatus` are required on every record.
+- 60 total records: 37 charges, 10 terms, 12 traps, 1 index page. `kind` and `rangeStatus` are required on every record.
 - `data/sources.json` registers every cited URL with a type (filing, rule, template, guidance, price list) and vehicles. `/grid` is built from it: a filled cell means a cited source from that vehicle, empty means not checked. The build fails on an unregistered source.
 - Never create a record without a retrieved source. List it under `open` in `data/sources.json` instead.
 - 7 lifecycle triggers.
