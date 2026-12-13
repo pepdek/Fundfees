@@ -1,6 +1,6 @@
 # Broken-deal costs
 
-> CompareFundFees educational playbook. Last verified: 2026-12-13. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-13. Figure check 2026-12-13: not re-read: ILPA reporting definitions. Not legal, tax, or investment advice.
 
 **Topic:** Fund expenses & pass-throughs  
 **Lifecycle stage:** Investment period  

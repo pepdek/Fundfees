@@ -1,6 +1,6 @@
 # Origination, arrangement and capital markets fees
 
-> CompareFundFees educational playbook. Last verified: 2026-12-13. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-13. Figure check 2026-12-13: not re-read: ILPA reporting definitions. Not legal, tax, or investment advice.
 
 **Topic:** Portfolio company fees  
 **Lifecycle stage:** Investment period / refinance  

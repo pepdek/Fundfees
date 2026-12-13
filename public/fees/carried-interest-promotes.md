@@ -1,6 +1,6 @@
 # Carried interest and promotes
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-13: not re-read: CalPERS distribution examples. Not legal, tax, or investment advice.
 
 **Topic:** Carried interest & promotes  
 **Lifecycle stage:** Distribution / exit  
@@ -45,6 +45,6 @@ Modeled no-hurdle case: $180,000 proceeds − $100,000 capital = $80,000 profit;
 - [Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): says underlying infrastructure fund performance fees are typically 20% of profits.
 - [Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): says underlying real asset fund performance fees may typically run 7.5% to 20% above a hurdle.
 - [LV Futures Fund Form 10-K (2011)](https://www.sec.gov/Archives/edgar/data/1428043/000119312512142433/d325106d10k.htm): pays trading advisors 20% of new trading profits.
-- [Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): gives the manager a 5% management interest in distributions.
+- [Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): gives the manager a management interest equal to 5% of outstanding stock, which shares in distributions.
 
 [Back to all fees](/all)

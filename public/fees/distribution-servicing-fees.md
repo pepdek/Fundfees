@@ -1,6 +1,6 @@
 # Distribution and servicing fees
 
-> CompareFundFees educational playbook. Last verified: 2026-12-13. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-13. Figure check 2026-12-13: cited rates searched for in the source text. Not legal, tax, or investment advice.
 
 **Topic:** Raising the money  
 **Lifecycle stage:** Investment period / operations  

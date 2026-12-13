@@ -1,6 +1,6 @@
 # 100% GP catch-up cliff
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-13: not re-read: CalPERS distribution examples. Not legal, tax, or investment advice.
 
 **Topic:** GP catch-up mechanics  
 **Lifecycle stage:** After preferred return  

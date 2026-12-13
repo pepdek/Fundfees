@@ -60,3 +60,11 @@ GAV, NAV, invested capital, acquisition cost, unreturned capital, total investme
 ## Fee by vehicle pass, 2026-12-13
 
 28 records were added from passages retrieved on this date. Every cited URL is registered in `data/sources.json`. Long filings were read only in part. The first 32 records keep their earlier citations and 2026-12-11 verification date. Three new records rest on a price list or an academic note rather than a filing, rule or template: SPV setup fees, search fund step-up and searcher equity.
+
+## 2026-12-13 figure check
+
+Stated rates were searched for in the text of the SEC filings, and read through a page-reading tool for the ILPA Model LPA, ILPA term sheet, ILPA Principles 3.0, SEC risk alert, IESE note, FINRA notices and AngelList page. This was a targeted search, not a full read, and no independent reviewer has checked it.
+
+Not re-read: CalPERS distribution examples, Skadden continuation fund guide, ILPA reporting definitions, ILPA reporting template guidance, ILPA NAV facility guidance. The roughly 1% continuation fund fee rests on Skadden alone.
+
+Corrections: a CIM filing did not support the statement that fund-paid placement fees offset the management fee (removed); the Belpointe management interest is 5% of outstanding stock (reworded); ILPA Principles 3.0 says clawbacks should be gross of tax, which the net-of-tax record now states.

@@ -1,6 +1,6 @@
 # Continuation fund or GP-led secondary rollover fees
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-13: not re-read: Skadden continuation fund guide, ILPA reporting template guidance. Not legal, tax, or investment advice.
 
 **Topic:** Side letters & MFN rights  
 **Lifecycle stage:** Extension / continuation transaction  

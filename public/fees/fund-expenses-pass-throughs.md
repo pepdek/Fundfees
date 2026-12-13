@@ -1,6 +1,6 @@
 # Fund expenses and pass-throughs
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-13: not re-read: ILPA reporting definitions, ILPA reporting template guidance. Not legal, tax, or investment advice.
 
 **Topic:** Fund expenses & pass-throughs  
 **Lifecycle stage:** Initial call / investment period  

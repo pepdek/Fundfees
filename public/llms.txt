@@ -21,7 +21,7 @@ Last verified: 2026-12-11.
 - [Deal Check Kit (paid)](/kit.md)
 
 ## Core topics
-- [Upfront and acquisition fees](/fees/upfront-acquisition-fees.md): Documented examples include 1% of fixed-asset purchase price in Cardone and 3% of investment cost in Elevate.Money; no universal median was verified.
+- [Upfront and acquisition fees](/fees/upfront-acquisition-fees.md): Documented examples include 1% of property purchase price in Cardone and 3% of investment cost in Elevate.Money; no universal median was verified.
 - [Annual management fees](/fees/annual-management-fees.md): KKR reports 1%–2% of committed capital during private-equity investment periods and generally 0.75% of invested capital afterward; cited fund filings show 1.25% of NAV.
 - [Carried interest and promotes](/fees/carried-interest-promotes.md): Public disclosures show approximately 20% underlying-fund carry, 10%–30% underlying-fund carry, 12.5% incentive allocations, and KKR real-asset profit sharing of 10%–20%; these are not one market median.
 - [Preferred returns and hurdles](/fees/preferred-return.md): KKR reports 8%–10% hurdles for real-asset funds; ILPA model language uses an annual rate compounded annually and calculated daily.
@@ -69,7 +69,7 @@ Last verified: 2026-12-11.
 - [Non-cumulative preferred return](/special-cases/non-cumulative-pref.md): An SEC-filed example uses cumulative non-compounding preferred return; ILPA model language uses compounding. Both formulations exist.
 - [Double-layer fund-of-funds or co-GP SPV fees](/special-cases/double-layer-spv-fees.md): CPG Vintage Access expressly describes two layers and a possible third if an underlying investment is itself a fund-of-funds; CPG also disclosed 1%–1.75% underlying fees and about 20% carry.
 - [Unrealized NAV performance fees in evergreen funds](/special-cases/unrealized-nav-carry.md): Carlyle discloses incentive allocation on total return with a hurdle and high-water mark; no universal evergreen percentage was verified.
-- [Net-of-tax clawback haircut](/special-cases/net-of-tax-clawback.md): ILPA model LPA language sets the clawback net of tax: the GP returns no more than the carry it received less taxes paid or owed on it. Actual definitions vary.
+- [Net-of-tax clawback haircut](/special-cases/net-of-tax-clawback.md): ILPA model LPA language sets the clawback net of tax: the GP returns no more than the carry it received less taxes paid or owed on it. ILPA Principles 3.0 takes the opposite position: clawbacks should be gross of taxes. Actual definitions vary.
 - [Management fees on committed capital during slow deployment](/special-cases/committed-capital-drag.md): KKR reports 1%–2% of committed capital during the investment period and generally 0.75% of invested capital after it.
 - [Vertical integration and captive affiliate markups](/special-cases/captive-affiliate-fees.md): SEC staff observed inadequate disclosure of operating-partner roles and compensation and unsupported claims that affiliate terms were no less favorable.
 - [Non-traded REIT or Reg A upfront load stack](/special-cases/non-traded-reit-loads.md): FINRA limits for public non-traded REITs and similar programs: underwriting compensation at most 10%, and total organization and offering expenses at most 15%, of money raised. SEC investor-bulletin benchmark quoted in a filed offering says non-traded REITs typically charge 10%–15% upfront costs; FS Credit REIT disclosed up to 3% selling commission plus 0.5% dealer-manager fee.

@@ -28,7 +28,7 @@ const sourceList = (entry) => entry.sourceNotes.map((source) => `- ${source}`).j
 const execution = (entry) => Object.entries(entry.executionSteps).map(([label, text]) => `- **${label}:** ${text}`).join('\n')
 const entryMd = (entry, routePrefix) => `# ${entry.title}
 
-> CompareFundFees educational playbook. Last verified: ${entry.lastVerified}. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: ${entry.lastVerified}. Figure check ${entry.figureCheck.date}: ${entry.figureCheck.notReread.length ? `not re-read: ${entry.figureCheck.notReread.join(', ')}` : 'cited rates searched for in the source text'}. Not legal, tax, or investment advice.
 
 **Topic:** ${entry.topic}  
 **Lifecycle stage:** ${entry.lifecycleStage}  

@@ -1,13 +1,13 @@
 # Net-of-tax clawback haircut
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-13: cited rates searched for in the source text. Not legal, tax, or investment advice.
 
 **Topic:** Clawbacks & givebacks  
 **Lifecycle stage:** Liquidation / clawback  
 **Fee base:** Excess carry less defined taxes  
 **Type:** trap  
 **Range evidence:** Documented example only  
-**Typical range or documented example:** ILPA model LPA language sets the clawback net of tax: the GP returns no more than the carry it received less taxes paid or owed on it. Actual definitions vary.
+**Typical range or documented example:** ILPA model LPA language sets the clawback net of tax: the GP returns no more than the carry it received less taxes paid or owed on it. ILPA Principles 3.0 takes the opposite position: clawbacks should be gross of taxes. Actual definitions vary.
 
 ## Plain-English summary
 
@@ -38,5 +38,6 @@ Modeled $10,000 excess carry with a 40% tax haircut produces a $6,000 cash clawb
 ## Source notes
 
 - [ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.
+- [ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; says clawbacks should be gross of taxes paid.
 
 [Back to special cases](/topics/special-cases)

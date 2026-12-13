@@ -1,6 +1,6 @@
 # Special cases
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-13: not re-read: ILPA reporting template guidance. Not legal, tax, or investment advice.
 
 **Topic:** Special cases  
 **Lifecycle stage:** Before signing through liquidation  
@@ -15,7 +15,7 @@ Special cases are structural combinations that can make ordinary headline terms 
 
 ## How it works
 
-Use the 18 records below as issue-spotting checklists, then model the complete fee and waterfall stack from the governing documents.
+Use the records below as issue-spotting checklists, then model the complete fee and waterfall stack from the governing documents.
 
 ## Modeled impact on a $100,000 check
 

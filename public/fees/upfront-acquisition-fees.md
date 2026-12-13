@@ -1,13 +1,13 @@
 # Upfront and acquisition fees
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-13: cited rates searched for in the source text. Not legal, tax, or investment advice.
 
 **Topic:** Upfront & acquisition fees  
 **Lifecycle stage:** Before signing / investment period  
 **Fee base:** Purchase price, investment cost, or gross offering proceeds  
 **Type:** charge  
 **Range evidence:** Documented example only  
-**Typical range or documented example:** Documented examples include 1% of fixed-asset purchase price in Cardone and 3% of investment cost in Elevate.Money; no universal median was verified.
+**Typical range or documented example:** Documented examples include 1% of property purchase price in Cardone and 3% of investment cost in Elevate.Money; no universal median was verified.
 
 ## Plain-English summary
 
