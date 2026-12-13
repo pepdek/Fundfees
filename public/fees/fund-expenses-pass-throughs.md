@@ -5,6 +5,8 @@
 **Topic:** Fund expenses & pass-throughs  
 **Lifecycle stage:** Initial call / investment period  
 **Fee base:** Actual expense, commitment, NAV, or allocated portfolio cost  
+**Type:** charge  
+**Range evidence:** No reliable range found  
 **Typical range or documented example:** SEC examination materials identify failures involving salaries, compliance, regulatory filings, office expenses, broken-deal costs, diligence, caps, and non-pro-rata allocations; no universal dollar range was verified.
 
 ## Plain-English summary
@@ -38,5 +40,7 @@ No universal dollar impact. If an uncapped expense pass-through totals $2,000 pe
 - [SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.
 - [ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance.
 - [Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms.
+- [ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): itemizes fund expenses paid to third parties and to related persons.
+- [Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): has the fund bear its operating expenses.
 
 [Back to all fees](/all)

@@ -5,6 +5,8 @@
 **Topic:** Clawbacks & givebacks  
 **Lifecycle stage:** Distribution / liquidation  
 **Fee base:** Early realized profits and later portfolio losses  
+**Type:** trap  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** ILPA recommends significant reserves, such as 30% of carry distributions or more, for non-whole-fund structures; this is a benchmark position, not a universal term.
 
 ## Plain-English summary

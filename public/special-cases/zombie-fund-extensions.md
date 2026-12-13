@@ -5,6 +5,8 @@
 **Topic:** Fund expenses & pass-throughs  
 **Lifecycle stage:** Extension years  
 **Fee base:** NAV, invested capital, unreturned cost, or commitment  
+**Type:** trap  
+**Range evidence:** No reliable range found  
 **Typical range or documented example:** No universal extension fee or rate was verified in the reviewed sources.
 
 ## Plain-English summary

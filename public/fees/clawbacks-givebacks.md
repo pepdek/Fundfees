@@ -5,6 +5,8 @@
 **Topic:** Clawbacks & givebacks  
 **Lifecycle stage:** Extension / liquidation  
 **Fee base:** Previously distributed carry or LP distributions  
+**Type:** term  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** ILPA recommends significant escrow reserves, such as 30% of carry distributions or more, for non-whole-fund structures; sample terms vary.
 
 ## Plain-English summary

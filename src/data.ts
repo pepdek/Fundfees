@@ -1,4 +1,5 @@
 import rawData from '../data/fees.json'
+import sourceData from '../data/sources.json'
 
 export type ExecutionSteps = Record<'Done by: You' | 'Done by: Your Agent' | 'Done by: Specialist', string>
 export type Entry = {
@@ -7,6 +8,8 @@ export type Entry = {
   topic: string
   lifecycleStage: string
   isSpecialCase: boolean
+  kind: 'charge' | 'term' | 'trap' | 'index'
+  rangeStatus: 'range' | 'cap' | 'example' | 'none'
   typicalRange: string
   feeBase: string
   fiveYearImpactOn100k: string
@@ -39,6 +42,15 @@ export type Dataset = {
 }
 
 export const dataset = rawData as Dataset
+export type Source = { url: string; name: string; type: string; vehicles: string[] }
+export const vehicles = sourceData.vehicles as [string, string][]
+export const openItems = sourceData.open as [string, string][]
+const sourceByUrl = new Map((sourceData.sources as Source[]).map((source) => [source.url, source]))
+export function sourcesFor(entry: Entry) {
+  return entry.sourceNotes.map((note) => sourceByUrl.get(note.match(/\]\(([^)]+)\)/)?.[1] ?? '')).filter((source): source is Source => Boolean(source))
+}
+export const KIND_NAMES = { charge: 'Charge', term: 'Term', trap: 'Trap', index: 'Index' }
+export const RANGE_NAMES = { range: 'Published range or convention', cap: 'Regulatory limit', example: 'Documented example only', none: 'No reliable range found' }
 export const entries = dataset.entries
 export const coreEntries = entries.filter((entry) => !entry.isSpecialCase)
 export const specialEntries = entries.filter((entry) => entry.isSpecialCase)

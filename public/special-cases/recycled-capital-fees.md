@@ -5,6 +5,8 @@
 **Topic:** Fee bases & leverage multipliers  
 **Lifecycle stage:** Investment period / recycling  
 **Fee base:** Recycled commitment, acquisition cost, or invested capital  
+**Type:** charge  
+**Range evidence:** No reliable range found  
 **Typical range or documented example:** ILPA model language addresses step-down and investment-cost definitions; no universal recycling-fee percentage was verified.
 
 ## Plain-English summary

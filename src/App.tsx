@@ -1,3 +1,4 @@
+import { GridPage } from './Grid'
 import { useEffect, useMemo, useState } from 'react'
 import type { MouseEvent, ReactNode } from 'react'
 import {
@@ -11,6 +12,10 @@ import {
   titleCase,
   type Entry,
   type LifecycleTrigger,
+  vehicles,
+  sourcesFor,
+  KIND_NAMES,
+  RANGE_NAMES,
 } from './data'
 import { calculateScenario } from './calculatorLogic'
 import { KitCta, KitPage } from './KitCta'
@@ -65,7 +70,7 @@ function Footer() {
       <div><h2>CompareFundFees</h2><p>Plain-English fee, waterfall and LP-term math for people reading the fine print. Written for individual investors, family offices and the advisers who help them.</p><p>Information, not legal, tax, or investment advice.</p></div>
       <div><h2>Topics</h2><div className="footer-links">{topics.map((topic) => <Link key={topic} href={`/topics/${slugify(topic)}`}>{topic}</Link>)}</div></div>
       <div><h2>Deadlines</h2><div className="footer-links">{dataset.lifecycleTriggers.map((trigger) => <Link key={trigger.slug} href={`/when/${trigger.slug}`}>{trigger.title}</Link>)}</div></div>
-      <div><h2>Trust and data</h2><div className="footer-links"><Link href="/how-we-list">How we list</Link><Link href="/benchmarks">Fee benchmarks</Link><Link href="/kit">Deal Check Kit</Link><Link href="/fees.md">fees.md</Link><Link href="/fees.json">fees.json</Link><Link href="/llms.txt">llms.txt</Link></div></div>
+      <div><h2>Trust and data</h2><div className="footer-links"><Link href="/how-we-list">How we list</Link><Link href="/grid">Fee by vehicle grid</Link><Link href="/benchmarks">Fee benchmarks</Link><Link href="/kit">Deal Check Kit</Link><Link href="/fees.md">fees.md</Link><Link href="/fees.json">fees.json</Link><Link href="/llms.txt">llms.txt</Link></div></div>
     </div>
     <p className="footer-bottom">The dataset is open under CC BY 4.0. Last verified {dataset.verificationDate}.</p>
   </footer>
@@ -91,7 +96,7 @@ function Home() {
     <div className="page-wrap home">
       <section className="hero">
         <h1>Read the deal.<br />See <Mark>the drag.</Mark></h1>
-        <p>{entries.length} fees, waterfall terms and traps in private fund documents, each with the base it's charged on, a dollar figure where one exists and the sources behind it. <Link href="/decode" className="lede-link">Run the math on your check</Link></p>
+        <p>{entries.length} fees, waterfall terms and traps in private fund documents, each with the base it's charged on, a dollar figure where one exists and the sources behind it. <Link href="/decode" className="lede-link">Run the math on your check</Link> or <Link href="/grid" className="lede-link">see which vehicles are covered</Link></p>
       </section>
       <Explorer Link={Link} withScale />
     </div>
@@ -164,7 +169,7 @@ function Calculator() {
 }
 
 function EntryPage({ entry }: { entry: Entry }) {
-  return <div className="page-wrap detail-page"><PageIntro back title={entry.title} action={<Link href="/decode" className="button button-primary">Run the math</Link>}>{entry.plainEnglishSummary}</PageIntro><div className="detail-grid"><article className="detail-main"><div className="detail-impact panel"><span>Modeled on a $100,000 check</span><strong>{entry.fiveYearImpactOn100k}</strong></div><div className="detail-section"><h2>How it works</h2><p>{entry.howItWorks}</p></div><div className="detail-section"><h2>Red flags in the LPA or PPM</h2><ul>{entry.redFlagsInLpa.map((flag) => <li key={flag}>{flag}</li>)}</ul></div><div className="detail-section"><h2>Source notes</h2><div className="source-list">{entry.sourceNotes.map((source) => <div key={source} dangerouslySetInnerHTML={{ __html: source.replace(/\[([^\]]+)\]\(([^)]+)\)/, '<a href="$2" target="_blank" rel="noreferrer">$1</a>') }} />)}</div></div></article><aside className="detail-aside"><div className="aside-card"><h2>At a glance</h2><dl><div><dt>Typical range / example</dt><dd>{entry.typicalRange}</dd></div><div><dt>Fee base</dt><dd>{entry.feeBase}</dd></div><div><dt>Lifecycle</dt><dd>{entry.lifecycleStage}</dd></div></dl><Verified date={entry.lastVerified} /></div><div className="aside-card execution-card"><h2>Who does what</h2>{Object.entries(entry.executionSteps).map(([label, text]) => <div className="execution-step" key={label}><strong>{label.replace('Done by: ', '')}</strong><p>{text}</p></div>)}</div><KitCta Link={Link} variant="aside" /></aside></div></div>
+  return <div className="page-wrap detail-page"><PageIntro back title={entry.title} action={<Link href="/decode" className="button button-primary">Run the math</Link>}>{entry.plainEnglishSummary}</PageIntro><div className="detail-grid"><article className="detail-main"><div className="detail-impact panel"><span>Modeled on a $100,000 check</span><strong>{entry.fiveYearImpactOn100k}</strong></div><div className="detail-section"><h2>How it works</h2><p>{entry.howItWorks}</p></div><div className="detail-section"><h2>Red flags in the LPA or PPM</h2><ul>{entry.redFlagsInLpa.map((flag) => <li key={flag}>{flag}</li>)}</ul></div><div className="detail-section"><h2>Source notes</h2><div className="source-list">{entry.sourceNotes.map((source) => <div key={source} dangerouslySetInnerHTML={{ __html: source.replace(/\[([^\]]+)\]\(([^)]+)\)/, '<a href="$2" target="_blank" rel="noreferrer">$1</a>') }} />)}</div></div></article><aside className="detail-aside"><div className="aside-card"><h2>At a glance</h2><dl><div><dt>Type</dt><dd>{KIND_NAMES[entry.kind]}</dd></div><div><dt>Range evidence</dt><dd>{RANGE_NAMES[entry.rangeStatus]}</dd></div><div><dt>Typical range / example</dt><dd>{entry.typicalRange}</dd></div><div><dt>Vehicles with a cited source</dt><dd>{vehicles.filter(([id]) => sourcesFor(entry).some((source) => source.vehicles.includes(id))).map(([, name]) => name).join(', ') || 'None yet'}. <Link href="/grid" className="inline-link">Open the grid</Link></dd></div><div><dt>Fee base</dt><dd>{entry.feeBase}</dd></div><div><dt>Lifecycle</dt><dd>{entry.lifecycleStage}</dd></div></dl><Verified date={entry.lastVerified} /></div><div className="aside-card execution-card"><h2>Who does what</h2>{Object.entries(entry.executionSteps).map(([label, text]) => <div className="execution-step" key={label}><strong>{label.replace('Done by: ', '')}</strong><p>{text}</p></div>)}</div><KitCta Link={Link} variant="aside" /></aside></div></div>
 }
 
 function TopicPage({ slug }: { slug: string }) {
@@ -197,6 +202,7 @@ export default function App() {
     if (path === '/benchmarks') return <Benchmarks />
     if (path === '/how-we-list') return <TrustPage />
     if (path === '/kit') return <KitPage Link={Link} />
+    if (path === '/grid') return <GridPage Link={Link} />
     const [kind, slug] = path.split('/').filter(Boolean)
     if (kind === 'fees' || kind === 'special-cases') {
       const entry = entries.find((candidate) => candidate.slug === slug)

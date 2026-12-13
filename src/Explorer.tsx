@@ -113,7 +113,7 @@ export function Explorer({ Link, alphabet = false, withScale = false }: { Link: 
   const [bases, setBases] = useState<string[]>([])
   const [topic, setTopic] = useState('')
   const [stage, setStage] = useState('')
-  const [trapsOnly, setTrapsOnly] = useState(false)
+  const [kind, setKind] = useState('')
   const [picked, setPicked] = useState<Entry>(scaled[scaled.length - 1])
   const [copied, setCopied] = useState('')
 
@@ -123,8 +123,8 @@ export function Explorer({ Link, alphabet = false, withScale = false }: { Link: 
     return entries.filter((entry) => (!query || [entry.title, entry.topic, entry.feeBase, entry.lifecycleStage, entry.plainEnglishSummary, entry.howItWorks].join(' ').toLowerCase().includes(query))
       && (!bases.length || BASES.some(([name, pattern]) => bases.includes(name) && pattern.test(entry.feeBase)))
       && (!stage || STAGES[stage].test(entry.lifecycleStage))
-      && (!trapsOnly || entry.isSpecialCase))
-  }, [search, bases, stage, trapsOnly])
+      && (!kind || entry.kind === kind))
+  }, [search, bases, stage, kind])
   const shown = beforeTopic.filter((entry) => !topic || entry.topic === topic).sort((a, b) =>
     sort === 'az' ? a.title.localeCompare(b.title)
       : sort === 'topic' ? topics.indexOf(a.topic) - topics.indexOf(b.topic)
@@ -132,8 +132,8 @@ export function Explorer({ Link, alphabet = false, withScale = false }: { Link: 
   const matches = new Set(shown.map((entry) => entry.slug))
   const active = matches.has(picked.slug) ? picked : [...scaled].reverse().find((entry) => matches.has(entry.slug)) || picked
   const pick = (entry: Entry) => { if (figure(entry) !== null) setPicked(entry) }
-  const filtered = Boolean(search || bases.length || topic || stage || trapsOnly)
-  const clear = () => { setSearch(''); setBases([]); setTopic(''); setStage(''); setTrapsOnly(false) }
+  const filtered = Boolean(search || bases.length || topic || stage || kind)
+  const clear = () => { setSearch(''); setBases([]); setTopic(''); setStage(''); setKind('') }
   const sortWords = { most: 'largest figure first', az: 'A to Z', topic: 'by topic' }[sort as 'most' | 'az' | 'topic']
   const copyList = async () => {
     const text = `# Private fund clauses to check (CompareFundFees, verified ${dataset.verificationDate})\n\n${shown.map((entry) => `- ${entry.title}: ${entry.cardFigure.value} (${entry.cardFigure.basis}). ${window.location.origin}${entryHref(entry)}.md`).join('\n')}\n\nFigures are separate illustrations on a $100,000 check, not quotes. Information, not legal, tax, or investment advice.\n`
@@ -154,7 +154,7 @@ export function Explorer({ Link, alphabet = false, withScale = false }: { Link: 
     <div className="filter-bar">
       <label className="q"><span className="sr-only">Search</span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" /><path d="m11 11 4 4" /></svg><input type="search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search: catch-up, NAV, clawback" /></label>
       <select aria-label="Sort" value={sort} onChange={(event) => setSort(event.target.value)}><option value="most">Largest figure first</option><option value="az">A to Z</option><option value="topic">By topic</option></select>
-      <button type="button" className="toggle" aria-pressed={trapsOnly} onClick={() => setTrapsOnly(!trapsOnly)}><s aria-hidden="true" />Traps only</button>
+      {[['charge', 'Charges'], ['term', 'Terms'], ['trap', 'Traps']].map(([id, label]) => <button type="button" className="toggle" key={id} aria-pressed={kind === id} onClick={() => setKind(kind === id ? '' : id)}><s aria-hidden="true" />{label}</button>)}
     </div>
 
     <div className="keys" role="group" aria-label="What your deal charges on">

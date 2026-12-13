@@ -5,6 +5,8 @@
 **Topic:** Carried interest & promotes  
 **Lifecycle stage:** Ongoing valuation / redemption  
 **Fee base:** NAV total return or unrealized appreciation  
+**Type:** charge  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** Carlyle discloses incentive allocation on total return with a hurdle and high-water mark; no universal evergreen percentage was verified.
 
 ## Plain-English summary

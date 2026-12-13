@@ -1,0 +1,397 @@
+{
+  "vehicles": [
+    [
+      "pe",
+      "Private equity & VC"
+    ],
+    [
+      "credit",
+      "Private credit & BDC"
+    ],
+    [
+      "reit",
+      "Non-traded REIT"
+    ],
+    [
+      "realestate",
+      "RE syndication & Reg A"
+    ],
+    [
+      "dst",
+      "DST / 1031"
+    ],
+    [
+      "oz",
+      "Opportunity zone"
+    ],
+    [
+      "infra",
+      "Infrastructure"
+    ],
+    [
+      "natres",
+      "Natural resources"
+    ],
+    [
+      "hedge",
+      "Hedge funds"
+    ],
+    [
+      "futures",
+      "Managed futures"
+    ],
+    [
+      "spv",
+      "SPV / angel"
+    ],
+    [
+      "search",
+      "Search fund"
+    ]
+  ],
+  "sources": [
+    {
+      "url": "https://www.finra.org/rules-guidance/notices/08-35",
+      "name": "FINRA Regulatory Notice 08-35",
+      "type": "rule",
+      "vehicles": [
+        "reit"
+      ]
+    },
+    {
+      "url": "https://www.finra.org/rules-guidance/notices/04-07",
+      "name": "FINRA Notice to Members 04-07",
+      "type": "rule",
+      "vehicles": [
+        "reit"
+      ]
+    },
+    {
+      "url": "https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf",
+      "name": "ILPA Reporting Template definitions",
+      "type": "template",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-Limited-Partnership-Agreement-Whole-of-Fund-Waterfall-July-2020.pdf",
+      "name": "ILPA Model LPA, whole-of-fund waterfall (2020)",
+      "type": "template",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://ilpa.org/wp-content/uploads/2024/11/Part-II-Nav-Based-Facilities-Guidance.pdf",
+      "name": "ILPA NAV facility guidance, part 2 (2024)",
+      "type": "template",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://ilpa.org/wp-content/uploads/2024/11/Part-IV-Nav-Based-Facilities-Guidance.pdf",
+      "name": "ILPA NAV facility guidance, part 4 (2024)",
+      "type": "template",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf",
+      "name": "SEC Private Fund Risk Alert (2020)",
+      "type": "guidance",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1529557/000114420412038997/v318191_424b3.htm",
+      "name": "Oil and gas drilling program prospectus, SEC CIK 1529557 (2012)",
+      "type": "filing",
+      "vehicles": [
+        "natres"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm",
+      "name": "Versus Capital Real Assets Fund prospectus (2022)",
+      "type": "filing",
+      "vehicles": [
+        "infra",
+        "natres"
+      ]
+    },
+    {
+      "url": "https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm",
+      "name": "Meketa Infrastructure Fund prospectus (2024)",
+      "type": "filing",
+      "vehicles": [
+        "infra"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1765107/000162828023031254/cimopportunityzonefundlpfo.htm",
+      "name": "CIM Opportunity Zone Fund Form 10 (2023)",
+      "type": "filing",
+      "vehicles": [
+        "oz"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1765107/000162828024017008/cimopportunityzonefundlpfo.htm",
+      "name": "CIM Opportunity Zone Fund Form 10 amendment (2024)",
+      "type": "filing",
+      "vehicles": [
+        "oz"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm",
+      "name": "Belpointe opportunity zone offering circular (2021)",
+      "type": "filing",
+      "vehicles": [
+        "oz"
+      ]
+    },
+    {
+      "url": "https://www.iese.edu/research/pdfs/ST-0357-E.pdf",
+      "name": "IESE search fund note ST-0357-E",
+      "type": "guidance",
+      "vehicles": [
+        "search"
+      ]
+    },
+    {
+      "url": "https://angellist.com/pricing/spvs",
+      "name": "AngelList SPV pricing page",
+      "type": "price list",
+      "vehicles": [
+        "spv"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1589390/000089843222000484/n-2.htm",
+      "name": "Evanston hedge fund-of-funds prospectus, SEC CIK 1589390 (2022)",
+      "type": "filing",
+      "vehicles": [
+        "hedge"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1428043/000119312512142433/d325106d10k.htm",
+      "name": "LV Futures Fund Form 10-K (2011)",
+      "type": "filing",
+      "vehicles": [
+        "futures"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1782524/000119312525067079/d942387d424b2.htm",
+      "name": "Morgan Stanley Direct Lending Fund prospectus supplement (2025)",
+      "type": "filing",
+      "vehicles": [
+        "credit"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1513363/000119312524134854/d829730d424b2.htm",
+      "name": "Business development company prospectus supplement, SEC CIK 1513363 (2024)",
+      "type": "filing",
+      "vehicles": [
+        "credit"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1327978/000132797819000093/dpfbaserewrite090519.htm",
+      "name": "REIT prospectus with a DST 1031 program, SEC CIK 1327978 (2019)",
+      "type": "filing",
+      "vehicles": [
+        "dst"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1327978/000132797819000093/dpfbaserewrite090519.htm#redemption",
+      "name": "REIT prospectus, redemption terms, SEC CIK 1327978 (2019)",
+      "type": "filing",
+      "vehicles": [
+        "reit"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm",
+      "name": "KKR Form 10-K",
+      "type": "filing",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1801195/000147793220001372/cardone_1a.htm",
+      "name": "Cardone Equity Fund IX Form 1-A",
+      "type": "filing",
+      "vehicles": [
+        "realestate"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm",
+      "name": "Elevate.Money REIT I offering",
+      "type": "filing",
+      "vehicles": [
+        "reit"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1560916/000089968113000029/cpgcpef-posami_010813.htm",
+      "name": "CPG Capital Private Equity Fund filing",
+      "type": "filing",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2100319/000121390025122708/ea0269756-02_n2.htm",
+      "name": "Dawson Private Markets Evergreen Fund N-2",
+      "type": "filing",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm",
+      "name": "Carlyle Private Equity Partners Fund filing",
+      "type": "filing",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm",
+      "name": "Brookfield Private Equity Fund filing",
+      "type": "filing",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf",
+      "name": "CalPERS cash-flow distribution examples",
+      "type": "guidance",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf",
+      "name": "ILPA Principles 3.0",
+      "type": "template",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf",
+      "name": "ILPA Model LPA Term Sheet",
+      "type": "template",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1438089/000139834414004079/fp0011254_40appa.htm",
+      "name": "Partners Group co-investment application",
+      "type": "filing",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know",
+      "name": "Skadden continuation funds guide",
+      "type": "guidance",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf",
+      "name": "ILPA Reporting Template Guidance",
+      "type": "template",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1780338/000114420419044374/tv529249_posami.htm",
+      "name": "CPG Vintage Access Fund III memorandum",
+      "type": "filing",
+      "vehicles": [
+        "pe"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1781324/000173112221000300/e2481_partiiandiii.htm",
+      "name": "Concreit Reg A offering circular",
+      "type": "filing",
+      "vehicles": [
+        "realestate"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1690536/000119312518253066/d609464d424b3.htm",
+      "name": "FS Credit Real Estate Income Trust prospectus",
+      "type": "filing",
+      "vehicles": [
+        "reit"
+      ]
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm",
+      "name": "Belpointe REIT offering circular",
+      "type": "filing",
+      "vehicles": [
+        "oz"
+      ]
+    }
+  ],
+  "open": [
+    [
+      "Loan guaranty fees",
+      "Only sponsor marketing pages found."
+    ],
+    [
+      "DST financing coordination fees",
+      "Only secondary web pages found."
+    ],
+    [
+      "Performance fee crystallization",
+      "No filing, rule or template retrieved."
+    ],
+    [
+      "Hard versus soft hurdle",
+      "No filing, rule or template retrieved."
+    ],
+    [
+      "Transfer fees",
+      "The relevant section of the ILPA model agreement was not retrieved."
+    ],
+    [
+      "Surrender charges and insurance wrapper charges",
+      "Only retail variable annuity filings found, which are not private funds."
+    ],
+    [
+      "Drilling markups, turnkey spreads and royalty overrides",
+      "No supporting passage retrieved."
+    ],
+    [
+      "Short-selling borrow and dividend costs",
+      "No filing, rule or template retrieved."
+    ],
+    [
+      "Rolling fund administration fees",
+      "Only secondary web pages found."
+    ]
+  ]
+}

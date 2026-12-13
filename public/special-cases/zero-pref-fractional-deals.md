@@ -5,6 +5,8 @@
 **Topic:** Preferred returns & hurdles  
 **Lifecycle stage:** Before signing / initial call  
 **Fee base:** Investment amount, NAV, AUM, or transaction price  
+**Type:** trap  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** Belpointe provides a no-load, no-acquisition/disposition-fee example but is not evidence that platform deals generally lack a pref.
 
 ## Plain-English summary

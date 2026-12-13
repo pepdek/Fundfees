@@ -5,6 +5,8 @@
 **Topic:** Preferred returns & hurdles  
 **Lifecycle stage:** Distribution / exit  
 **Fee base:** Contributions, capital at risk, or an IRR/equity-multiple hurdle  
+**Type:** term  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** KKR reports 8%–10% hurdles for real-asset funds; ILPA model language uses an annual rate compounded annually and calculated daily.
 
 ## Plain-English summary
@@ -39,5 +41,6 @@ Modeled $100,000 at 8% simple for five years: $40,000 pref. At 8% annual compoun
 - [ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.
 - [ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.
 - [CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.
+- [Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): says underlying performance fees apply above a minimum hurdle.
 
 [Back to all fees](/all)

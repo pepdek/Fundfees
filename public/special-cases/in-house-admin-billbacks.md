@@ -5,6 +5,8 @@
 **Topic:** Fund expenses & pass-throughs  
 **Lifecycle stage:** Initial call / ongoing  
 **Fee base:** Per-investor charge, fund expense, or NAV  
+**Type:** charge  
+**Range evidence:** No reliable range found  
 **Typical range or documented example:** The reviewed SEC filings document administrator reimbursements and fee offsets but did not verify a universal K-1 bill-back amount.
 
 ## Plain-English summary

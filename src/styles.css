@@ -311,3 +311,20 @@ input[type=range] { width: 100%; min-height: 44px; accent-color: var(--accent); 
   .button:active { transform: none; }
 }
 .filter-bar select { appearance: none; padding-right: 2.25rem; background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='black' stroke-width='1.8'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center; }
+
+.grid-scroll { position: relative; overflow: auto; max-height: 80vh; background: #fff; border: 1px solid #000; margin-bottom: 40px; }
+.fee-grid { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 900px; font-size: 14px; }
+.fee-grid th, .fee-grid td { border-right: 1px solid #d5d8dc; border-bottom: 1px solid #d5d8dc; padding: 0; }
+.fee-grid thead th { position: sticky; top: 0; z-index: 2; background: #000; color: #fff; padding: 8px 4px; font-size: 12px; line-height: 1.2; vertical-align: bottom; width: 58px; }
+.fee-grid thead th:first-child { left: 0; z-index: 3; width: 250px; text-align: left; padding-left: 10px; }
+.fee-grid tbody th[scope=row] { position: sticky; left: 0; z-index: 1; background: #fff; text-align: left; font-weight: 600; min-width: 170px; max-width: 250px; }
+.fee-grid tbody th a { display: block; padding: 10px; color: #000; }
+.fee-grid tbody th small { display: block; padding: 0 10px 8px; margin-top: -8px; font-weight: 400; color: #555; }
+.fee-grid .group th { text-align: left; padding: 10px; background: #e4e6e9; font-size: 16px; }
+.fee-grid .group span { font-weight: 400; font-size: 14px; }
+.fee-grid td { text-align: center; }
+.fee-grid td.blank { background: repeating-linear-gradient(135deg, #fff 0 5px, #eef0f2 5px 6px); }
+.fee-grid td a { display: grid; place-items: center; width: 100%; min-height: 44px; }
+.fee-grid td i { width: 18px; height: 18px; background: #000; }
+.fee-grid td a:hover i, .fee-grid td a:focus-visible i { background: #ff4a00; }
+@media (max-width: 600px) { .fee-grid thead th:first-child { width: 150px; } .fee-grid tbody th[scope=row] { min-width: 140px; max-width: 150px; } }

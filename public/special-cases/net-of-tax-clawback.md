@@ -5,6 +5,8 @@
 **Topic:** Clawbacks & givebacks  
 **Lifecycle stage:** Liquidation / clawback  
 **Fee base:** Excess carry less defined taxes  
+**Type:** trap  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** ILPA model LPA language sets the clawback net of tax: the GP returns no more than the carry it received less taxes paid or owed on it. Actual definitions vary.
 
 ## Plain-English summary

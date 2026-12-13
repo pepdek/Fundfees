@@ -5,6 +5,8 @@
 **Topic:** Preferred returns & hurdles  
 **Lifecycle stage:** Distribution / operations  
 **Fee base:** Contributions or capital at risk  
+**Type:** trap  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** An SEC-filed example uses cumulative non-compounding preferred return; ILPA model language uses compounding. Both formulations exist.
 
 ## Plain-English summary

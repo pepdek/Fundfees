@@ -5,6 +5,8 @@
 **Topic:** Special cases  
 **Lifecycle stage:** Investment period / ongoing  
 **Fee base:** Each vehicle’s NAV, commitment, or profits  
+**Type:** charge  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** CPG Vintage Access expressly describes two layers and a possible third if an underlying investment is itself a fund-of-funds; CPG also disclosed 1%–1.75% underlying fees and about 20% carry.
 
 ## Plain-English summary
@@ -38,5 +40,8 @@ Modeled stack: 1% upper-layer fee plus 1.5% underlying fee on $100,000 for five 
 - [CPG Vintage Access Fund III memorandum](https://www.sec.gov/Archives/edgar/data/1780338/000114420419044374/tv529249_posami.htm), 2019; issuer-specific layered-fee disclosure.
 - [CPG Capital Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/1560916/000089968113000029/cpgcpef-posami_010813.htm), 2013; underlying-fund/feeder disclosure.
 - [Partners Group co-investment application](https://www.sec.gov/Archives/edgar/data/1438089/000139834414004079/fp0011254_40appa.htm), 2014; co-investment allocation terms.
+- [Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): shows underlying fund fees of 1% to 2% borne indirectly.
+- [Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): has the fund pay the underlying private funds’ fees.
+- [Evanston hedge fund-of-funds prospectus, SEC CIK 1589390 (2022)](https://www.sec.gov/Archives/edgar/data/1589390/000089843222000484/n-2.htm): excludes underlying hedge fund fees from its expense cap.
 
 [Back to special cases](/topics/special-cases)

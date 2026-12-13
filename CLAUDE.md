@@ -113,8 +113,9 @@ Agent endpoints:
 
 The canonical dataset currently contains:
 
-- 32 total fee/clause records.
-- 18 special cases.
+- 60 total records (branch `fee-grid`): 37 charges, 10 terms, 12 traps, 1 index page. `kind` and `rangeStatus` are required on every record.
+- `data/sources.json` registers every cited URL with a type (filing, rule, template, guidance, price list) and vehicles. `/grid` is built from it: a filled cell means a cited source from that vehicle, empty means not checked. The build fails on an unregistered source.
+- Never create a record without a retrieved source. List it under `open` in `data/sources.json` instead.
 - 7 lifecycle triggers.
 - Verification date: `2026-12-11`.
 - Required record fields include fee base, modeled five-year impact on $100,000, plain-English summary, mechanics, LPA red flags, source notes, verification date, and all three execution paths.

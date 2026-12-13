@@ -5,6 +5,8 @@
 **Topic:** Side letters & MFN rights  
 **Lifecycle stage:** Before signing  
 **Fee base:** Contractual fee, expense, governance, or co-investment term  
+**Type:** term  
+**Range evidence:** No reliable range found  
 **Typical range or documented example:** The reviewed sources establish the importance of documenting offsets, waivers, and rebates but do not establish a universal side-letter discount.
 
 ## Plain-English summary

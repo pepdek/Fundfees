@@ -5,6 +5,8 @@
 **Topic:** Annual management fees  
 **Lifecycle stage:** Investment period  
 **Fee base:** Committed capital  
+**Type:** trap  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** KKR reports 1%–2% of committed capital during the investment period and generally 0.75% of invested capital after it.
 
 ## Plain-English summary

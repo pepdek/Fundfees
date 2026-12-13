@@ -5,6 +5,8 @@
 **Topic:** Upfront & acquisition fees  
 **Lifecycle stage:** Before signing / investment period  
 **Fee base:** Purchase price, investment cost, or gross offering proceeds  
+**Type:** charge  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** Documented examples include 1% of fixed-asset purchase price in Cardone and 3% of investment cost in Elevate.Money; no universal median was verified.
 
 ## Plain-English summary
@@ -37,5 +39,6 @@ Modeled acquisition-cost example: assume $100,000 LP equity plus $150,000 debt, 
 
 - [Cardone Equity Fund IX Form 1-A](https://www.sec.gov/Archives/edgar/data/1801195/000147793220001372/cardone_1a.htm), 2020; issuer-specific terms.
 - [Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms.
+- [Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): lists acquisition expenses of its real asset subsidiaries.
 
 [Back to all fees](/all)

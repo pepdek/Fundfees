@@ -5,6 +5,8 @@
 **Topic:** GP catch-up mechanics  
 **Lifecycle stage:** After preferred return / distribution  
 **Fee base:** Post-hurdle distributions until the carry target is reached  
+**Type:** term  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** Public filings and model terms show 100% catch-up examples; ILPA model language also illustrates an 80% GP / 20% LP catch-up tier.
 
 ## Plain-English summary

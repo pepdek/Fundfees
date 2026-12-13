@@ -1,6 +1,6 @@
 {
   "datasetName": "CompareFundFees canonical fee and waterfall dataset",
-  "version": "0.1.0-review",
+  "version": "0.2.0-review",
   "license": "CC BY 4.0",
   "purpose": "Educational benchmarking, fee and waterfall math, and LPA/PPM checklists. Not legal, tax, or investment advice.",
   "verificationDate": "2026-12-11",
@@ -15,10 +15,10 @@
     ]
   },
   "coverage": {
-    "topics": 14,
-    "specialCases": 18,
+    "topics": 19,
+    "specialCases": 20,
     "lifecycleTriggers": 7,
-    "feeAndClauseEntries": 32
+    "feeAndClauseEntries": 60
   },
   "entries": [
     {
@@ -48,9 +48,12 @@
       },
       "sourceNotes": [
         "[Cardone Equity Fund IX Form 1-A](https://www.sec.gov/Archives/edgar/data/1801195/000147793220001372/cardone_1a.htm), 2020; issuer-specific terms.",
-        "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms."
+        "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms.",
+        "[Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): lists acquisition expenses of its real asset subsidiaries."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "example"
     },
     {
       "slug": "annual-management-fees",
@@ -81,9 +84,17 @@
         "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
         "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
         "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms.",
-        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
+        "[Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): charges 1.50% of average net assets.",
+        "[Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): charges 1.15% of average daily NAV.",
+        "[Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): charges a 0.75% annual asset management fee on NAV.",
+        "[Evanston hedge fund-of-funds prospectus, SEC CIK 1589390 (2022)](https://www.sec.gov/Archives/edgar/data/1589390/000089843222000484/n-2.htm): charges 1.00% a year.",
+        "[LV Futures Fund Form 10-K (2011)](https://www.sec.gov/Archives/edgar/data/1428043/000119312512142433/d325106d10k.htm): pays monthly management fees to trading advisors.",
+        "[Morgan Stanley Direct Lending Fund prospectus supplement (2025)](https://www.sec.gov/Archives/edgar/data/1782524/000119312525067079/d942387d424b2.htm): charges a 1.0% base fee on gross assets."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "example"
     },
     {
       "slug": "carried-interest-promotes",
@@ -115,9 +126,15 @@
         "[Dawson Private Markets Evergreen Fund N-2](https://www.sec.gov/Archives/edgar/data/2100319/000121390025122708/ea0269756-02_n2.htm), 2025; underlying-fund range.",
         "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
         "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.",
+        "[Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): says underlying infrastructure fund performance fees are typically 20% of profits.",
+        "[Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): says underlying real asset fund performance fees may typically run 7.5% to 20% above a hurdle.",
+        "[LV Futures Fund Form 10-K (2011)](https://www.sec.gov/Archives/edgar/data/1428043/000119312512142433/d325106d10k.htm): pays trading advisors 20% of new trading profits.",
+        "[Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): gives the manager a 5% management interest in distributions."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "example"
     },
     {
       "slug": "preferred-return",
@@ -149,9 +166,12 @@
         "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
         "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.",
+        "[Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): says underlying performance fees apply above a minimum hurdle."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "term",
+      "rangeStatus": "example"
     },
     {
       "slug": "gp-catch-up",
@@ -184,7 +204,9 @@
         "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms.",
         "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "term",
+      "rangeStatus": "example"
     },
     {
       "slug": "clawbacks-givebacks",
@@ -216,7 +238,9 @@
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
         "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "term",
+      "rangeStatus": "example"
     },
     {
       "slug": "transaction-financing-fees",
@@ -248,7 +272,9 @@
         "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
         "[Partners Group co-investment application](https://www.sec.gov/Archives/edgar/data/1438089/000139834414004079/fp0011254_40appa.htm), 2014; co-investment allocation terms."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "example"
     },
     {
       "slug": "property-operating-fees",
@@ -276,9 +302,13 @@
         "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
       },
       "sourceNotes": [
-        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations."
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
+        "[Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): charges a 1% property oversight fee.",
+        "[CIM Opportunity Zone Fund Form 10 amendment (2024)](https://www.sec.gov/Archives/edgar/data/1765107/000162828024017008/cimopportunityzonefundlpfo.htm): reports development fees."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "none"
     },
     {
       "slug": "disposition-exit-fees",
@@ -307,9 +337,12 @@
       },
       "sourceNotes": [
         "[Cardone Equity Fund IX Form 1-A](https://www.sec.gov/Archives/edgar/data/1801195/000147793220001372/cardone_1a.htm), 2020; issuer-specific terms.",
-        "[Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice."
+        "[Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice.",
+        "[Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): lists disposition expenses of its real asset subsidiaries."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "example"
     },
     {
       "slug": "fund-expenses-pass-throughs",
@@ -339,9 +372,13 @@
       "sourceNotes": [
         "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
         "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance.",
-        "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms."
+        "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms.",
+        "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): itemizes fund expenses paid to third parties and to related persons.",
+        "[Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): has the fund bear its operating expenses."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "none"
     },
     {
       "slug": "fee-bases-leverage",
@@ -373,7 +410,9 @@
         "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms.",
         "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "term",
+      "rangeStatus": "example"
     },
     {
       "slug": "fee-offsets-rebates",
@@ -404,9 +443,13 @@
       "sourceNotes": [
         "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
         "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
-        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations."
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
+        "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): defines offset lines for each portfolio company fee.",
+        "[CIM Opportunity Zone Fund Form 10 amendment (2024)](https://www.sec.gov/Archives/edgar/data/1765107/000162828024017008/cimopportunityzonefundlpfo.htm): excludes some servicing fees from the management fee offset."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "term",
+      "rangeStatus": "range"
     },
     {
       "slug": "side-letters-mfn",
@@ -438,7 +481,9 @@
         "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance.",
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "term",
+      "rangeStatus": "none"
     },
     {
       "slug": "special-cases-index",
@@ -469,7 +514,9 @@
         "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
         "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "index",
+      "rangeStatus": "none"
     },
     {
       "slug": "gav-leverage-trap",
@@ -501,7 +548,9 @@
         "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
         "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "trap",
+      "rangeStatus": "example"
     },
     {
       "slug": "american-waterfall-no-escrow",
@@ -533,7 +582,9 @@
         "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.",
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "trap",
+      "rangeStatus": "example"
     },
     {
       "slug": "100-percent-catch-up",
@@ -566,7 +617,9 @@
         "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms.",
         "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "trap",
+      "rangeStatus": "example"
     },
     {
       "slug": "non-cumulative-pref",
@@ -598,7 +651,9 @@
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
         "[CPG Capital Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/1560916/000089968113000029/cpgcpef-posami_010813.htm), 2013; underlying-fund/feeder disclosure."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "trap",
+      "rangeStatus": "example"
     },
     {
       "slug": "double-layer-spv-fees",
@@ -628,9 +683,14 @@
       "sourceNotes": [
         "[CPG Vintage Access Fund III memorandum](https://www.sec.gov/Archives/edgar/data/1780338/000114420419044374/tv529249_posami.htm), 2019; issuer-specific layered-fee disclosure.",
         "[CPG Capital Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/1560916/000089968113000029/cpgcpef-posami_010813.htm), 2013; underlying-fund/feeder disclosure.",
-        "[Partners Group co-investment application](https://www.sec.gov/Archives/edgar/data/1438089/000139834414004079/fp0011254_40appa.htm), 2014; co-investment allocation terms."
+        "[Partners Group co-investment application](https://www.sec.gov/Archives/edgar/data/1438089/000139834414004079/fp0011254_40appa.htm), 2014; co-investment allocation terms.",
+        "[Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): shows underlying fund fees of 1% to 2% borne indirectly.",
+        "[Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): has the fund pay the underlying private funds’ fees.",
+        "[Evanston hedge fund-of-funds prospectus, SEC CIK 1589390 (2022)](https://www.sec.gov/Archives/edgar/data/1589390/000089843222000484/n-2.htm): excludes underlying hedge fund fees from its expense cap."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "example"
     },
     {
       "slug": "unrealized-nav-carry",
@@ -662,7 +722,9 @@
         "[Dawson Private Markets Evergreen Fund N-2](https://www.sec.gov/Archives/edgar/data/2100319/000121390025122708/ea0269756-02_n2.htm), 2025; underlying-fund range.",
         "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "example"
     },
     {
       "slug": "net-of-tax-clawback",
@@ -692,7 +754,9 @@
       "sourceNotes": [
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "trap",
+      "rangeStatus": "example"
     },
     {
       "slug": "committed-capital-drag",
@@ -723,7 +787,9 @@
         "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "trap",
+      "rangeStatus": "example"
     },
     {
       "slug": "captive-affiliate-fees",
@@ -754,7 +820,9 @@
         "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
         "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "example"
     },
     {
       "slug": "non-traded-reit-loads",
@@ -762,7 +830,7 @@
       "topic": "Fund expenses & pass-throughs",
       "lifecycleStage": "Initial capital call",
       "isSpecialCase": true,
-      "typicalRange": "SEC investor-bulletin benchmark quoted in a filed offering says non-traded REITs typically charge 10%–15% upfront costs; FS Credit REIT disclosed up to 3% selling commission plus 0.5% dealer-manager fee.",
+      "typicalRange": "FINRA limits for public non-traded REITs and similar programs: underwriting compensation at most 10%, and total organization and offering expenses at most 15%, of money raised. SEC investor-bulletin benchmark quoted in a filed offering says non-traded REITs typically charge 10%–15% upfront costs; FS Credit REIT disclosed up to 3% selling commission plus 0.5% dealer-manager fee.",
       "feeBase": "Transaction price, NAV, or gross offering proceeds",
       "fiveYearImpactOn100k": "Modeled 10% upfront load on $100,000 is $10,000 before investment. A disclosed 3.5% FS Credit REIT maximum would be $3,500, before ongoing servicing.",
       "cardFigure": {
@@ -784,9 +852,12 @@
       "sourceNotes": [
         "[Concreit Reg A offering circular](https://www.sec.gov/Archives/edgar/data/1781324/000173112221000300/e2481_partiiandiii.htm), 2021; quotes SEC bulletin.",
         "[FS Credit Real Estate Income Trust prospectus](https://www.sec.gov/Archives/edgar/data/1690536/000119312518253066/d609464d424b3.htm), 2018; issuer-specific terms.",
-        "[Belpointe REIT offering circular](https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm), 2019; issuer-specific terms."
+        "[Belpointe REIT offering circular](https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm), 2019; issuer-specific terms.",
+        "[FINRA Regulatory Notice 08-35](https://www.finra.org/rules-guidance/notices/08-35): limits underwriting compensation to 10% and total organization and offering expenses to 15% of gross proceeds."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "cap"
     },
     {
       "slug": "zombie-fund-extensions",
@@ -818,7 +889,9 @@
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
         "[Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "trap",
+      "rangeStatus": "none"
     },
     {
       "slug": "zero-pref-fractional-deals",
@@ -849,7 +922,9 @@
         "[Belpointe REIT offering circular](https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm), 2019; issuer-specific terms.",
         "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "trap",
+      "rangeStatus": "example"
     },
     {
       "slug": "refi-proceeds-waterfall",
@@ -880,7 +955,9 @@
         "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
         "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "trap",
+      "rangeStatus": "example"
     },
     {
       "slug": "recycled-capital-fees",
@@ -911,7 +988,9 @@
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
         "[Cardone Equity Fund IX Form 1-A](https://www.sec.gov/Archives/edgar/data/1801195/000147793220001372/cardone_1a.htm), 2020; issuer-specific terms."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "none"
     },
     {
       "slug": "continuation-fund-rollover",
@@ -942,7 +1021,9 @@
         "[Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice.",
         "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "trap",
+      "rangeStatus": "range"
     },
     {
       "slug": "uncapped-oo-expenses",
@@ -950,7 +1031,7 @@
       "topic": "Fund expenses & pass-throughs",
       "lifecycleStage": "Initial capital call",
       "isSpecialCase": true,
-      "typicalRange": "Elevate.Money capped certain O&O reimbursement at 3% of gross offering proceeds; Concreit expected $300,000 and capped third-party O&O at $1.5 million.",
+      "typicalRange": "FINRA limit for public programs: total organization and offering expenses at most 15% of money raised. Elevate.Money capped certain O&O reimbursement at 3% of gross offering proceeds; Concreit expected $300,000 and capped third-party O&O at $1.5 million.",
       "feeBase": "Gross offering proceeds, commitments, or actual cost",
       "fiveYearImpactOn100k": "Modeled 1% of a $100,000 commitment is $1,000 upfront. An uncapped $250,000 fund-level cost allocated pro rata cannot be translated to this check without the fund’s total commitments.",
       "cardFigure": {
@@ -972,9 +1053,14 @@
       "sourceNotes": [
         "[Elevate.Money REIT I offering](https://www.sec.gov/Archives/edgar/data/1819088/000110465921101647/tm2124453d1_253g2.htm), 2021; issuer-specific terms.",
         "[Concreit Reg A offering circular](https://www.sec.gov/Archives/edgar/data/1781324/000173112221000300/e2481_partiiandiii.htm), 2021; quotes SEC bulletin.",
-        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations."
+        "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
+        "[FINRA Regulatory Notice 08-35](https://www.finra.org/rules-guidance/notices/08-35): caps total organization and offering expenses at 15% for public programs.",
+        "[Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): has the fund bear its own ongoing offering expenses.",
+        "[Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): reimburses the manager for organization and offering costs."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "cap"
     },
     {
       "slug": "unoffset-monitoring-fees",
@@ -1006,7 +1092,9 @@
         "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
         "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "example"
     },
     {
       "slug": "in-house-admin-billbacks",
@@ -1037,7 +1125,925 @@
         "[SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.",
         "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance."
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-11",
+      "kind": "charge",
+      "rangeStatus": "none"
+    },
+    {
+      "slug": "placement-agent-fees",
+      "title": "Placement agent fees",
+      "topic": "Raising the money",
+      "lifecycleStage": "Before signing / initial capital call",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "none",
+      "typicalRange": "No reliable range found.",
+      "feeBase": "Capital raised by the placement agent",
+      "fiveYearImpactOn100k": "No reliable range was found, so no dollar figure is modeled. Ask for the rate, who pays it and whether it reduces the management fee.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Set by the placement agreement"
+      },
+      "plainEnglishSummary": "A fee to whoever brings investors into the fund. The manager may pay it, or the fund may pay it and subtract it from the management fee.",
+      "howItWorks": "ILPA counts placement fees paid to the adviser, its related persons or outside parties. In the ILPA model agreement the manager pays them, with a noted alternative where the fund pays and offsets them.",
+      "redFlagsInLpa": [
+        "The fund pays the placement fee with no dollar-for-dollar management fee offset.",
+        "Your management fee can be raised because you came in through an agent.",
+        "The agent is affiliated with the manager and the payment is not itemized."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (placement)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): defines placement fees as fundraising payments to the adviser, related persons or third parties.",
+        "[ILPA Model LPA, whole-of-fund waterfall (2020)](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-Limited-Partnership-Agreement-Whole-of-Fund-Waterfall-July-2020.pdf): has the general partner bear placement fees and notes the fund-pays-and-offsets alternative.",
+        "[CIM Opportunity Zone Fund Form 10 (2023)](https://www.sec.gov/Archives/edgar/data/1765107/000162828023031254/cimopportunityzonefundlpfo.htm): lets placement fees paid by the fund offset the management fee, and allows a higher fee for investors admitted through an agent."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "selling-commissions",
+      "title": "Selling commissions",
+      "topic": "Raising the money",
+      "lifecycleStage": "Initial capital call",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "cap",
+      "typicalRange": "Regulatory limit for public non-traded REITs and direct participation programs: all underwriting compensation together may not exceed 10% of money raised. Documented examples: up to 7% (oil and gas program) and up to 3% (hedge fund-of-funds).",
+      "feeBase": "Gross offering proceeds",
+      "fiveYearImpactOn100k": "Example: a 7% commission on $100,000 takes $7,000 once.",
+      "cardFigure": {
+        "value": "$7,000",
+        "basis": "7% once on $100K"
+      },
+      "plainEnglishSummary": "A one-time payment to the broker who sold you the investment, usually taken from your money.",
+      "howItWorks": "The commission comes off the top. The FINRA 10% ceiling covers commissions, dealer-manager pay and trail fees together for public programs. It does not set a ceiling for private placements sold under Regulation D.",
+      "redFlagsInLpa": [
+        "The amount invested in assets is not shown net of commissions.",
+        "Trail fees are not counted toward the stated sales limit.",
+        "The offering is private and states no limit at all."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (selling)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[FINRA Regulatory Notice 08-35](https://www.finra.org/rules-guidance/notices/08-35): limits total underwriting compensation to 10% of gross offering proceeds.",
+        "[Oil and gas drilling program prospectus, SEC CIK 1529557 (2012)](https://www.sec.gov/Archives/edgar/data/1529557/000114420412038997/v318191_424b3.htm): discloses sales commissions of up to 7% of gross offering proceeds.",
+        "[Evanston hedge fund-of-funds prospectus, SEC CIK 1589390 (2022)](https://www.sec.gov/Archives/edgar/data/1589390/000089843222000484/n-2.htm): discloses a sales charge of up to 3% on one share class."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "dealer-manager-fees",
+      "title": "Dealer-manager fees",
+      "topic": "Raising the money",
+      "lifecycleStage": "Initial capital call",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "cap",
+      "typicalRange": "Counts inside the 10% FINRA limit on underwriting compensation for public programs. Documented example: 3% of money raised.",
+      "feeBase": "Gross offering proceeds",
+      "fiveYearImpactOn100k": "Example: 3% of $100,000 is $3,000 once, on top of any selling commission.",
+      "cardFigure": {
+        "value": "$3,000",
+        "basis": "3% once on $100K"
+      },
+      "plainEnglishSummary": "A fee to the firm that organizes the broker network selling the offering.",
+      "howItWorks": "It is charged alongside the selling commission, so add the two together before comparing offerings.",
+      "redFlagsInLpa": [
+        "The dealer manager is owned by the sponsor.",
+        "Commission and dealer-manager fee are disclosed in different sections.",
+        "Reallowances to other brokers are not explained."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (dealer)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[FINRA Regulatory Notice 08-35](https://www.finra.org/rules-guidance/notices/08-35): counts broker-dealer and affiliate pay toward the 10% limit.",
+        "[Oil and gas drilling program prospectus, SEC CIK 1529557 (2012)](https://www.sec.gov/Archives/edgar/data/1529557/000114420412038997/v318191_424b3.htm): discloses a dealer-manager fee of 3% of gross offering proceeds.",
+        "[REIT prospectus with a DST 1031 program, SEC CIK 1327978 (2019)](https://www.sec.gov/Archives/edgar/data/1327978/000132797819000093/dpfbaserewrite090519.htm): describes a dealer manager engaged for DST private placements."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "distribution-servicing-fees",
+      "title": "Distribution and servicing fees",
+      "topic": "Raising the money",
+      "lifecycleStage": "Investment period / operations",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "example",
+      "typicalRange": "No reliable market range found. Documented examples: up to 0.25% and 0.75% a year of net assets.",
+      "feeBase": "NAV",
+      "fiveYearImpactOn100k": "Example: 0.75% a year on a flat $100,000 is $750 a year, or $3,750 over five years.",
+      "cardFigure": {
+        "value": "$3,750",
+        "basis": "0.75% a year for five years on $100K"
+      },
+      "plainEnglishSummary": "A yearly trail fee paid for selling and servicing your shares, charged by share class.",
+      "howItWorks": "It is deducted from net assets every year you hold the class, so a small rate adds up.",
+      "redFlagsInLpa": [
+        "Your share class carries a trail fee that another class does not.",
+        "There is no lifetime cap or conversion date.",
+        "The trail is paid on top of an upfront commission."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (distribution)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Evanston hedge fund-of-funds prospectus, SEC CIK 1589390 (2022)](https://www.sec.gov/Archives/edgar/data/1589390/000089843222000484/n-2.htm): discloses a 0.75% annual distribution and service fee on one class.",
+        "[Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): allows a distribution and service fee of up to 0.25% on one class.",
+        "[FINRA Notice to Members 04-07](https://www.finra.org/rules-guidance/notices/04-07): includes trail commissions within underwriting compensation for public programs."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "spv-setup-fees",
+      "title": "SPV setup and state filing fees",
+      "topic": "Raising the money",
+      "lifecycleStage": "Before signing / initial capital call",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "example",
+      "typicalRange": "No reliable market range found. One platform lists $8,000 setup plus a $2,000 state filing fee per vehicle.",
+      "feeBase": "Fixed cost per vehicle, shared by its investors",
+      "fiveYearImpactOn100k": "Example: $10,000 of fixed costs in a $1 million vehicle is 1%, so a $100,000 investor bears $1,000. In a $200,000 vehicle the same costs are 5%, or $5,000.",
+      "cardFigure": {
+        "value": "$1,000",
+        "basis": "$10K of setup on a $1M SPV, your $100K share"
+      },
+      "plainEnglishSummary": "A single-deal vehicle has fixed costs to create it, and investors share them.",
+      "howItWorks": "Because the cost is fixed, the smaller the vehicle the higher your percentage. Platform price lists change, so read the deal memo.",
+      "redFlagsInLpa": [
+        "The vehicle is small and the fixed costs are not shown as a percentage.",
+        "Setup costs are charged again for a follow-on vehicle.",
+        "Platform carry is charged on top and not mentioned with the setup cost."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (spv)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[AngelList SPV pricing page](https://angellist.com/pricing/spvs): lists setup and state filing charges for one platform. A price list, not a filing or rule."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "search-capital-step-up",
+      "title": "Search fund step-up on search capital",
+      "topic": "Raising the money",
+      "lifecycleStage": "Before signing / acquisition",
+      "isSpecialCase": false,
+      "kind": "term",
+      "rangeStatus": "range",
+      "typicalRange": "Documented convention: search money is typically credited at 150% of the amount invested.",
+      "feeBase": "Search capital invested",
+      "fiveYearImpactOn100k": "At 150%, $100,000 of search capital counts as $150,000 of securities at acquisition: a $50,000 credit to search investors, and dilution for anyone who comes in later.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "50% extra credit on search capital"
+      },
+      "plainEnglishSummary": "Early backers of a searcher get more acquisition equity than they paid in.",
+      "howItWorks": "The credit applies when the company is bought. If nothing is bought, there is nothing to step up and the search money can be lost.",
+      "redFlagsInLpa": [
+        "You are investing at acquisition and the step-up is not shown in the capitalization table.",
+        "The step-up applies only to investors who also fund the acquisition.",
+        "No explanation of what happens to search money if no company is bought."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (search)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[IESE search fund note ST-0357-E](https://www.iese.edu/research/pdfs/ST-0357-E.pdf): says search investment rolls into the deal at a stepped-up value, typically 150%."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "searcher-equity",
+      "title": "Search fund searcher equity",
+      "topic": "Carried interest & promotes",
+      "lifecycleStage": "Acquisition / distribution / exit",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "range",
+      "typicalRange": "Documented convention: typically 20% to 30% ownership, earned in thirds, the last third tied to investor return targets of typically 30% to 35%.",
+      "feeBase": "Equity appreciation",
+      "fiveYearImpactOn100k": "Simplified: if your $100,000 earns a $50,000 gain and the searcher receives 25%, that is $12,500. Real documents apply vesting and investor priority first.",
+      "cardFigure": {
+        "value": "$12,500",
+        "basis": "25% of a $50K gain"
+      },
+      "plainEnglishSummary": "The searcher running the company earns a share of ownership in stages.",
+      "howItWorks": "One third vests at the purchase, one third with years of service and one third on reaching a target return.",
+      "redFlagsInLpa": [
+        "The order of investor preference and searcher vesting is not shown with numbers.",
+        "Vesting accelerates on a sale regardless of returns.",
+        "The return target is not defined as before or after the searcher share."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (searcher)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[IESE search fund note ST-0357-E](https://www.iese.edu/research/pdfs/ST-0357-E.pdf): describes searcher ownership of typically 20% to 30% vesting in three parts."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "private-credit-income-incentive-fee",
+      "title": "Private credit incentive fee on income",
+      "topic": "Carried interest & promotes",
+      "lifecycleStage": "Investment period / ongoing",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "example",
+      "typicalRange": "No reliable market range found. Documented examples: 17.5% and 20% of income, with a hurdle and catch-up.",
+      "feeBase": "Net investment income before the incentive fee",
+      "fiveYearImpactOn100k": "Simplified: $100,000 earning $10,000 a year, fully past the catch-up, pays 20%, or $2,000 a year and $10,000 over five years.",
+      "cardFigure": {
+        "value": "$10,000",
+        "basis": "20% of a 10% yield on $100K, five years"
+      },
+      "plainEnglishSummary": "Many private credit funds take a share of interest income, not only of profits on sale.",
+      "howItWorks": "It is usually paid quarterly once income clears a hurdle. It can be paid even when loans later lose value, unless there is a lookback.",
+      "redFlagsInLpa": [
+        "No total-return lookback that nets loan losses against income fees.",
+        "Non-cash interest counts as income for the fee.",
+        "The base fee is charged on gross assets, including borrowed money."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (private)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Business development company prospectus supplement, SEC CIK 1513363 (2024)](https://www.sec.gov/Archives/edgar/data/1513363/000119312524134854/d829730d424b2.htm): describes a 20% income fee with a 2% quarterly hurdle and catch-up.",
+        "[Morgan Stanley Direct Lending Fund prospectus supplement (2025)](https://www.sec.gov/Archives/edgar/data/1782524/000119312525067079/d942387d424b2.htm): shows a 1.0% base fee on gross assets and a two-part incentive fee at 17.5%."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "capital-gains-incentive-fee",
+      "title": "Capital gains incentive fee",
+      "topic": "Carried interest & promotes",
+      "lifecycleStage": "Distribution / exit",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "example",
+      "typicalRange": "No reliable market range found. Documented example: 17.5% of net capital gains, set each calendar year.",
+      "feeBase": "Realized net capital gains",
+      "fiveYearImpactOn100k": "Example: 17.5% of $20,000 of net realized gains is $3,500.",
+      "cardFigure": {
+        "value": "$3,500",
+        "basis": "17.5% of $20K of gains"
+      },
+      "plainEnglishSummary": "A second performance fee, on gains from selling investments, separate from the income fee.",
+      "howItWorks": "It is calculated on net capital gains at year end or when the advisory agreement ends.",
+      "redFlagsInLpa": [
+        "Gains are not netted against all realized losses and unrealized write-downs.",
+        "The fee can be paid early on unrealized gains accrued.",
+        "Waivers that lower the rate have an end date."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (capital)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Morgan Stanley Direct Lending Fund prospectus supplement (2025)](https://www.sec.gov/Archives/edgar/data/1782524/000119312525067079/d942387d424b2.htm): states the second incentive fee is based on net capital gains, at 17.5%.",
+        "[Business development company prospectus supplement, SEC CIK 1513363 (2024)](https://www.sec.gov/Archives/edgar/data/1513363/000119312524134854/d829730d424b2.htm): shows income and capital gains incentive fees charged separately."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "high-water-mark",
+      "title": "High-water mark and loss carryforward",
+      "topic": "Carried interest & promotes",
+      "lifecycleStage": "Investment period / ongoing",
+      "isSpecialCase": false,
+      "kind": "term",
+      "rangeStatus": "none",
+      "typicalRange": "No reliable range found.",
+      "feeBase": "Appreciation above the previous peak",
+      "fiveYearImpactOn100k": "No dollar figure is modeled. A high-water mark matters only after a loss.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Depends on the loss and recovery path"
+      },
+      "plainEnglishSummary": "It stops a manager charging a performance fee twice on the same ground after a loss.",
+      "howItWorks": "Losses are carried forward and must be recovered before new performance fees. In a fund of funds, replacing a losing manager can throw that credit away.",
+      "redFlagsInLpa": [
+        "No high-water mark at all.",
+        "The mark resets after a period or a restructuring.",
+        "Losing managers are replaced and their loss carryforward disappears."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (high)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Evanston hedge fund-of-funds prospectus, SEC CIK 1589390 (2022)](https://www.sec.gov/Archives/edgar/data/1589390/000089843222000484/n-2.htm): says replacing an unprofitable underlying fund eliminates its loss carryforward.",
+        "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm): describes an incentive allocation on total return with a hurdle and high-water mark."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "managed-futures-trading-costs",
+      "title": "Brokerage and trading costs",
+      "topic": "Fund expenses & pass-throughs",
+      "lifecycleStage": "Investment period / ongoing",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "example",
+      "typicalRange": "No reliable market range found. One managed futures fund shows separate brokerage commissions, plus administrative fees of 0.35% and 0.40% a year.",
+      "feeBase": "Trades and beginning-of-month net assets",
+      "fiveYearImpactOn100k": "Example: 0.35% plus 0.40% on a flat $100,000 is $750 a year, or $3,750 over five years. Trading commissions come on top.",
+      "cardFigure": {
+        "value": "$3,750",
+        "basis": "0.75% a year of admin fees for five years, before commissions"
+      },
+      "plainEnglishSummary": "Trading itself costs money, and funds pass those costs to investors.",
+      "howItWorks": "Commissions depend on how often the manager trades, so they do not show up as a fixed rate.",
+      "redFlagsInLpa": [
+        "Commissions go to an affiliate of the sponsor.",
+        "No estimate of yearly trading costs as a percentage.",
+        "Administrative fees are stacked at both the fund and trading-company level."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (managed)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[LV Futures Fund Form 10-K (2011)](https://www.sec.gov/Archives/edgar/data/1428043/000119312512142433/d325106d10k.htm): requires trading companies to pay brokerage commissions, and discloses 0.35% and 0.40% annual expense fees."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "subscription-line-costs",
+      "title": "Subscription line fees and interest",
+      "topic": "Borrowing costs",
+      "lifecycleStage": "Investment period",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "none",
+      "typicalRange": "No reliable range found.",
+      "feeBase": "Fund borrowing against investor commitments",
+      "fiveYearImpactOn100k": "No reliable range was found. Cost is the amount drawn times the lender rate, plus facility fees. Early borrowing can also raise the reported IRR.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Interest and fees on the amount drawn"
+      },
+      "plainEnglishSummary": "The fund borrows before calling your money, and you pay the interest.",
+      "howItWorks": "Arrangement fees, upkeep fees and interest are fund expenses. A later clock start can flatter IRR, so the ILPA model runs the preferred return from the date the line was drawn.",
+      "redFlagsInLpa": [
+        "Preferred return starts at your capital call, not when the line was drawn.",
+        "No limit on size or days outstanding.",
+        "IRR is reported only with the line, never without."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (subscription)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): lists subscription facility fees and interest as separate partnership expenses.",
+        "[ILPA Model LPA, whole-of-fund waterfall (2020)](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-Limited-Partnership-Agreement-Whole-of-Fund-Waterfall-July-2020.pdf): treats credit facility interest and fees as fund expenses and notes when the preferred return should start."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "nav-loan-costs",
+      "title": "NAV loan fees and interest",
+      "topic": "Borrowing costs",
+      "lifecycleStage": "Investment period / extension years",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "none",
+      "typicalRange": "No reliable range found.",
+      "feeBase": "Borrowing against portfolio net asset value",
+      "fiveYearImpactOn100k": "No reliable range was found. Ask for the rate, every fee and the returns with and without the loan.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Interest, upfront, drawn and undrawn fees"
+      },
+      "plainEnglishSummary": "Later in a fund life the manager can borrow against what the fund owns, and investors carry the cost.",
+      "howItWorks": "Loan money is sometimes paid out as early distributions that can be called back, leaving investors paying interest on their own cash.",
+      "redFlagsInLpa": [
+        "The agreement is silent on NAV borrowing.",
+        "No investor committee consent is needed.",
+        "Distributions funded by the loan are recallable."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (nav)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA NAV facility guidance, part 2 (2024)](https://ilpa.org/wp-content/uploads/2024/11/Part-II-Nav-Based-Facilities-Guidance.pdf): flags significant interest and other costs, including interest on recallable distributions.",
+        "[ILPA NAV facility guidance, part 4 (2024)](https://ilpa.org/wp-content/uploads/2024/11/Part-IV-Nav-Based-Facilities-Guidance.pdf): proposes disclosure of upfront, drawn and undrawn fees and returns with and without the facility."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "portfolio-company-director-fees",
+      "title": "Board and director fees",
+      "topic": "Portfolio company fees",
+      "lifecycleStage": "Investment period",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "none",
+      "typicalRange": "No reliable range found.",
+      "feeBase": "Portfolio company cash",
+      "fiveYearImpactOn100k": "No reliable range was found. What matters is how much of each fee is credited back to the fund.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Set company by company"
+      },
+      "plainEnglishSummary": "The manager can be paid by the companies your fund owns for sitting on their boards.",
+      "howItWorks": "The company pays, which lowers its value. ILPA reporting shows the fee and the offset against your management fee on separate lines.",
+      "redFlagsInLpa": [
+        "Director fees are not on the offset list.",
+        "Offsets are recognized but not yet applied.",
+        "Fees to individual partners are kept outside the offset."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (portfolio)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): lists directors fees as a portfolio company fee with its own offset line."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "consulting-operating-partner-fees",
+      "title": "Consulting and operating partner fees",
+      "topic": "Portfolio company fees",
+      "lifecycleStage": "Investment period / operations",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "none",
+      "typicalRange": "No reliable range found.",
+      "feeBase": "Portfolio company cash or fund expense",
+      "fiveYearImpactOn100k": "No reliable range was found.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Set engagement by engagement"
+      },
+      "plainEnglishSummary": "Advisers and operating partners can bill your fund or its companies, outside the management fee.",
+      "howItWorks": "SEC examiners found investors were not told enough about who these people were and how they were paid.",
+      "redFlagsInLpa": [
+        "People presented as part of the team are billed separately.",
+        "These fees are not offset against the management fee.",
+        "No yearly total is reported."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (consulting)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): lists advisory and consulting fees paid by portfolio companies, with an offset line.",
+        "[SEC Private Fund Risk Alert (2020)](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf): reports inadequate disclosure of operating partner roles and pay."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "accelerated-monitoring-fees",
+      "title": "Accelerated monitoring fees",
+      "topic": "Portfolio company fees",
+      "lifecycleStage": "Distribution / exit",
+      "isSpecialCase": true,
+      "kind": "trap",
+      "rangeStatus": "none",
+      "typicalRange": "No reliable range found.",
+      "feeBase": "Remaining years of a monitoring agreement",
+      "fiveYearImpactOn100k": "No reliable range was found. The charge is the future years of monitoring fees collected at once on sale.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Depends on years left on the agreement"
+      },
+      "plainEnglishSummary": "When a company is sold, the manager collects years of monitoring fees it will never work.",
+      "howItWorks": "A long monitoring agreement pays out its remaining term at exit, reducing sale proceeds.",
+      "redFlagsInLpa": [
+        "Monitoring agreements run long or renew automatically.",
+        "Acceleration on sale or IPO is allowed.",
+        "Accelerated amounts are not fully offset."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (accelerated)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[SEC Private Fund Risk Alert (2020)](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf): reports managers accelerating monitoring fees on a sale without adequate disclosure.",
+        "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): lists monitoring fees and their offset."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "transaction-origination-arrangement-fees",
+      "title": "Origination, arrangement and capital markets fees",
+      "topic": "Portfolio company fees",
+      "lifecycleStage": "Investment period / refinance",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "none",
+      "typicalRange": "No reliable range found.",
+      "feeBase": "Deal or financing size",
+      "fiveYearImpactOn100k": "No reliable range was found.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Set deal by deal"
+      },
+      "plainEnglishSummary": "An affiliate can be paid for arranging the deal or the debt, on top of the deal fee.",
+      "howItWorks": "Each has its own name, so an offset clause that lists only transaction and monitoring fees can miss them.",
+      "redFlagsInLpa": [
+        "The offset clause does not name each of these fees.",
+        "An affiliated broker-dealer arranges the financing.",
+        "Fees recur at each refinance."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (transaction)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): lists origination, arrangement and capital markets fees separately, each with an offset."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "broken-deal-costs",
+      "title": "Broken-deal costs",
+      "topic": "Fund expenses & pass-throughs",
+      "lifecycleStage": "Investment period",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "none",
+      "typicalRange": "No reliable range found.",
+      "feeBase": "Fund expenses for deals that never close",
+      "fiveYearImpactOn100k": "No reliable range was found.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Depends on deals pursued"
+      },
+      "plainEnglishSummary": "When a deal falls through, the research and legal bills can still land on the fund.",
+      "howItWorks": "The question is whether co-investors who would have shared the deal also share the dead cost.",
+      "redFlagsInLpa": [
+        "Only the main fund pays; co-investors pay nothing.",
+        "No cap or yearly reporting.",
+        "Break-up fees received are kept by the manager."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (broken)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): lists broken deals as a partnership expense and broken deal fees with an offset.",
+        "[SEC Private Fund Risk Alert (2020)](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf): reports expense allocation inconsistent with what investors were told."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "third-party-fund-expenses",
+      "title": "Audit, legal, administration, custody and other fund bills",
+      "topic": "Fund expenses & pass-throughs",
+      "lifecycleStage": "Investment period / ongoing",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "example",
+      "typicalRange": "No reliable market range found. One infrastructure fund caps operating expenses at about 2% a year for its share classes, with exclusions.",
+      "feeBase": "Fund expenses",
+      "fiveYearImpactOn100k": "No single figure is modeled. If expenses ran at a 2% cap on $100,000, that would be $2,000 a year; the cap is one fund, not a typical cost.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Billed at cost unless capped"
+      },
+      "plainEnglishSummary": "Outside firms that audit, administer and advise the fund are paid by the fund.",
+      "howItWorks": "ILPA breaks these into lines: administration, valuation, technology, legal, audit, tax, bank fees, custody, due diligence, travel and insurance.",
+      "redFlagsInLpa": [
+        "One blended expense line with no breakdown.",
+        "No cap, or a cap with wide exclusions.",
+        "Manager overhead is billed as a fund expense."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (third)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): itemizes third-party partnership expenses.",
+        "[Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): discloses operating expense caps of 1.90% to 2.15% that exclude interest, taxes and underlying fund fees."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "late-closer-interest",
+      "title": "Late-closer interest and equalization",
+      "topic": "Late entry, exit & default",
+      "lifecycleStage": "Before signing / initial capital call",
+      "isSpecialCase": false,
+      "kind": "term",
+      "rangeStatus": "range",
+      "typicalRange": "Template position: interest of 8% a year on the catch-up amount. The figure is bracketed, meaning it is left to negotiation.",
+      "feeBase": "Capital you would already have paid",
+      "fiveYearImpactOn100k": "Example: if $50,000 of your commitment had been called one year earlier, 8% interest is $4,000, plus the $50,000 itself.",
+      "cardFigure": {
+        "value": "$4,000",
+        "basis": "8% for one year on $50K"
+      },
+      "plainEnglishSummary": "Join after the first close and you pay your share of earlier calls, plus interest.",
+      "howItWorks": "The interest compensates earlier investors for funding first. The management fee portion is excluded from the interest base in the ILPA model.",
+      "redFlagsInLpa": [
+        "Interest is paid to the manager instead of earlier investors.",
+        "Management fees are back-charged with interest.",
+        "The rate is well above the preferred return."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (late)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Model LPA, whole-of-fund waterfall (2020)](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-Limited-Partnership-Agreement-Whole-of-Fund-Waterfall-July-2020.pdf): provides an equalization payment plus interest at a bracketed 8% a year."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "default-penalties",
+      "title": "Default penalties and forfeiture",
+      "topic": "Late entry, exit & default",
+      "lifecycleStage": "Investment period",
+      "isSpecialCase": false,
+      "kind": "term",
+      "rangeStatus": "range",
+      "typicalRange": "Template position, all bracketed for negotiation: 10% late interest, forced sale at 50% of the lower of contributions or value, and forfeiture of up to 100%.",
+      "feeBase": "Your whole interest in the fund",
+      "fiveYearImpactOn100k": "No single figure is modeled. The most severe remedy takes the whole interest, including money already paid in.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Can reach your entire interest"
+      },
+      "plainEnglishSummary": "Miss a capital call and you can lose far more than the missed payment.",
+      "howItWorks": "Remedies escalate from interest, to a discounted forced sale, to forfeiture.",
+      "redFlagsInLpa": [
+        "No cure period after notice.",
+        "Forfeiture applies to a first missed call.",
+        "Other investors can be called to cover you with no limit."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (default)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[ILPA Model LPA, whole-of-fund waterfall (2020)](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-Limited-Partnership-Agreement-Whole-of-Fund-Waterfall-July-2020.pdf): sets out late interest, discounted purchase and forfeiture remedies."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "early-repurchase-fees",
+      "title": "Early redemption and repurchase fees",
+      "topic": "Late entry, exit & default",
+      "lifecycleStage": "Redemption / exit",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "example",
+      "typicalRange": "No reliable market range found. Documented examples: 2% and 3% on shares redeemed within one year.",
+      "feeBase": "Value of shares redeemed early",
+      "fiveYearImpactOn100k": "Example: 2% of $100,000 redeemed inside one year is $2,000.",
+      "cardFigure": {
+        "value": "$2,000",
+        "basis": "2% on $100K redeemed in year one"
+      },
+      "plainEnglishSummary": "Evergreen and interval funds can charge you for leaving early.",
+      "howItWorks": "The fee is usually kept by the fund. It applies on top of any limit on how much can be redeemed.",
+      "redFlagsInLpa": [
+        "The holding period restarts on reinvested distributions.",
+        "The manager can waive it for some investors only.",
+        "Redemptions can be limited or suspended as well as charged."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (early)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): charges 2% on shares repurchased within one year.",
+        "[Evanston hedge fund-of-funds prospectus, SEC CIK 1589390 (2022)](https://www.sec.gov/Archives/edgar/data/1589390/000089843222000484/n-2.htm): charges 3% on repurchases less than one year after purchase.",
+        "[REIT prospectus, redemption terms, SEC CIK 1327978 (2019)](https://www.sec.gov/Archives/edgar/data/1327978/000132797819000093/dpfbaserewrite090519.htm#redemption): reduces the redemption price for early redemption."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "construction-development-fees",
+      "title": "Construction and development fees",
+      "topic": "Real asset charges",
+      "lifecycleStage": "Investment period",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "none",
+      "typicalRange": "No reliable range found.",
+      "feeBase": "Construction or development cost",
+      "fiveYearImpactOn100k": "No reliable range was found. One opportunity zone fund reported $33.0 million of development fees and related costs for 2023, which is not a rate.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Depends on the building budget"
+      },
+      "plainEnglishSummary": "A sponsor or affiliate can be paid to build or renovate what the fund owns.",
+      "howItWorks": "The cost is capitalized into the property, so it does not show up as a fee on your statement.",
+      "redFlagsInLpa": [
+        "Affiliate is hired with no competing bid.",
+        "No rate or cap is stated.",
+        "Fees are earned even if the project runs late or over budget."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (construction)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[CIM Opportunity Zone Fund Form 10 amendment (2024)](https://www.sec.gov/Archives/edgar/data/1765107/000162828024017008/cimopportunityzonefundlpfo.htm): reports total development fees and development-related costs capitalized into investments."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "property-management-oversight-fees",
+      "title": "Property management and oversight fees",
+      "topic": "Real asset charges",
+      "lifecycleStage": "Investment period / operations",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "example",
+      "typicalRange": "No reliable market range found. Documented example: an oversight fee of 1% of property revenue.",
+      "feeBase": "Property revenue",
+      "fiveYearImpactOn100k": "Example: if your share of property revenue is $10,000 a year, 1% is $100 a year and $500 over five years. An oversight fee can sit on top of a property manager fee.",
+      "cardFigure": {
+        "value": "$500",
+        "basis": "1% of $10K a year of revenue, five years"
+      },
+      "plainEnglishSummary": "Running the building costs money, and an affiliate may collect a second fee for supervising.",
+      "howItWorks": "The charge comes out of property cash flow before distributions.",
+      "redFlagsInLpa": [
+        "Both a management fee and an oversight fee are charged.",
+        "The property manager is an affiliate.",
+        "The contract cannot be ended if performance is poor."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (property)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): charges an annual oversight fee equal to 1% of property revenue.",
+        "[Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): lists property management expenses as borne indirectly by shareholders."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "oil-gas-management-fee",
+      "title": "Oil and gas program management fee",
+      "topic": "Real asset charges",
+      "lifecycleStage": "Initial capital call",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "example",
+      "typicalRange": "No reliable market range found. Documented example: 15% of money raised, less all organization and offering costs.",
+      "feeBase": "Gross offering proceeds",
+      "fiveYearImpactOn100k": "Example: the fee is 15% less offering costs, so the two together take $15,000 of $100,000 before drilling.",
+      "cardFigure": {
+        "value": "$15,000",
+        "basis": "Fee plus offering costs on $100K, one program"
+      },
+      "plainEnglishSummary": "Drilling programs can take a large sponsor fee up front.",
+      "howItWorks": "The structure nets the sponsor fee against selling and offering costs, so the combined take is what matters.",
+      "redFlagsInLpa": [
+        "The combined upfront take is not shown.",
+        "More sponsor pay is built into drilling costs.",
+        "Further fees apply once wells produce."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (oil)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Oil and gas drilling program prospectus, SEC CIK 1529557 (2012)](https://www.sec.gov/Archives/edgar/data/1529557/000114420412038997/v318191_424b3.htm): sets the management fee at 15% of gross proceeds less all organization and offering costs."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "oil-gas-revenue-share",
+      "title": "Oil and gas sponsor revenue share",
+      "topic": "Real asset charges",
+      "lifecycleStage": "Investment period / distributions",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "example",
+      "typicalRange": "No reliable market range found. Documented example: the managing partner receives 10% of revenue beyond its own capital share.",
+      "feeBase": "Partnership revenues",
+      "fiveYearImpactOn100k": "Example: if your share of well revenue totals $60,000, a 10% extra share is $6,000. It applies to revenue, not profit.",
+      "cardFigure": {
+        "value": "$6,000",
+        "basis": "10% of $60K of revenue"
+      },
+      "plainEnglishSummary": "The sponsor takes a larger slice of production revenue than the money it put in.",
+      "howItWorks": "It is paid from revenue, so the sponsor earns it even if investors never get their money back.",
+      "redFlagsInLpa": [
+        "The share applies to revenue with no return of capital first.",
+        "No preferred return.",
+        "Royalties or overrides are also held by affiliates."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (oil)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Oil and gas drilling program prospectus, SEC CIK 1529557 (2012)](https://www.sec.gov/Archives/edgar/data/1529557/000114420412038997/v318191_424b3.htm): gives the managing general partner its capital percentage plus an additional 10% of revenues."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "oil-gas-operator-fees",
+      "title": "Well supervision and gas marketing fees",
+      "topic": "Real asset charges",
+      "lifecycleStage": "Investment period / operations",
+      "isSpecialCase": false,
+      "kind": "charge",
+      "rangeStatus": "none",
+      "typicalRange": "No reliable range found.",
+      "feeBase": "Producing wells and gas sold",
+      "fiveYearImpactOn100k": "No reliable range was found.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Charged while wells produce"
+      },
+      "plainEnglishSummary": "Operating and marketing fees can be charged once wells produce.",
+      "howItWorks": "A program can reserve the right to charge these even if it does not expect to at launch.",
+      "redFlagsInLpa": [
+        "Fees are permitted at \"competitive rates\" with no figure.",
+        "The operator is an affiliate.",
+        "No notice is required before a fee is switched on."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (oil)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[Oil and gas drilling program prospectus, SEC CIK 1529557 (2012)](https://www.sec.gov/Archives/edgar/data/1529557/000114420412038997/v318191_424b3.htm): permits a supervisory fee for operating wells and gas marketing fees."
+      ],
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "dst-master-lease",
+      "title": "DST master lease structure",
+      "topic": "Real asset charges",
+      "lifecycleStage": "Before signing / investment period",
+      "isSpecialCase": true,
+      "kind": "trap",
+      "rangeStatus": "none",
+      "typicalRange": "No reliable range found.",
+      "feeBase": "Rent spread between the master tenant and the property",
+      "fiveYearImpactOn100k": "No reliable range was found. The cost is any property income above the fixed lease payment that stays with the sponsor affiliate.",
+      "cardFigure": {
+        "value": "Varies",
+        "basis": "Depends on the lease terms"
+      },
+      "plainEnglishSummary": "In many DST 1031 deals the trust leases the property to a sponsor affiliate, who keeps what the lease does not pass through.",
+      "howItWorks": "A prospectus can also give the sponsor side an option to buy your interest later at fair market value in exchange for partnership units.",
+      "redFlagsInLpa": [
+        "The master tenant is a sponsor affiliate.",
+        "Upside above base rent mostly stays with the tenant.",
+        "The sponsor holds a purchase option you cannot refuse."
+      ],
+      "executionSteps": {
+        "Done by: You": "Read the fee base, timing, cap, offset, and defined terms in the LPA/PPM; record the exact section and compare the stated terms with this entry. (dst)",
+        "Done by: Your Agent": "Extract every rate, base, tier, exception, offset, valuation rule, and clawback sentence from the LPA/PPM, then return a side-by-side comparison with this record and flag missing definitions.",
+        "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
+      },
+      "sourceNotes": [
+        "[REIT prospectus with a DST 1031 program, SEC CIK 1327978 (2019)](https://www.sec.gov/Archives/edgar/data/1327978/000132797819000093/dpfbaserewrite090519.htm): describes DST properties leased back by a sponsor subsidiary for up to 29 years, with a purchase option."
+      ],
+      "lastVerified": "2026-12-13"
     }
   ],
   "lifecycleTriggers": [

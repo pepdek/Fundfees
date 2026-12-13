@@ -5,6 +5,8 @@
 **Topic:** Transaction & financing fees  
 **Lifecycle stage:** Investment period / refinance  
 **Fee base:** Transaction value, debt amount, portfolio-company revenue, or fixed cost  
+**Type:** charge  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** KKR discloses monitoring and transaction fees and says 80%–100% of allocable amounts are typically shared with fund investors; a universal financing-fee rate was not verified.
 
 ## Plain-English summary

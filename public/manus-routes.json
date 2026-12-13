@@ -3,6 +3,7 @@
     {"path":"/","title":"CompareFundFees.com"},
     {"path":"/all","title":"All fees"},
     {"path":"/a-to-z","title":"A to Z"},
+    {"path":"/grid","title":"Fees by vehicle"},
     {"path":"/decode","title":"Decode a PPM"},
     {"path":"/agent","title":"For your agent"},
     {"path":"/my-deal","title":"My deal sheet"},

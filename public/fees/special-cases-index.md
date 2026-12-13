@@ -5,6 +5,8 @@
 **Topic:** Special cases  
 **Lifecycle stage:** Before signing through liquidation  
 **Fee base:** Varies by clause and vehicle  
+**Type:** index  
+**Range evidence:** No reliable range found  
 **Typical range or documented example:** No universal range. Each case below identifies documented evidence or explicitly labels the impact as a model.
 
 ## Plain-English summary

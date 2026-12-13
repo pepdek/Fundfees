@@ -5,6 +5,8 @@
 **Topic:** GP catch-up mechanics  
 **Lifecycle stage:** After preferred return  
 **Fee base:** Post-hurdle distributions  
+**Type:** trap  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** Public filings and model terms show 100% catch-up examples; no universal catch-up percentage was verified.
 
 ## Plain-English summary

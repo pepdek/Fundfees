@@ -5,6 +5,8 @@
 **Topic:** Property & construction fees  
 **Lifecycle stage:** Investment period / operations  
 **Fee base:** EGI, project cost, rent, or fixed fee  
+**Type:** charge  
+**Range evidence:** No reliable range found  
 **Typical range or documented example:** The reviewed primary sources document affiliate-compensation and operating-partner disclosure concerns but do not establish a universal property-management or construction-fee range.
 
 ## Plain-English summary
@@ -36,5 +38,7 @@ No universal dollar impact. If a document states 1% of $100,000 of annual EGI, t
 ## Source notes
 
 - [SEC Private Fund Risk Alert](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf), 2020; examination observations.
+- [Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): charges a 1% property oversight fee.
+- [CIM Opportunity Zone Fund Form 10 amendment (2024)](https://www.sec.gov/Archives/edgar/data/1765107/000162828024017008/cimopportunityzonefundlpfo.htm): reports development fees.
 
 [Back to all fees](/all)

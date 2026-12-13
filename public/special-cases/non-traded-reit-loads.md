@@ -5,7 +5,9 @@
 **Topic:** Fund expenses & pass-throughs  
 **Lifecycle stage:** Initial capital call  
 **Fee base:** Transaction price, NAV, or gross offering proceeds  
-**Typical range or documented example:** SEC investor-bulletin benchmark quoted in a filed offering says non-traded REITs typically charge 10%–15% upfront costs; FS Credit REIT disclosed up to 3% selling commission plus 0.5% dealer-manager fee.
+**Type:** charge  
+**Range evidence:** Regulatory limit  
+**Typical range or documented example:** FINRA limits for public non-traded REITs and similar programs: underwriting compensation at most 10%, and total organization and offering expenses at most 15%, of money raised. SEC investor-bulletin benchmark quoted in a filed offering says non-traded REITs typically charge 10%–15% upfront costs; FS Credit REIT disclosed up to 3% selling commission plus 0.5% dealer-manager fee.
 
 ## Plain-English summary
 
@@ -38,5 +40,6 @@ Modeled 10% upfront load on $100,000 is $10,000 before investment. A disclosed 3
 - [Concreit Reg A offering circular](https://www.sec.gov/Archives/edgar/data/1781324/000173112221000300/e2481_partiiandiii.htm), 2021; quotes SEC bulletin.
 - [FS Credit Real Estate Income Trust prospectus](https://www.sec.gov/Archives/edgar/data/1690536/000119312518253066/d609464d424b3.htm), 2018; issuer-specific terms.
 - [Belpointe REIT offering circular](https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm), 2019; issuer-specific terms.
+- [FINRA Regulatory Notice 08-35](https://www.finra.org/rules-guidance/notices/08-35): limits underwriting compensation to 10% and total organization and offering expenses to 15% of gross proceeds.
 
 [Back to special cases](/topics/special-cases)

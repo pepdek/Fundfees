@@ -5,6 +5,8 @@
 **Topic:** Disposition & exit fees  
 **Lifecycle stage:** Refinance / liquidation  
 **Fee base:** Sale price, liquidation proceeds, or transaction value  
+**Type:** charge  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** Cardone disclosed a 1% disposition fee on sale price; no market-wide median was verified.
 
 ## Plain-English summary
@@ -37,5 +39,6 @@ Modeled sale-price case: if the $100,000 equity sits in a $250,000 asset and a 1
 
 - [Cardone Equity Fund IX Form 1-A](https://www.sec.gov/Archives/edgar/data/1801195/000147793220001372/cardone_1a.htm), 2020; issuer-specific terms.
 - [Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice.
+- [Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): lists disposition expenses of its real asset subsidiaries.
 
 [Back to all fees](/all)

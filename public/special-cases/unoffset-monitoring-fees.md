@@ -5,6 +5,8 @@
 **Topic:** Fee offsets & rebates  
 **Lifecycle stage:** Investment period / exit  
 **Fee base:** Portfolio-company fee income or management fee  
+**Type:** charge  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** KKR reports 80%–100% sharing of allocable monitoring and transaction fees; ILPA prefers 100% offsets; SEC staff has observed failures to apply offsets and monitoring-fee acceleration.
 
 ## Plain-English summary

@@ -5,6 +5,8 @@
 **Topic:** Fee bases & leverage multipliers  
 **Lifecycle stage:** Before signing / investment period  
 **Fee base:** Equity, committed capital, invested capital, NAV, GAV, or purchase price  
+**Type:** term  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** KKR documents several bases; SEC filings show total investment value and purchase-cost bases. No universal GAV definition exists.
 
 ## Plain-English summary

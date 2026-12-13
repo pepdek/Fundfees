@@ -38,6 +38,34 @@ Educational buyer-side reference for private fund fees, carried interest, waterf
 | [Uncapped organizational and offering pass-throughs](/special-cases/uncapped-oo-expenses) | Fund expenses & pass-throughs | Gross offering proceeds, commitments, or actual cost | Special case | 2026-12-11 |
 | [Monitoring and transaction fees without full offset](/special-cases/unoffset-monitoring-fees) | Fee offsets & rebates | Portfolio-company fee income or management fee | Special case | 2026-12-11 |
 | [In-house K-1 and fund-accounting bill-backs](/special-cases/in-house-admin-billbacks) | Fund expenses & pass-throughs | Per-investor charge, fund expense, or NAV | Special case | 2026-12-11 |
+| [Placement agent fees](/fees/placement-agent-fees) | Raising the money | Capital raised by the placement agent | Core clause | 2026-12-13 |
+| [Selling commissions](/fees/selling-commissions) | Raising the money | Gross offering proceeds | Core clause | 2026-12-13 |
+| [Dealer-manager fees](/fees/dealer-manager-fees) | Raising the money | Gross offering proceeds | Core clause | 2026-12-13 |
+| [Distribution and servicing fees](/fees/distribution-servicing-fees) | Raising the money | NAV | Core clause | 2026-12-13 |
+| [SPV setup and state filing fees](/fees/spv-setup-fees) | Raising the money | Fixed cost per vehicle, shared by its investors | Core clause | 2026-12-13 |
+| [Search fund step-up on search capital](/fees/search-capital-step-up) | Raising the money | Search capital invested | Core clause | 2026-12-13 |
+| [Search fund searcher equity](/fees/searcher-equity) | Carried interest & promotes | Equity appreciation | Core clause | 2026-12-13 |
+| [Private credit incentive fee on income](/fees/private-credit-income-incentive-fee) | Carried interest & promotes | Net investment income before the incentive fee | Core clause | 2026-12-13 |
+| [Capital gains incentive fee](/fees/capital-gains-incentive-fee) | Carried interest & promotes | Realized net capital gains | Core clause | 2026-12-13 |
+| [High-water mark and loss carryforward](/fees/high-water-mark) | Carried interest & promotes | Appreciation above the previous peak | Core clause | 2026-12-13 |
+| [Brokerage and trading costs](/fees/managed-futures-trading-costs) | Fund expenses & pass-throughs | Trades and beginning-of-month net assets | Core clause | 2026-12-13 |
+| [Subscription line fees and interest](/fees/subscription-line-costs) | Borrowing costs | Fund borrowing against investor commitments | Core clause | 2026-12-13 |
+| [NAV loan fees and interest](/fees/nav-loan-costs) | Borrowing costs | Borrowing against portfolio net asset value | Core clause | 2026-12-13 |
+| [Board and director fees](/fees/portfolio-company-director-fees) | Portfolio company fees | Portfolio company cash | Core clause | 2026-12-13 |
+| [Consulting and operating partner fees](/fees/consulting-operating-partner-fees) | Portfolio company fees | Portfolio company cash or fund expense | Core clause | 2026-12-13 |
+| [Accelerated monitoring fees](/special-cases/accelerated-monitoring-fees) | Portfolio company fees | Remaining years of a monitoring agreement | Special case | 2026-12-13 |
+| [Origination, arrangement and capital markets fees](/fees/transaction-origination-arrangement-fees) | Portfolio company fees | Deal or financing size | Core clause | 2026-12-13 |
+| [Broken-deal costs](/fees/broken-deal-costs) | Fund expenses & pass-throughs | Fund expenses for deals that never close | Core clause | 2026-12-13 |
+| [Audit, legal, administration, custody and other fund bills](/fees/third-party-fund-expenses) | Fund expenses & pass-throughs | Fund expenses | Core clause | 2026-12-13 |
+| [Late-closer interest and equalization](/fees/late-closer-interest) | Late entry, exit & default | Capital you would already have paid | Core clause | 2026-12-13 |
+| [Default penalties and forfeiture](/fees/default-penalties) | Late entry, exit & default | Your whole interest in the fund | Core clause | 2026-12-13 |
+| [Early redemption and repurchase fees](/fees/early-repurchase-fees) | Late entry, exit & default | Value of shares redeemed early | Core clause | 2026-12-13 |
+| [Construction and development fees](/fees/construction-development-fees) | Real asset charges | Construction or development cost | Core clause | 2026-12-13 |
+| [Property management and oversight fees](/fees/property-management-oversight-fees) | Real asset charges | Property revenue | Core clause | 2026-12-13 |
+| [Oil and gas program management fee](/fees/oil-gas-management-fee) | Real asset charges | Gross offering proceeds | Core clause | 2026-12-13 |
+| [Oil and gas sponsor revenue share](/fees/oil-gas-revenue-share) | Real asset charges | Partnership revenues | Core clause | 2026-12-13 |
+| [Well supervision and gas marketing fees](/fees/oil-gas-operator-fees) | Real asset charges | Producing wells and gas sold | Core clause | 2026-12-13 |
+| [DST master lease structure](/special-cases/dst-master-lease) | Real asset charges | Rent spread between the master tenant and the property | Special case | 2026-12-13 |
 
 ## Lifecycle triggers
 

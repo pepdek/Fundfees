@@ -5,6 +5,8 @@
 **Topic:** Side letters & MFN rights  
 **Lifecycle stage:** Extension / continuation transaction  
 **Fee base:** Invested capital, purchase price, or new vehicle NAV  
+**Type:** trap  
+**Range evidence:** Published range or convention  
 **Typical range or documented example:** Skadden reports continuation fees are often about 1% based on invested capital and flags the sponsor-on-both-sides conflict; terms vary by transaction.
 
 ## Plain-English summary

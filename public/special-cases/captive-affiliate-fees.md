@@ -5,6 +5,8 @@
 **Topic:** Property & construction fees  
 **Lifecycle stage:** Investment period / operations  
 **Fee base:** EGI, construction cost, debt, transaction value, or fixed fee  
+**Type:** charge  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** SEC staff observed inadequate disclosure of operating-partner roles and compensation and unsupported claims that affiliate terms were no less favorable.
 
 ## Plain-English summary

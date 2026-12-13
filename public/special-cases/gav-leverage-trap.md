@@ -5,6 +5,8 @@
 **Topic:** Fee bases & leverage multipliers  
 **Lifecycle stage:** Investment period  
 **Fee base:** GAV or total investment value  
+**Type:** trap  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** Documented GAV/total-investment-value bases exist; no universal 1.5% GAV benchmark was verified.
 
 ## Plain-English summary

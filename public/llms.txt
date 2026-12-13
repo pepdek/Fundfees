@@ -7,6 +7,7 @@ Last verified: 2026-12-11.
 ## Canonical data
 - [All fee and clause data](/fees.json)
 - [All fee and clause data as Markdown](/fees.md)
+- [Fee by vehicle grid](/grid.md)
 - [Research sources and assumptions](/data/research-sources.md)
 - [PPM/LPA audit route](/agent)
 - [Interactive calculator](/decode)
@@ -34,6 +35,32 @@ Last verified: 2026-12-11.
 - [Fee offsets and rebates](/fees/fee-offsets-rebates.md): ILPA says offsets are commonly 60%–100% and prefers 100%; KKR reports 80%–100% sharing for allocable monitoring and transaction fees.
 - [Side letters and MFN rights](/fees/side-letters-mfn.md): The reviewed sources establish the importance of documenting offsets, waivers, and rebates but do not establish a universal side-letter discount.
 - [Special cases](/fees/special-cases-index.md): No universal range. Each case below identifies documented evidence or explicitly labels the impact as a model.
+- [Placement agent fees](/fees/placement-agent-fees.md): No reliable range found.
+- [Selling commissions](/fees/selling-commissions.md): Regulatory limit for public non-traded REITs and direct participation programs: all underwriting compensation together may not exceed 10% of money raised. Documented examples: up to 7% (oil and gas program) and up to 3% (hedge fund-of-funds).
+- [Dealer-manager fees](/fees/dealer-manager-fees.md): Counts inside the 10% FINRA limit on underwriting compensation for public programs. Documented example: 3% of money raised.
+- [Distribution and servicing fees](/fees/distribution-servicing-fees.md): No reliable market range found. Documented examples: up to 0.25% and 0.75% a year of net assets.
+- [SPV setup and state filing fees](/fees/spv-setup-fees.md): No reliable market range found. One platform lists $8,000 setup plus a $2,000 state filing fee per vehicle.
+- [Search fund step-up on search capital](/fees/search-capital-step-up.md): Documented convention: search money is typically credited at 150% of the amount invested.
+- [Search fund searcher equity](/fees/searcher-equity.md): Documented convention: typically 20% to 30% ownership, earned in thirds, the last third tied to investor return targets of typically 30% to 35%.
+- [Private credit incentive fee on income](/fees/private-credit-income-incentive-fee.md): No reliable market range found. Documented examples: 17.5% and 20% of income, with a hurdle and catch-up.
+- [Capital gains incentive fee](/fees/capital-gains-incentive-fee.md): No reliable market range found. Documented example: 17.5% of net capital gains, set each calendar year.
+- [High-water mark and loss carryforward](/fees/high-water-mark.md): No reliable range found.
+- [Brokerage and trading costs](/fees/managed-futures-trading-costs.md): No reliable market range found. One managed futures fund shows separate brokerage commissions, plus administrative fees of 0.35% and 0.40% a year.
+- [Subscription line fees and interest](/fees/subscription-line-costs.md): No reliable range found.
+- [NAV loan fees and interest](/fees/nav-loan-costs.md): No reliable range found.
+- [Board and director fees](/fees/portfolio-company-director-fees.md): No reliable range found.
+- [Consulting and operating partner fees](/fees/consulting-operating-partner-fees.md): No reliable range found.
+- [Origination, arrangement and capital markets fees](/fees/transaction-origination-arrangement-fees.md): No reliable range found.
+- [Broken-deal costs](/fees/broken-deal-costs.md): No reliable range found.
+- [Audit, legal, administration, custody and other fund bills](/fees/third-party-fund-expenses.md): No reliable market range found. One infrastructure fund caps operating expenses at about 2% a year for its share classes, with exclusions.
+- [Late-closer interest and equalization](/fees/late-closer-interest.md): Template position: interest of 8% a year on the catch-up amount. The figure is bracketed, meaning it is left to negotiation.
+- [Default penalties and forfeiture](/fees/default-penalties.md): Template position, all bracketed for negotiation: 10% late interest, forced sale at 50% of the lower of contributions or value, and forfeiture of up to 100%.
+- [Early redemption and repurchase fees](/fees/early-repurchase-fees.md): No reliable market range found. Documented examples: 2% and 3% on shares redeemed within one year.
+- [Construction and development fees](/fees/construction-development-fees.md): No reliable range found.
+- [Property management and oversight fees](/fees/property-management-oversight-fees.md): No reliable market range found. Documented example: an oversight fee of 1% of property revenue.
+- [Oil and gas program management fee](/fees/oil-gas-management-fee.md): No reliable market range found. Documented example: 15% of money raised, less all organization and offering costs.
+- [Oil and gas sponsor revenue share](/fees/oil-gas-revenue-share.md): No reliable market range found. Documented example: the managing partner receives 10% of revenue beyond its own capital share.
+- [Well supervision and gas marketing fees](/fees/oil-gas-operator-fees.md): No reliable range found.
 
 ## Special cases
 - [Gross asset value leverage trap](/special-cases/gav-leverage-trap.md): Documented GAV/total-investment-value bases exist; no universal 1.5% GAV benchmark was verified.
@@ -45,15 +72,17 @@ Last verified: 2026-12-11.
 - [Net-of-tax clawback haircut](/special-cases/net-of-tax-clawback.md): ILPA model LPA language sets the clawback net of tax: the GP returns no more than the carry it received less taxes paid or owed on it. Actual definitions vary.
 - [Management fees on committed capital during slow deployment](/special-cases/committed-capital-drag.md): KKR reports 1%–2% of committed capital during the investment period and generally 0.75% of invested capital after it.
 - [Vertical integration and captive affiliate markups](/special-cases/captive-affiliate-fees.md): SEC staff observed inadequate disclosure of operating-partner roles and compensation and unsupported claims that affiliate terms were no less favorable.
-- [Non-traded REIT or Reg A upfront load stack](/special-cases/non-traded-reit-loads.md): SEC investor-bulletin benchmark quoted in a filed offering says non-traded REITs typically charge 10%–15% upfront costs; FS Credit REIT disclosed up to 3% selling commission plus 0.5% dealer-manager fee.
+- [Non-traded REIT or Reg A upfront load stack](/special-cases/non-traded-reit-loads.md): FINRA limits for public non-traded REITs and similar programs: underwriting compensation at most 10%, and total organization and offering expenses at most 15%, of money raised. SEC investor-bulletin benchmark quoted in a filed offering says non-traded REITs typically charge 10%–15% upfront costs; FS Credit REIT disclosed up to 3% selling commission plus 0.5% dealer-manager fee.
 - [Zombie fund extension fee harvesting](/special-cases/zombie-fund-extensions.md): No universal extension fee or rate was verified in the reviewed sources.
 - [Zero-pref platform fractional offerings](/special-cases/zero-pref-fractional-deals.md): Belpointe provides a no-load, no-acquisition/disposition-fee example but is not evidence that platform deals generally lack a pref.
 - [Refinance proceeds treated as profit](/special-cases/refi-proceeds-waterfall.md): ILPA says carry on recapitalizations should wait until the full amount of invested capital is realized on each recapitalized investment.
 - [Recycled capital fee compounding](/special-cases/recycled-capital-fees.md): ILPA model language addresses step-down and investment-cost definitions; no universal recycling-fee percentage was verified.
 - [Continuation fund or GP-led secondary rollover fees](/special-cases/continuation-fund-rollover.md): Skadden reports continuation fees are often about 1% based on invested capital and flags the sponsor-on-both-sides conflict; terms vary by transaction.
-- [Uncapped organizational and offering pass-throughs](/special-cases/uncapped-oo-expenses.md): Elevate.Money capped certain O&O reimbursement at 3% of gross offering proceeds; Concreit expected $300,000 and capped third-party O&O at $1.5 million.
+- [Uncapped organizational and offering pass-throughs](/special-cases/uncapped-oo-expenses.md): FINRA limit for public programs: total organization and offering expenses at most 15% of money raised. Elevate.Money capped certain O&O reimbursement at 3% of gross offering proceeds; Concreit expected $300,000 and capped third-party O&O at $1.5 million.
 - [Monitoring and transaction fees without full offset](/special-cases/unoffset-monitoring-fees.md): KKR reports 80%–100% sharing of allocable monitoring and transaction fees; ILPA prefers 100% offsets; SEC staff has observed failures to apply offsets and monitoring-fee acceleration.
 - [In-house K-1 and fund-accounting bill-backs](/special-cases/in-house-admin-billbacks.md): The reviewed SEC filings document administrator reimbursements and fee offsets but did not verify a universal K-1 bill-back amount.
+- [Accelerated monitoring fees](/special-cases/accelerated-monitoring-fees.md): No reliable range found.
+- [DST master lease structure](/special-cases/dst-master-lease.md): No reliable range found.
 
 ## Lifecycle triggers
 - [Before signing the LPA or subscription](/when/before-signing)

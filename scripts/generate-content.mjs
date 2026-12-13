@@ -14,6 +14,14 @@ fs.mkdirSync(path.join(out, 'topics'), { recursive: true })
 fs.mkdirSync(path.join(out, 'data'), { recursive: true })
 fs.copyFileSync(path.join(root, 'data/research-sources.md'), path.join(out, 'data/research-sources.md'))
 
+const registry = JSON.parse(fs.readFileSync(path.join(root, 'data/sources.json'), 'utf8'))
+const rangeNames = { range: 'Published range or convention', cap: 'Regulatory limit', example: 'Documented example only', none: 'No reliable range found' }
+const byUrl = new Map(registry.sources.map((source) => [source.url, source]))
+const vehiclesOf = (entry) => new Set(entry.sourceNotes.flatMap((note) => {
+  const source = byUrl.get(note.match(/\]\(([^)]+)\)/)?.[1])
+  if (!source) throw new Error(`Unregistered source in ${entry.slug}: ${note}`)
+  return source.vehicles
+}))
 const esc = (value) => String(value ?? '').replaceAll('|', '\\|')
 const label = (value) => String(value).replaceAll('-', ' ')
 const sourceList = (entry) => entry.sourceNotes.map((source) => `- ${source}`).join('\n')
@@ -25,6 +33,8 @@ const entryMd = (entry, routePrefix) => `# ${entry.title}
 **Topic:** ${entry.topic}  
 **Lifecycle stage:** ${entry.lifecycleStage}  
 **Fee base:** ${entry.feeBase}  
+**Type:** ${entry.kind}  
+**Range evidence:** ${rangeNames[entry.rangeStatus]}  
 **Typical range or documented example:** ${entry.typicalRange}
 
 ## Plain-English summary
@@ -78,6 +88,19 @@ for (const entry of data.entries) {
   const prefix = entry.isSpecialCase ? 'special-cases' : 'fees'
   fs.writeFileSync(path.join(out, prefix, `${entry.slug}.md`), entryMd(entry, prefix))
 }
+const listed = data.entries.filter((entry) => entry.kind !== 'index')
+fs.writeFileSync(path.join(out, 'grid.md'), `# Fees by vehicle
+
+X means a cited source from that kind of vehicle. Blank means not checked, not that the fee is absent. Information, not legal, tax, or investment advice.
+
+| Record | Type | ${registry.vehicles.map(([, name]) => name).join(' | ')} |
+|---|---|${registry.vehicles.map(() => '---').join('|')}|
+${listed.map((entry) => `| [${esc(entry.title)}](${entry.isSpecialCase ? '/special-cases' : '/fees'}/${entry.slug}.md) | ${entry.kind} | ${registry.vehicles.map(([id]) => vehiclesOf(entry).has(id) ? 'X' : ' ').join(' | ')} |`).join('\n')}
+
+## Known, but not sourced yet
+
+${registry.open.map(([name, why]) => `- **${name}.** ${why}`).join('\n')}
+`)
 const topicEntries = [...new Set(data.entries.map((entry) => entry.topic))]
 for (const topic of topicEntries) {
   const slug = topic.toLowerCase().replaceAll('&', 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
@@ -95,6 +118,7 @@ Last verified: ${verified}.
 ## Canonical data
 - [All fee and clause data](/fees.json)
 - [All fee and clause data as Markdown](/fees.md)
+- [Fee by vehicle grid](/grid.md)
 - [Research sources and assumptions](/data/research-sources.md)
 - [PPM/LPA audit route](/agent)
 - [Interactive calculator](/decode)

@@ -5,6 +5,8 @@
 **Topic:** Preferred returns & hurdles  
 **Lifecycle stage:** At refinance or recapitalization  
 **Fee base:** Refinance or recapitalization proceeds  
+**Type:** trap  
+**Range evidence:** Documented example only  
 **Typical range or documented example:** ILPA says carry on recapitalizations should wait until the full amount of invested capital is realized on each recapitalized investment.
 
 ## Plain-English summary

@@ -56,3 +56,7 @@ GAV, NAV, invested capital, acquisition cost, unreturned capital, total investme
 [16]: https://www.sec.gov/Archives/edgar/data/1749817/000101054919000027/belpointeofferingfinal2.htm "Belpointe REIT offering circular — 2019; issuer-specific terms"
 [17]: https://www.sec.gov/Archives/edgar/data/1438089/000139834414004079/fp0011254_40appa.htm "Partners Group co-investment application — 2014; co-investment allocation terms"
 [18]: https://www.sec.gov/files/dera_wp_pf-perf-fee-alloc-2501.pdf "SEC DERA Form PF study — 2025; aggregate industry statistic"
+
+## Fee by vehicle pass, 2026-12-13
+
+28 records were added from passages retrieved on this date. Every cited URL is registered in `data/sources.json`. Long filings were read only in part. The first 32 records keep their earlier citations and 2026-12-11 verification date. Three new records rest on a price list or an academic note rather than a filing, rule or template: SPV setup fees, search fund step-up and searcher equity.
