@@ -1,6 +1,6 @@
 # Well supervision and gas marketing fees
 
-> CompareFundFees educational playbook. Last verified: 2026-12-13. Figure check 2026-12-13: cited rates searched for in the source text. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-13. Figure check 2026-12-15: cited rates searched for in the source text. Not legal, tax, or investment advice.
 
 **Topic:** Real asset charges  
 **Lifecycle stage:** Investment period / operations  

@@ -55,7 +55,7 @@
       "kind": "charge",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -100,7 +100,7 @@
       "kind": "charge",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -134,7 +134,7 @@
         "[Dawson Private Markets Evergreen Fund N-2](https://www.sec.gov/Archives/edgar/data/2100319/000121390025122708/ea0269756-02_n2.htm), 2025; underlying-fund range.",
         "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
         "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.",
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; worked examples use 20% carry and assume no preferred return; the appendix compares deal-by-deal and European waterfalls and notes more clawback risk in deal-by-deal.",
         "[Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): says underlying infrastructure fund performance fees are typically 20% of profits.",
         "[Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): says underlying real asset fund performance fees may typically run 7.5% to 20% above a hurdle.",
         "[LV Futures Fund Form 10-K (2011)](https://www.sec.gov/Archives/edgar/data/1428043/000119312512142433/d325106d10k.htm): pays trading advisors 20% of new trading profits.",
@@ -144,10 +144,8 @@
       "kind": "charge",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "CalPERS distribution examples"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -180,17 +178,14 @@
         "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
         "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.",
         "[Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): says underlying performance fees apply above a minimum hurdle."
       ],
       "lastVerified": "2026-12-11",
       "kind": "term",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "CalPERS distribution examples"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -221,17 +216,14 @@
       "sourceNotes": [
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
         "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
-        "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+        "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms."
       ],
       "lastVerified": "2026-12-11",
       "kind": "term",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "CalPERS distribution examples"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -262,16 +254,14 @@
       "sourceNotes": [
         "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; worked examples use 20% carry and assume no preferred return; the appendix compares deal-by-deal and European waterfalls and notes more clawback risk in deal-by-deal."
       ],
       "lastVerified": "2026-12-11",
       "kind": "term",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "CalPERS distribution examples"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -308,7 +298,7 @@
       "kind": "charge",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -346,7 +336,7 @@
       "kind": "charge",
       "rangeStatus": "none",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -384,7 +374,7 @@
       "kind": "charge",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": [
           "Skadden continuation fund guide"
         ]
@@ -426,11 +416,8 @@
       "kind": "charge",
       "rangeStatus": "none",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting definitions",
-          "ILPA reporting template guidance"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -467,7 +454,7 @@
       "kind": "term",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -508,10 +495,8 @@
       "kind": "term",
       "rangeStatus": "range",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting definitions"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -548,10 +533,8 @@
       "kind": "term",
       "rangeStatus": "none",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting template guidance"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -587,10 +570,8 @@
       "kind": "index",
       "rangeStatus": "none",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting template guidance"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -627,7 +608,7 @@
       "kind": "trap",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -658,17 +639,15 @@
       },
       "sourceNotes": [
         "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.",
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; worked examples use 20% carry and assume no preferred return; the appendix compares deal-by-deal and European waterfalls and notes more clawback risk in deal-by-deal.",
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "CalPERS distribution examples"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -699,17 +678,14 @@
       "sourceNotes": [
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
         "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
-        "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+        "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms."
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "CalPERS distribution examples"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -746,7 +722,7 @@
       "kind": "trap",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -787,7 +763,7 @@
       "kind": "charge",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -825,7 +801,7 @@
       "kind": "charge",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -862,7 +838,7 @@
       "kind": "trap",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -899,7 +875,7 @@
       "kind": "trap",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -936,7 +912,7 @@
       "kind": "charge",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -975,7 +951,7 @@
       "kind": "charge",
       "rangeStatus": "cap",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1013,7 +989,7 @@
       "kind": "trap",
       "rangeStatus": "none",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": [
           "Skadden continuation fund guide"
         ]
@@ -1052,7 +1028,7 @@
       "kind": "trap",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1082,17 +1058,14 @@
         "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
       },
       "sourceNotes": [
-        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position."
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "CalPERS distribution examples"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -1128,7 +1101,7 @@
       "kind": "charge",
       "rangeStatus": "none",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1158,17 +1131,15 @@
         "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
       },
       "sourceNotes": [
-        "[Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice.",
-        "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance."
+        "[Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice."
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
       "rangeStatus": "range",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": [
-          "Skadden continuation fund guide",
-          "ILPA reporting template guidance"
+          "Skadden continuation fund guide"
         ]
       }
     },
@@ -1209,7 +1180,7 @@
       "kind": "charge",
       "rangeStatus": "cap",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1247,7 +1218,7 @@
       "kind": "charge",
       "rangeStatus": "example",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1284,10 +1255,8 @@
       "kind": "charge",
       "rangeStatus": "none",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting template guidance"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -1324,10 +1293,8 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting definitions"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -1364,7 +1331,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1402,7 +1369,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1440,7 +1407,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1476,7 +1443,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1512,7 +1479,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1548,7 +1515,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1585,7 +1552,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1622,7 +1589,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1659,7 +1626,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1695,7 +1662,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -1732,10 +1699,8 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting definitions"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -1771,10 +1736,8 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA NAV facility guidance"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -1809,10 +1772,8 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting definitions"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -1848,10 +1809,8 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting definitions"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -1887,10 +1846,8 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting definitions"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -1925,10 +1882,8 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting definitions"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -1964,10 +1919,8 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting definitions"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -2003,10 +1956,8 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
-        "notReread": [
-          "ILPA reporting definitions"
-        ]
+        "date": "2026-12-15",
+        "notReread": []
       }
     },
     {
@@ -2041,7 +1992,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -2077,7 +2028,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -2115,7 +2066,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -2151,7 +2102,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -2188,7 +2139,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -2224,7 +2175,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -2260,7 +2211,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -2296,7 +2247,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     },
@@ -2332,7 +2283,7 @@
       ],
       "lastVerified": "2026-12-13",
       "figureCheck": {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "notReread": []
       }
     }

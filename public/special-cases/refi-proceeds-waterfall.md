@@ -1,6 +1,6 @@
 # Refinance proceeds treated as profit
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-13: not re-read: CalPERS distribution examples. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-15: cited rates searched for in the source text. Not legal, tax, or investment advice.
 
 **Topic:** Preferred returns & hurdles  
 **Lifecycle stage:** At refinance or recapitalization  
@@ -38,6 +38,5 @@ No universal dollar impact. If $30,000 of refinance proceeds are distributed on 
 ## Source notes
 
 - [ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.
-- [CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.
 
 [Back to special cases](/topics/special-cases)

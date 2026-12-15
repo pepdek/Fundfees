@@ -1,6 +1,6 @@
 # Annual management fees
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-13: cited rates searched for in the source text. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-15: cited rates searched for in the source text. Not legal, tax, or investment advice.
 
 **Topic:** Annual management fees  
 **Lifecycle stage:** Investment period / step-down  

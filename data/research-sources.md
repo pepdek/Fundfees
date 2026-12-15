@@ -68,3 +68,9 @@ Stated rates were searched for in the text of the SEC filings, and read through 
 Not re-read: CalPERS distribution examples, Skadden continuation fund guide, ILPA reporting definitions, ILPA reporting template guidance, ILPA NAV facility guidance. The roughly 1% continuation fund fee rests on Skadden alone.
 
 Corrections: a CIM filing did not support the statement that fund-paid placement fees offset the management fee (removed); the Belpointe management interest is 5% of outstanding stock (reworded); ILPA Principles 3.0 says clawbacks should be gross of tax, which the net-of-tax record now states.
+
+### 2026-12-15 follow-up
+
+Read through a page-reading tool: CalPERS distribution examples, ILPA reporting definitions, ILPA reporting guidance, ILPA NAV facility guidance parts 2 and 4. The CalPERS examples assume no preferred return and show no catch-up, so the preferred-return, catch-up and refinance records no longer cite them. The ILPA reporting guidance does not cover continuation vehicles, so that citation was removed from the continuation-fund record.
+
+Still not read: Skadden continuation fund guide. The roughly 1% continuation fee rests on it alone.
