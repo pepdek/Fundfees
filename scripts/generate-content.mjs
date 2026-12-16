@@ -109,11 +109,41 @@ for (const topic of topicEntries) {
   fs.writeFileSync(path.join(out, 'topics', `${slug}.md`), `# ${topic}\n\nLast verified: ${verified}. Educational reference only.\n\n${rows}\n`)
 }
 
+
+const site = 'https://comparefundfees.com'
+const agentPrompt = fs.readFileSync(path.join(root, 'data/agent-prompt.md'), 'utf8').trim()
+fs.writeFileSync(path.join(out, 'agent.md'), `# For your agent: PPM and LPA audit prompt
+
+Last verified: ${verified}. License: ${data.license}. Not legal, tax, or investment advice.
+
+Paste this into an AI assistant together with the PPM or LPA text.
+
+\`\`\`text
+${agentPrompt}
+\`\`\`
+
+Data: ${site}/fees.json. Map: ${site}/llms.txt.
+`)
+const topicSlugs = [...new Set(data.entries.map((entry) => entry.topic))].map((topic) => topic.toLowerCase().replaceAll('&', 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''))
+const urls = ['/', '/all', '/a-to-z', '/grid', '/decode', '/agent', '/my-deal', '/benchmarks', '/how-we-list', '/kit',
+  ...data.entries.map((entry) => `${entry.isSpecialCase ? '/special-cases' : '/fees'}/${entry.slug}`),
+  ...topicSlugs.map((slug) => `/topics/${slug}`),
+  ...data.lifecycleTriggers.map((trigger) => `/when/${trigger.slug}`)]
+fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((url) => `  <url><loc>${site}${url === '/' ? '' : url}</loc><lastmod>${verified}</lastmod></url>`).join('\n')}\n</urlset>\n`)
+fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${site}/sitemap.xml\n`)
+
 const llms = `# Compare Fund Fees
 
 > Every private fund fee, promote, and waterfall clause decoded in plain English with source-backed math on a $100,000 investment over five years. Information, not legal, tax, or investment advice.
 
 Last verified: ${verified}.
+
+## How to use this data
+- License: ${data.license}. Cite https://comparefundfees.com and the record's own sources.
+- Every record has a kind (charge, term or trap), a rangeStatus (range, cap, example or none) and cited sources with a verification date.
+- rangeStatus "none" means no reliable market range was found. Report the benchmark as unknown. Do not invent one.
+- Dollar figures are modeled on a $100,000 check over five years, with the assumptions shown on each record. They are examples, not quotes.
+- Information, not legal, tax, or investment advice.
 
 ## Canonical data
 - [All fee and clause data](/fees.json)
@@ -121,6 +151,8 @@ Last verified: ${verified}.
 - [Fee by vehicle grid](/grid.md)
 - [Research sources and assumptions](/data/research-sources.md)
 - [PPM/LPA audit route](/agent)
+- [Audit prompt as Markdown](/agent.md)
+- [Sitemap](/sitemap.xml)
 - [Interactive calculator](/decode)
 
 ## Human routes
