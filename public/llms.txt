@@ -4,12 +4,21 @@
 
 Last verified: 2026-12-11.
 
+## How to use this data
+- License: CC BY 4.0. Cite https://comparefundfees.com and the record's own sources.
+- Every record has a kind (charge, term or trap), a rangeStatus (range, cap, example or none) and cited sources with a verification date.
+- rangeStatus "none" means no reliable market range was found. Report the benchmark as unknown. Do not invent one.
+- Dollar figures are modeled on a $100,000 check over five years, with the assumptions shown on each record. They are examples, not quotes.
+- Information, not legal, tax, or investment advice.
+
 ## Canonical data
 - [All fee and clause data](/fees.json)
 - [All fee and clause data as Markdown](/fees.md)
 - [Fee by vehicle grid](/grid.md)
 - [Research sources and assumptions](/data/research-sources.md)
 - [PPM/LPA audit route](/agent)
+- [Audit prompt as Markdown](/agent.md)
+- [Sitemap](/sitemap.xml)
 - [Interactive calculator](/decode)
 
 ## Human routes

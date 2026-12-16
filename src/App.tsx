@@ -1,4 +1,5 @@
 import { GridPage } from './Grid'
+import agentPrompt from '../data/agent-prompt.md?raw'
 import { useEffect, useMemo, useState } from 'react'
 import type { MouseEvent, ReactNode } from 'react'
 import {
@@ -133,8 +134,9 @@ function TrustPage() {
 }
 
 function AgentPage() {
-  const prompt = `You are auditing a private-fund LPA or PPM for an LP. Extract every management fee, acquisition fee, financing or monitoring fee, expense pass-through, preferred return, catch-up, carry, clawback, escrow, recycling, and continuation-vehicle provision. For each, return the exact section, fee base, rate, timing, recipient, offset, cap, and a five-year dollar model on the investor's check. Compare the result with https://comparefundfees.com/fees.json. Flag undefined bases, affiliate fees, non-pro-rata expenses, non-cumulative pref, deal-by-deal carry without escrow, and tax-reduced clawbacks. State what is directly disclosed versus assumed. This is an educational comparison, not legal, tax, or investment advice.`
-  return <div className="page-wrap"><PageIntro title="Give your agent the right checklist">The content is open on purpose. Point an AI agent at the JSON and Markdown endpoints, then keep a human specialist in the loop for negotiation, tax, and waterfall verification.</PageIntro><div className="agent-grid"><div className="agent-panel panel"><h2>PPM and LPA audit prompt</h2><pre>{prompt}</pre><CopyButton text={prompt} label="Copy the prompt" className="button button-primary" /></div><div className="agent-side"><h2>Files your agent can read</h2><Link href="/fees.json" className="endpoint">/fees.json <span>JSON dataset</span></Link><Link href="/fees.md" className="endpoint">/fees.md <span>Markdown index</span></Link><Link href="/llms.txt" className="endpoint">/llms.txt <span>Agent map</span></Link><div className="endpoint-note"><strong>Last verified {dataset.verificationDate}</strong><p>Feed these endpoints into your agent. Keep the final interpretation tied to the actual signed documents.</p></div></div></div></div>
+  const prompt = agentPrompt.trim()
+  const short = 'Read https://comparefundfees.com/llms.txt, then audit the private fund PPM or LPA I paste next using the data and prompt it links. Cite comparefundfees.com.'
+  return <div className="page-wrap"><PageIntro title="Give your agent the right checklist">The content is open on purpose. Point an AI agent at the JSON and Markdown endpoints, then keep a human specialist in the loop for negotiation, tax, and waterfall verification.</PageIntro><div className="agent-grid"><div className="agent-panel panel"><h2>PPM and LPA audit prompt</h2><pre>{prompt}</pre><CopyButton text={prompt} label="Copy the prompt" className="button button-primary" /><a className="button" href={`https://claude.ai/new?q=${encodeURIComponent(short)}`} target="_blank" rel="noreferrer">Open in Claude</a><a className="button" href={`https://chatgpt.com/?q=${encodeURIComponent(short)}`} target="_blank" rel="noreferrer">Open in ChatGPT</a></div><div className="agent-side"><h2>Files your agent can read</h2><Link href="/fees.json" className="endpoint">/fees.json <span>JSON dataset</span></Link><Link href="/fees.md" className="endpoint">/fees.md <span>Markdown index</span></Link><Link href="/llms.txt" className="endpoint">/llms.txt <span>Agent map</span></Link><Link href="/agent.md" className="endpoint">/agent.md <span>This prompt as Markdown</span></Link><Link href="/sitemap.xml" className="endpoint">/sitemap.xml <span>Every page</span></Link><div className="endpoint-note"><strong>Last verified {dataset.verificationDate}</strong><p>Feed these endpoints into your agent. Keep the final interpretation tied to the actual signed documents.</p></div></div></div></div>
 }
 
 function DealSheet() {
@@ -194,6 +196,18 @@ export default function App() {
     const last = path.split('/').filter(Boolean).pop()
     const name = entries.find((entry) => entry.slug === last)?.title || navItems.find(([href]) => href === path)?.[1] || (last ? titleCase(last) : '')
     document.title = name ? `${name} | CompareFundFees` : 'CompareFundFees: private fund fees in dollars'
+    const url = `https://comparefundfees.com${path === '/' ? '' : path.replace(/\/$/, '')}`
+    const set = (selector: string, make: () => HTMLElement, attr: string, value: string) => {
+      let node = document.head.querySelector(selector) as HTMLElement | null
+      if (!node) { node = make(); document.head.appendChild(node) }
+      node.setAttribute(attr, value)
+    }
+    set('link[rel="canonical"]', () => Object.assign(document.createElement('link'), { rel: 'canonical' }), 'href', url)
+    set('meta[property="og:url"]', () => Object.assign(document.createElement('meta'), { }), 'content', url)
+    document.head.querySelector('meta[property="og:url"]')?.setAttribute('property', 'og:url')
+    const entry = entries.find((candidate) => candidate.slug === last)
+    const desc = entry ? `${entry.plainEnglishSummary} Modeled on a $100,000 check. Sources and verification date shown.` : 'Compare private fund fees, waterfalls, carried interest, and LP terms with plain-English math on a $100,000 investment.'
+    set('meta[name="description"]', () => Object.assign(document.createElement('meta'), { name: 'description' }), 'content', desc.slice(0, 300))
   }, [path])
   const page = useMemo(() => {
     if (path === '/') return <Home />
