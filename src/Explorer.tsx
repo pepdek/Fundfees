@@ -2,6 +2,7 @@ import { useMemo, useRef, useState } from 'react'
 import type { KeyboardEvent, PointerEvent, ReactNode } from 'react'
 import { dataset, entries, money, topics, type Entry } from './data'
 import { useSaved } from './saved'
+import { track } from './analytics'
 
 type LinkType = (props: { href: string; children: ReactNode; className?: string }) => ReactNode
 
@@ -137,7 +138,7 @@ export function Explorer({ Link, alphabet = false, withScale = false }: { Link: 
   const sortWords = { most: 'largest figure first', az: 'A to Z', topic: 'by topic' }[sort as 'most' | 'az' | 'topic']
   const copyList = async () => {
     const text = `# Private fund clauses to check (CompareFundFees, verified ${dataset.verificationDate})\n\n${shown.map((entry) => `- ${entry.title}: ${entry.cardFigure.value} (${entry.cardFigure.basis}). ${window.location.origin}${entryHref(entry)}.md`).join('\n')}\n\nFigures are separate illustrations on a $100,000 check, not quotes. Information, not legal, tax, or investment advice.\n`
-    try { await navigator.clipboard.writeText(text); setCopied('List copied') } catch { setCopied('Copy failed. Use /fees.md instead.') }
+    try { await navigator.clipboard.writeText(text); setCopied('List copied'); track('copy_agent_prompt', { source: 'fee_list' }) } catch { setCopied('Copy failed. Use /fees.md instead.') }
     window.setTimeout(() => setCopied(''), 3000)
   }
   const trigger = dataset.lifecycleTriggers.find((item) => item.slug === stage)
