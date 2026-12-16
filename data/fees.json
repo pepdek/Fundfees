@@ -27,7 +27,7 @@
       "topic": "Upfront & acquisition fees",
       "lifecycleStage": "Before signing / investment period",
       "isSpecialCase": false,
-      "typicalRange": "Documented examples include 1% of fixed-asset purchase price in Cardone and 3% of investment cost in Elevate.Money; no universal median was verified.",
+      "typicalRange": "Documented examples include 1% of property purchase price in Cardone and 3% of investment cost in Elevate.Money; no universal median was verified.",
       "feeBase": "Purchase price, investment cost, or gross offering proceeds",
       "fiveYearImpactOn100k": "Modeled acquisition-cost example: assume $100,000 LP equity plus $150,000 debt, so purchase price is $250,000. At 3% once, the charge is 3% × $250,000 = $7,500 over five years. Do not multiply by five unless the documents charge it again.",
       "cardFigure": {
@@ -53,7 +53,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "annual-management-fees",
@@ -94,7 +98,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "carried-interest-promotes",
@@ -126,15 +134,19 @@
         "[Dawson Private Markets Evergreen Fund N-2](https://www.sec.gov/Archives/edgar/data/2100319/000121390025122708/ea0269756-02_n2.htm), 2025; underlying-fund range.",
         "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
         "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.",
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; worked examples use 20% carry and assume no preferred return; the appendix compares deal-by-deal and European waterfalls and notes more clawback risk in deal-by-deal.",
         "[Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): says underlying infrastructure fund performance fees are typically 20% of profits.",
         "[Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): says underlying real asset fund performance fees may typically run 7.5% to 20% above a hurdle.",
         "[LV Futures Fund Form 10-K (2011)](https://www.sec.gov/Archives/edgar/data/1428043/000119312512142433/d325106d10k.htm): pays trading advisors 20% of new trading profits.",
-        "[Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): gives the manager a 5% management interest in distributions."
+        "[Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): gives the manager a management interest equal to 5% of outstanding stock, which shares in distributions."
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "preferred-return",
@@ -166,12 +178,15 @@
         "[KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.",
         "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.",
         "[Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): says underlying performance fees apply above a minimum hurdle."
       ],
       "lastVerified": "2026-12-11",
       "kind": "term",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "gp-catch-up",
@@ -201,12 +216,15 @@
       "sourceNotes": [
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
         "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
-        "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+        "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms."
       ],
       "lastVerified": "2026-12-11",
       "kind": "term",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "clawbacks-givebacks",
@@ -236,11 +254,15 @@
       "sourceNotes": [
         "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; worked examples use 20% carry and assume no preferred return; the appendix compares deal-by-deal and European waterfalls and notes more clawback risk in deal-by-deal."
       ],
       "lastVerified": "2026-12-11",
       "kind": "term",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "transaction-financing-fees",
@@ -274,7 +296,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "property-operating-fees",
@@ -308,7 +334,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "none"
+      "rangeStatus": "none",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "disposition-exit-fees",
@@ -342,7 +372,13 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": [
+          "Skadden continuation fund guide"
+        ]
+      }
     },
     {
       "slug": "fund-expenses-pass-throughs",
@@ -378,7 +414,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "none"
+      "rangeStatus": "none",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "fee-bases-leverage",
@@ -412,7 +452,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "term",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "fee-offsets-rebates",
@@ -449,7 +493,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "term",
-      "rangeStatus": "range"
+      "rangeStatus": "range",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "side-letters-mfn",
@@ -483,7 +531,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "term",
-      "rangeStatus": "none"
+      "rangeStatus": "none",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "special-cases-index",
@@ -499,7 +551,7 @@
         "basis": "Depends on which clauses stack"
       },
       "plainEnglishSummary": "Special cases are structural combinations that can make ordinary headline terms misleading.",
-      "howItWorks": "Use the 18 records below as issue-spotting checklists, then model the complete fee and waterfall stack from the governing documents.",
+      "howItWorks": "Use the records below as issue-spotting checklists, then model the complete fee and waterfall stack from the governing documents.",
       "redFlagsInLpa": [
         "The fee base is not defined with a numerical example and a valuation date.",
         "The clause permits affiliate compensation or expense allocation without a cap, offset, or pro-rata rule.",
@@ -516,7 +568,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "index",
-      "rangeStatus": "none"
+      "rangeStatus": "none",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "gav-leverage-trap",
@@ -550,7 +606,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "american-waterfall-no-escrow",
@@ -579,12 +639,16 @@
       },
       "sourceNotes": [
         "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.",
+        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; worked examples use 20% carry and assume no preferred return; the appendix compares deal-by-deal and European waterfalls and notes more clawback risk in deal-by-deal.",
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "100-percent-catch-up",
@@ -614,12 +678,15 @@
       "sourceNotes": [
         "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
         "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.",
-        "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+        "[Brookfield Private Equity Fund filing](https://www.sec.gov/Archives/edgar/data/2074065/000110465925064759/tm2519303d1_1012g.htm), 2025; issuer-specific terms."
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "non-cumulative-pref",
@@ -653,7 +720,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "double-layer-spv-fees",
@@ -690,7 +761,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "unrealized-nav-carry",
@@ -724,7 +799,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "net-of-tax-clawback",
@@ -732,7 +811,7 @@
       "topic": "Clawbacks & givebacks",
       "lifecycleStage": "Liquidation / clawback",
       "isSpecialCase": true,
-      "typicalRange": "ILPA model LPA language sets the clawback net of tax: the GP returns no more than the carry it received less taxes paid or owed on it. Actual definitions vary.",
+      "typicalRange": "ILPA model LPA language sets the clawback net of tax: the GP returns no more than the carry it received less taxes paid or owed on it. ILPA Principles 3.0 takes the opposite position: clawbacks should be gross of taxes. Actual definitions vary.",
       "feeBase": "Excess carry less defined taxes",
       "fiveYearImpactOn100k": "Modeled $10,000 excess carry with a 40% tax haircut produces a $6,000 cash clawback. The rate is an assumption, not a tax benchmark.",
       "cardFigure": {
@@ -752,11 +831,16 @@
         "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
       },
       "sourceNotes": [
-        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language."
+        "[ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.",
+        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; says clawbacks should be gross of taxes paid."
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "committed-capital-drag",
@@ -789,7 +873,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "captive-affiliate-fees",
@@ -822,7 +910,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "non-traded-reit-loads",
@@ -857,7 +949,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "cap"
+      "rangeStatus": "cap",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "zombie-fund-extensions",
@@ -891,7 +987,13 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
-      "rangeStatus": "none"
+      "rangeStatus": "none",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": [
+          "Skadden continuation fund guide"
+        ]
+      }
     },
     {
       "slug": "zero-pref-fractional-deals",
@@ -924,7 +1026,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "refi-proceeds-waterfall",
@@ -952,12 +1058,15 @@
         "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
       },
       "sourceNotes": [
-        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.",
-        "[CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics."
+        "[ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position."
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "recycled-capital-fees",
@@ -990,7 +1099,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "none"
+      "rangeStatus": "none",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "continuation-fund-rollover",
@@ -1018,12 +1131,17 @@
         "Done by: Specialist": "Have an LP-side attorney, CPA, or independent waterfall modeler test the clause against the full documents, model deal-specific cash flows, and redline or negotiate before the irreversible commitment."
       },
       "sourceNotes": [
-        "[Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice.",
-        "[ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance."
+        "[Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice."
       ],
       "lastVerified": "2026-12-11",
       "kind": "trap",
-      "rangeStatus": "range"
+      "rangeStatus": "range",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": [
+          "Skadden continuation fund guide"
+        ]
+      }
     },
     {
       "slug": "uncapped-oo-expenses",
@@ -1060,7 +1178,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "cap"
+      "rangeStatus": "cap",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "unoffset-monitoring-fees",
@@ -1094,7 +1216,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "example"
+      "rangeStatus": "example",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "in-house-admin-billbacks",
@@ -1127,7 +1253,11 @@
       ],
       "lastVerified": "2026-12-11",
       "kind": "charge",
-      "rangeStatus": "none"
+      "rangeStatus": "none",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "placement-agent-fees",
@@ -1159,9 +1289,13 @@
       "sourceNotes": [
         "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): defines placement fees as fundraising payments to the adviser, related persons or third parties.",
         "[ILPA Model LPA, whole-of-fund waterfall (2020)](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-Limited-Partnership-Agreement-Whole-of-Fund-Waterfall-July-2020.pdf): has the general partner bear placement fees and notes the fund-pays-and-offsets alternative.",
-        "[CIM Opportunity Zone Fund Form 10 (2023)](https://www.sec.gov/Archives/edgar/data/1765107/000162828023031254/cimopportunityzonefundlpfo.htm): lets placement fees paid by the fund offset the management fee, and allows a higher fee for investors admitted through an agent."
+        "[CIM Opportunity Zone Fund Form 10 (2023)](https://www.sec.gov/Archives/edgar/data/1765107/000162828023031254/cimopportunityzonefundlpfo.htm): allows a higher management fee rate for investors who bear a placement fee."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "selling-commissions",
@@ -1195,7 +1329,11 @@
         "[Oil and gas drilling program prospectus, SEC CIK 1529557 (2012)](https://www.sec.gov/Archives/edgar/data/1529557/000114420412038997/v318191_424b3.htm): discloses sales commissions of up to 7% of gross offering proceeds.",
         "[Evanston hedge fund-of-funds prospectus, SEC CIK 1589390 (2022)](https://www.sec.gov/Archives/edgar/data/1589390/000089843222000484/n-2.htm): discloses a sales charge of up to 3% on one share class."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "dealer-manager-fees",
@@ -1229,7 +1367,11 @@
         "[Oil and gas drilling program prospectus, SEC CIK 1529557 (2012)](https://www.sec.gov/Archives/edgar/data/1529557/000114420412038997/v318191_424b3.htm): discloses a dealer-manager fee of 3% of gross offering proceeds.",
         "[REIT prospectus with a DST 1031 program, SEC CIK 1327978 (2019)](https://www.sec.gov/Archives/edgar/data/1327978/000132797819000093/dpfbaserewrite090519.htm): describes a dealer manager engaged for DST private placements."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "distribution-servicing-fees",
@@ -1263,7 +1405,11 @@
         "[Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): allows a distribution and service fee of up to 0.25% on one class.",
         "[FINRA Notice to Members 04-07](https://www.finra.org/rules-guidance/notices/04-07): includes trail commissions within underwriting compensation for public programs."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "spv-setup-fees",
@@ -1295,7 +1441,11 @@
       "sourceNotes": [
         "[AngelList SPV pricing page](https://angellist.com/pricing/spvs): lists setup and state filing charges for one platform. A price list, not a filing or rule."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "search-capital-step-up",
@@ -1327,7 +1477,11 @@
       "sourceNotes": [
         "[IESE search fund note ST-0357-E](https://www.iese.edu/research/pdfs/ST-0357-E.pdf): says search investment rolls into the deal at a stepped-up value, typically 150%."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "searcher-equity",
@@ -1359,7 +1513,11 @@
       "sourceNotes": [
         "[IESE search fund note ST-0357-E](https://www.iese.edu/research/pdfs/ST-0357-E.pdf): describes searcher ownership of typically 20% to 30% vesting in three parts."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "private-credit-income-incentive-fee",
@@ -1392,7 +1550,11 @@
         "[Business development company prospectus supplement, SEC CIK 1513363 (2024)](https://www.sec.gov/Archives/edgar/data/1513363/000119312524134854/d829730d424b2.htm): describes a 20% income fee with a 2% quarterly hurdle and catch-up.",
         "[Morgan Stanley Direct Lending Fund prospectus supplement (2025)](https://www.sec.gov/Archives/edgar/data/1782524/000119312525067079/d942387d424b2.htm): shows a 1.0% base fee on gross assets and a two-part incentive fee at 17.5%."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "capital-gains-incentive-fee",
@@ -1425,7 +1587,11 @@
         "[Morgan Stanley Direct Lending Fund prospectus supplement (2025)](https://www.sec.gov/Archives/edgar/data/1782524/000119312525067079/d942387d424b2.htm): states the second incentive fee is based on net capital gains, at 17.5%.",
         "[Business development company prospectus supplement, SEC CIK 1513363 (2024)](https://www.sec.gov/Archives/edgar/data/1513363/000119312524134854/d829730d424b2.htm): shows income and capital gains incentive fees charged separately."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "high-water-mark",
@@ -1458,7 +1624,11 @@
         "[Evanston hedge fund-of-funds prospectus, SEC CIK 1589390 (2022)](https://www.sec.gov/Archives/edgar/data/1589390/000089843222000484/n-2.htm): says replacing an unprofitable underlying fund eliminates its loss carryforward.",
         "[Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm): describes an incentive allocation on total return with a hurdle and high-water mark."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "managed-futures-trading-costs",
@@ -1490,7 +1660,11 @@
       "sourceNotes": [
         "[LV Futures Fund Form 10-K (2011)](https://www.sec.gov/Archives/edgar/data/1428043/000119312512142433/d325106d10k.htm): requires trading companies to pay brokerage commissions, and discloses 0.35% and 0.40% annual expense fees."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "subscription-line-costs",
@@ -1523,7 +1697,11 @@
         "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): lists subscription facility fees and interest as separate partnership expenses.",
         "[ILPA Model LPA, whole-of-fund waterfall (2020)](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-Limited-Partnership-Agreement-Whole-of-Fund-Waterfall-July-2020.pdf): treats credit facility interest and fees as fund expenses and notes when the preferred return should start."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "nav-loan-costs",
@@ -1556,7 +1734,11 @@
         "[ILPA NAV facility guidance, part 2 (2024)](https://ilpa.org/wp-content/uploads/2024/11/Part-II-Nav-Based-Facilities-Guidance.pdf): flags significant interest and other costs, including interest on recallable distributions.",
         "[ILPA NAV facility guidance, part 4 (2024)](https://ilpa.org/wp-content/uploads/2024/11/Part-IV-Nav-Based-Facilities-Guidance.pdf): proposes disclosure of upfront, drawn and undrawn fees and returns with and without the facility."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "portfolio-company-director-fees",
@@ -1588,7 +1770,11 @@
       "sourceNotes": [
         "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): lists directors fees as a portfolio company fee with its own offset line."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "consulting-operating-partner-fees",
@@ -1621,7 +1807,11 @@
         "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): lists advisory and consulting fees paid by portfolio companies, with an offset line.",
         "[SEC Private Fund Risk Alert (2020)](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf): reports inadequate disclosure of operating partner roles and pay."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "accelerated-monitoring-fees",
@@ -1654,7 +1844,11 @@
         "[SEC Private Fund Risk Alert (2020)](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf): reports managers accelerating monitoring fees on a sale without adequate disclosure.",
         "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): lists monitoring fees and their offset."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "transaction-origination-arrangement-fees",
@@ -1686,7 +1880,11 @@
       "sourceNotes": [
         "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): lists origination, arrangement and capital markets fees separately, each with an offset."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "broken-deal-costs",
@@ -1719,7 +1917,11 @@
         "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): lists broken deals as a partnership expense and broken deal fees with an offset.",
         "[SEC Private Fund Risk Alert (2020)](https://www.sec.gov/files/Private%20Fund%20Risk%20Alert.pdf): reports expense allocation inconsistent with what investors were told."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "third-party-fund-expenses",
@@ -1752,7 +1954,11 @@
         "[ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): itemizes third-party partnership expenses.",
         "[Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): discloses operating expense caps of 1.90% to 2.15% that exclude interest, taxes and underlying fund fees."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "late-closer-interest",
@@ -1784,7 +1990,11 @@
       "sourceNotes": [
         "[ILPA Model LPA, whole-of-fund waterfall (2020)](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-Limited-Partnership-Agreement-Whole-of-Fund-Waterfall-July-2020.pdf): provides an equalization payment plus interest at a bracketed 8% a year."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "default-penalties",
@@ -1816,7 +2026,11 @@
       "sourceNotes": [
         "[ILPA Model LPA, whole-of-fund waterfall (2020)](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-Limited-Partnership-Agreement-Whole-of-Fund-Waterfall-July-2020.pdf): sets out late interest, discounted purchase and forfeiture remedies."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "early-repurchase-fees",
@@ -1850,7 +2064,11 @@
         "[Evanston hedge fund-of-funds prospectus, SEC CIK 1589390 (2022)](https://www.sec.gov/Archives/edgar/data/1589390/000089843222000484/n-2.htm): charges 3% on repurchases less than one year after purchase.",
         "[REIT prospectus, redemption terms, SEC CIK 1327978 (2019)](https://www.sec.gov/Archives/edgar/data/1327978/000132797819000093/dpfbaserewrite090519.htm#redemption): reduces the redemption price for early redemption."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "construction-development-fees",
@@ -1882,7 +2100,11 @@
       "sourceNotes": [
         "[CIM Opportunity Zone Fund Form 10 amendment (2024)](https://www.sec.gov/Archives/edgar/data/1765107/000162828024017008/cimopportunityzonefundlpfo.htm): reports total development fees and development-related costs capitalized into investments."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "property-management-oversight-fees",
@@ -1915,7 +2137,11 @@
         "[Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): charges an annual oversight fee equal to 1% of property revenue.",
         "[Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): lists property management expenses as borne indirectly by shareholders."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "oil-gas-management-fee",
@@ -1947,7 +2173,11 @@
       "sourceNotes": [
         "[Oil and gas drilling program prospectus, SEC CIK 1529557 (2012)](https://www.sec.gov/Archives/edgar/data/1529557/000114420412038997/v318191_424b3.htm): sets the management fee at 15% of gross proceeds less all organization and offering costs."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "oil-gas-revenue-share",
@@ -1979,7 +2209,11 @@
       "sourceNotes": [
         "[Oil and gas drilling program prospectus, SEC CIK 1529557 (2012)](https://www.sec.gov/Archives/edgar/data/1529557/000114420412038997/v318191_424b3.htm): gives the managing general partner its capital percentage plus an additional 10% of revenues."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "oil-gas-operator-fees",
@@ -2011,7 +2245,11 @@
       "sourceNotes": [
         "[Oil and gas drilling program prospectus, SEC CIK 1529557 (2012)](https://www.sec.gov/Archives/edgar/data/1529557/000114420412038997/v318191_424b3.htm): permits a supervisory fee for operating wells and gas marketing fees."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     },
     {
       "slug": "dst-master-lease",
@@ -2043,7 +2281,11 @@
       "sourceNotes": [
         "[REIT prospectus with a DST 1031 program, SEC CIK 1327978 (2019)](https://www.sec.gov/Archives/edgar/data/1327978/000132797819000093/dpfbaserewrite090519.htm): describes DST properties leased back by a sponsor subsidiary for up to 29 years, with a purchase option."
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-13",
+      "figureCheck": {
+        "date": "2026-12-15",
+        "notReread": []
+      }
     }
   ],
   "lifecycleTriggers": [

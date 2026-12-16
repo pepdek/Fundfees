@@ -19,6 +19,7 @@ export type Entry = {
   redFlagsInLpa: string[]
   executionSteps: ExecutionSteps
   sourceNotes: string[]
+  figureCheck: { date: string; notReread: string[] }
   lastVerified: string
 }
 export type LifecycleTrigger = {

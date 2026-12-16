@@ -1,6 +1,6 @@
 # Placement agent fees
 
-> CompareFundFees educational playbook. Last verified: 2026-12-13. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-13. Figure check 2026-12-15: cited rates searched for in the source text. Not legal, tax, or investment advice.
 
 **Topic:** Raising the money  
 **Lifecycle stage:** Before signing / initial capital call  
@@ -39,6 +39,6 @@ No reliable range was found, so no dollar figure is modeled. Ask for the rate, w
 
 - [ILPA Reporting Template definitions](https://ilpa.org/wp-content/uploads/2025/02/Reporting-Template-Definitions.pdf): defines placement fees as fundraising payments to the adviser, related persons or third parties.
 - [ILPA Model LPA, whole-of-fund waterfall (2020)](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-Limited-Partnership-Agreement-Whole-of-Fund-Waterfall-July-2020.pdf): has the general partner bear placement fees and notes the fund-pays-and-offsets alternative.
-- [CIM Opportunity Zone Fund Form 10 (2023)](https://www.sec.gov/Archives/edgar/data/1765107/000162828023031254/cimopportunityzonefundlpfo.htm): lets placement fees paid by the fund offset the management fee, and allows a higher fee for investors admitted through an agent.
+- [CIM Opportunity Zone Fund Form 10 (2023)](https://www.sec.gov/Archives/edgar/data/1765107/000162828023031254/cimopportunityzonefundlpfo.htm): allows a higher management fee rate for investors who bear a placement fee.
 
 [Back to all fees](/all)

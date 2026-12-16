@@ -1,6 +1,6 @@
 # Disposition and exit fees
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-15: not re-read: Skadden continuation fund guide. Not legal, tax, or investment advice.
 
 **Topic:** Disposition & exit fees  
 **Lifecycle stage:** Refinance / liquidation  

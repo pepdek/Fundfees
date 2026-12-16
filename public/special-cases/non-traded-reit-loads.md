@@ -1,6 +1,6 @@
 # Non-traded REIT or Reg A upfront load stack
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-15: cited rates searched for in the source text. Not legal, tax, or investment advice.
 
 **Topic:** Fund expenses & pass-throughs  
 **Lifecycle stage:** Initial capital call  

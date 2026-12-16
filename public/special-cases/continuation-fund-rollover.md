@@ -1,6 +1,6 @@
 # Continuation fund or GP-led secondary rollover fees
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-15: not re-read: Skadden continuation fund guide. Not legal, tax, or investment advice.
 
 **Topic:** Side letters & MFN rights  
 **Lifecycle stage:** Extension / continuation transaction  
@@ -38,6 +38,5 @@ Modeled 1% fee on $100,000 rolled invested capital is $1,000 per year in the new
 ## Source notes
 
 - [Skadden continuation funds guide](https://www.skadden.com/insights/publications/2024/05/continuation-funds-what-you-need-to-know), 2024; observed deal practice.
-- [ILPA Reporting Template Guidance](https://ilpa.org/wp-content/uploads/2025/01/ILPA-Reporting-Template-v.-2.0-Suggested-Guidance.pdf), 2025; reporting guidance.
 
 [Back to special cases](/topics/special-cases)

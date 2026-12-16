@@ -1,6 +1,6 @@
 # Preferred returns and hurdles
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-15: cited rates searched for in the source text. Not legal, tax, or investment advice.
 
 **Topic:** Preferred returns & hurdles  
 **Lifecycle stage:** Distribution / exit  
@@ -40,7 +40,6 @@ Modeled $100,000 at 8% simple for five years: $40,000 pref. At 8% annual compoun
 - [KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.
 - [ILPA Principles 3.0](https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf), 2019; benchmark/model position.
 - [ILPA Model LPA Term Sheet](https://ilpa.org/wp-content/uploads/2020/07/ILPA-Model-LPA-Term-Sheet-WOF-Version.pdf), 2020; model language.
-- [CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.
 - [Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): says underlying performance fees apply above a minimum hurdle.
 
 [Back to all fees](/all)

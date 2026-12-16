@@ -1,6 +1,6 @@
 # Carried interest and promotes
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-15: cited rates searched for in the source text. Not legal, tax, or investment advice.
 
 **Topic:** Carried interest & promotes  
 **Lifecycle stage:** Distribution / exit  
@@ -41,10 +41,10 @@ Modeled no-hurdle case: $180,000 proceeds − $100,000 capital = $80,000 profit;
 - [Dawson Private Markets Evergreen Fund N-2](https://www.sec.gov/Archives/edgar/data/2100319/000121390025122708/ea0269756-02_n2.htm), 2025; underlying-fund range.
 - [Carlyle Private Equity Partners Fund filing](https://www.sec.gov/Archives/edgar/data/2065337/000162828025021910/cpep-form10.htm), 2025; issuer-specific terms.
 - [KKR Form 10-K](https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm), filed 2014; platform disclosure.
-- [CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; illustrative mechanics.
+- [CalPERS cash-flow distribution examples](https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/201508/invest/item09a-01.pdf), 2015; worked examples use 20% carry and assume no preferred return; the appendix compares deal-by-deal and European waterfalls and notes more clawback risk in deal-by-deal.
 - [Meketa Infrastructure Fund prospectus (2024)](https://sec.gov/Archives/edgar/data/1988752/000158064224000775/meketa_424b.htm): says underlying infrastructure fund performance fees are typically 20% of profits.
 - [Versus Capital Real Assets Fund prospectus (2022)](https://www.sec.gov/Archives/edgar/data/1687898/000113322822004995/vcraf-html5227_486bpos.htm): says underlying real asset fund performance fees may typically run 7.5% to 20% above a hurdle.
 - [LV Futures Fund Form 10-K (2011)](https://www.sec.gov/Archives/edgar/data/1428043/000119312512142433/d325106d10k.htm): pays trading advisors 20% of new trading profits.
-- [Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): gives the manager a 5% management interest in distributions.
+- [Belpointe opportunity zone offering circular (2021)](https://www.sec.gov/Archives/edgar/data/1749817/000101054921000004/belp253g2.htm): gives the manager a management interest equal to 5% of outstanding stock, which shares in distributions.
 
 [Back to all fees](/all)

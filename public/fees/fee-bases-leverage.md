@@ -1,6 +1,6 @@
 # Fee bases and leverage multipliers
 
-> CompareFundFees educational playbook. Last verified: 2026-12-11. Not legal, tax, or investment advice.
+> CompareFundFees educational playbook. Last verified: 2026-12-11. Figure check 2026-12-15: cited rates searched for in the source text. Not legal, tax, or investment advice.
 
 **Topic:** Fee bases & leverage multipliers  
 **Lifecycle stage:** Before signing / investment period  
