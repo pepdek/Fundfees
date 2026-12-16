@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import kit from '../data/kit.json'
+import { track } from './analytics'
 
 type LinkType = (props: { href: string; children: ReactNode; className?: string }) => ReactNode
 
@@ -25,7 +26,7 @@ export function KitPage({ Link }: { Link: LinkType }) {
         <h2>{kit.name}</h2>
         <p className="kit-price">{kit.price}</p>
         {kit.checkoutUrl
-          ? <a className="button button-primary full-button" href={kit.checkoutUrl}>Buy the kit</a>
+          ? <a className="button button-primary full-button" href={kit.checkoutUrl} onClick={() => track('begin_checkout', { currency: 'USD', value: Number(kit.price.replace(/[^0-9.]/g, '')) || 0 })}>Buy the kit</a>
           : <><p><strong>Not on sale yet.</strong> Checkout is not open. The full dataset is free to use now.</p><Link href="/all" className="button button-outline full-button">Browse the free records</Link></>}
         <p>No document uploads, personal reviews or calls. Built on US-style fund terms. Information, not legal, tax, or investment advice.</p>
       </aside>
